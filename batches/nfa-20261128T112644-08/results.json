@@ -1,0 +1,796 @@
+[
+  {
+    "company_domain": "brewstew.com",
+    "company_name": "BREW & STEW",
+    "website": "https://brewstew.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://brewstew.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://brewstew.com/contact-us",
+        "page_type": "contact",
+        "source_type": "archived",
+        "snapshot_date": "2018-01-30"
+      },
+      {
+        "url": "https://brewstew.com/about-us",
+        "page_type": "about",
+        "source_type": "archived",
+        "snapshot_date": "2018-02-27"
+      },
+      {
+        "url": "https://www.brewstew.com/bio-contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.brewstew.com/about-brewstew",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.brewstew.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.brewstew.com/happy-hour-saloon",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [
+      {
+        "page_url": "https://brewstew.com/contact-us",
+        "action": "/contact-us/#wpcf7-f767-p624-o1",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": true
+      },
+      {
+        "page_url": "https://www.brewstew.com/bio-contact",
+        "action": "",
+        "method": "GET",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      }
+    ],
+    "company_summary": "I make crappy cartoons about things that have happened in my life. If you are an 80's/90's kid, Brewstew is where it's at.",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 34,
+    "keenable_credits_used": 6,
+    "keenable_pages_checked": 3
+  },
+  {
+    "company_domain": "campamate.com",
+    "company_name": "HARRY SEAN HIBBS",
+    "website": "https://www.campamate.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "identity_domain_mismatch",
+    "pages_fetched": 1
+  },
+  {
+    "company_domain": "cauim.co",
+    "company_name": "Cauim Tech Tecnologia Da Informacao Ltda",
+    "website": "https://www.cauim.co",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [
+      {
+        "address": "support@cauim.co",
+        "confidence": "high",
+        "source_url": "http://cauim.co/privacy",
+        "source_type": "keenable",
+        "snapshot_date": null,
+        "context_snippet": ""
+      },
+      {
+        "address": "talents@cauim.co",
+        "confidence": "high",
+        "source_url": "http://cauim.co/careers/ios-engineer",
+        "source_type": "keenable",
+        "snapshot_date": null,
+        "context_snippet": ""
+      }
+    ],
+    "role_emails": [
+      "support@cauim.co",
+      "talents@cauim.co"
+    ],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://www.cauim.co",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.cauim.co/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.cauim.co/contact/",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.cauim.co/",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "http://cauim.co/privacy",
+        "page_type": "legal",
+        "source_type": "keenable",
+        "snapshot_date": null
+      },
+      {
+        "url": "http://cauim.co/careers/ios-engineer",
+        "page_type": "other",
+        "source_type": "keenable",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Building bold apps!",
+    "source_urls": [
+      "http://cauim.co/privacy",
+      "http://cauim.co/careers/ios-engineer"
+    ],
+    "reason": "no_named_contacts",
+    "pages_fetched": 30,
+    "keenable_credits_used": 6,
+    "keenable_pages_checked": 3
+  },
+  {
+    "company_domain": "chifed.com",
+    "company_name": "Chifed Ltd",
+    "website": "https://chifed.com/pulse",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [
+      {
+        "address": "hello@chifed.com",
+        "confidence": "highest",
+        "source_url": "https://chifed.com/pulse",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "Questions or ideas? We\u2019d love to hear from you. hello@chifed.com ChifEd Helping teachers and s"
+      },
+      {
+        "address": "support@chifed.com",
+        "confidence": "highest",
+        "source_url": "https://chifed.com/pulse",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "anguage. Can I suggest an idea? Yes, please. Email support@chifed.com and a person will reply. Out now Pulse"
+      }
+    ],
+    "role_emails": [
+      "hello@chifed.com",
+      "support@chifed.com"
+    ],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://chifed.com/pulse",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://chifed.com/pulse/support",
+        "page_type": "support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://chifed.com/",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://chifed.com/pulse/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://chifed.com/pulse/privacy",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://chifed.com/pulse/?lang=en",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://chifed.com/pulse/es/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://chifed.com/pulse/fr/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://chifed.com/pulse/pt/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://chifed.com/pulse/de/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Clapping games and a Pulse Board for teaching pulse and rhythm on iPad, iPhone and Android tablets. Feel the beat, read rhythms and keep time together. Out now on the App Store and Google Play.",
+    "source_urls": [
+      "https://chifed.com/pulse",
+      "https://chifed.com/pulse/support",
+      "https://chifed.com/",
+      "https://chifed.com/pulse/",
+      "https://chifed.com/pulse/privacy",
+      "https://chifed.com/pulse/?lang=en",
+      "https://chifed.com/pulse/es/",
+      "https://chifed.com/pulse/fr/",
+      "https://chifed.com/pulse/pt/",
+      "https://chifed.com/pulse/de/"
+    ],
+    "reason": "no_named_contacts",
+    "pages_fetched": 36,
+    "keenable_credits_used": 0,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "cmd64.com",
+    "company_name": "Kushal Srinivas",
+    "website": "https://cmd64.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "identity_domain_mismatch",
+    "pages_fetched": 1
+  },
+  {
+    "company_domain": "concherto.app",
+    "company_name": "Wes Rosenberg",
+    "website": "https://concherto.app/",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "identity_domain_mismatch",
+    "pages_fetched": 1
+  },
+  {
+    "company_domain": "dailydealhunter.app",
+    "company_name": "Don Pruitt",
+    "website": "https://dailydealhunter.app",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "identity_domain_mismatch",
+    "pages_fetched": 1
+  },
+  {
+    "company_domain": "decencyaintdead.com",
+    "company_name": "DECENCY AIN'T DEAD",
+    "website": "https://decencyaintdead.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://decencyaintdead.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://decencyaintdead.com/",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://decencyaintdead.com/products",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://decencyaintdead.com/product/34903207",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://decencyaintdead.com/product/34884678",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://decencyaintdead.com/product/34934309",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://decencyaintdead.com/product/34901615",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://decencyaintdead.com/product/35076122",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://decencyaintdead.com/product/34926847",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://decencyaintdead.com/product/34926699",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://decencyaintdead.com/product/35075113",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://decencyaintdead.com/product/34902752",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://decencyaintdead.com/product/34892180",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://decencyaintdead.com/product/34884677",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://decencyaintdead.com/product/34929277",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://decencyaintdead.com/product/34927037",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://decencyaintdead.com/product/34926597",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://decencyaintdead.com/product/34926463",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://decencyaintdead.com/product/34901903",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://decencyaintdead.com/terms-and-conditions",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://decencyaintdead.com/privacy-policy",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Welcome to Decency Ain't Dead",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 49,
+    "keenable_credits_used": 3,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "dfive.us",
+    "company_name": "DFive Strategies LLC",
+    "website": "https://dfive.us/health",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [
+      {
+        "address": "info@dfive.us",
+        "confidence": "highest",
+        "source_url": "https://dfive.us/health",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "Setup & pricing Fitted to how you\u2019ll use it \u2192 Questions info@dfive.us Training Workouts built for the gym you have"
+      }
+    ],
+    "role_emails": [
+      "info@dfive.us"
+    ],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://dfive.us/health",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://dfive.us/support",
+        "page_type": "support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://dfive.us/",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://dfive.us/#how",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://dfive.us/access",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://dfive.us/access#off-the-clock",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://dfive.us/privacy",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://dfive.us/health-data",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [
+      {
+        "page_url": "https://dfive.us/health",
+        "action": "",
+        "method": "GET",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      }
+    ],
+    "company_summary": "Health, from Dfive Strategies: a full picture of your health and fitness. Workouts built for the gym you have, logged in your own words or from your watch and trained to the clock, and blood work you can read across time and take to your doctor.",
+    "source_urls": [
+      "https://dfive.us/health",
+      "https://dfive.us/support",
+      "https://dfive.us/",
+      "https://dfive.us/#how",
+      "https://dfive.us/access",
+      "https://dfive.us/access#off-the-clock",
+      "https://dfive.us/privacy",
+      "https://dfive.us/health-data"
+    ],
+    "reason": "no_named_contacts",
+    "pages_fetched": 35,
+    "keenable_credits_used": 0,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "getnorthstar.com",
+    "company_name": "NORTH STAR",
+    "website": "https://getnorthstar.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://getnorthstar.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://getnorthstar.com/",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Sign up for our email list for updates, promotions, and more.",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 30,
+    "keenable_credits_used": 4,
+    "keenable_pages_checked": 1
+  },
+  {
+    "company_domain": "getwoofin.com",
+    "company_name": "WOOFIN",
+    "website": "https://getwoofin.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://getwoofin.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://getwoofin.com/pages/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://getwoofin.com/",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://getwoofin.com/collections/pet-travel",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://getwoofin.com/pages/faqs",
+        "page_type": "support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://getwoofin.com/customer_authentication/redirect?locale=en\u00aeion_country=US",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://getwoofin.com/cart",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://getwoofin.com/collections/all",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://getwoofin.com/products/woofin-cruiser%E2%84%A2-pro-2-0-hard-bottom-dog-car-bed-seat-protector",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://getwoofin.com/products/getwoofin%E2%84%A2-comfort-mat-soft-travel-home-dog-bed-layer",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://getwoofin.com/products/oxford-fabric-pet-car-door-covers-2-packs-scratch-bite-drool-resistant-protectors-for-dogs-cats-auto-doors",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://getwoofin.com/products/1pc-high-grade-dog-car-safety-belt-dog-safety-belt-with-damping-belt-and-reflective-line-adjustable-length-suitable-any-dog",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://getwoofin.com/products/folding-portable-silicone-dog-feeder-bowl-2-in-1-pet-dispenser-outdoor-travel-dog-cat-with-carabiner-bottle-food-water-container",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://getwoofin.com/pages/shipping-policy",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://getwoofin.com/policies/privacy-policy",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://getwoofin.com/pages/return-policy",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://getwoofin.com/pages/data-sharing-opt-out",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [
+      {
+        "page_url": "https://getwoofin.com",
+        "action": "/contact#ContactForm",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://getwoofin.com/pages/contact",
+        "action": "/contact#ContactForm",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://getwoofin.com/",
+        "action": "/contact#ContactForm",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      }
+    ],
+    "company_summary": "Woofin makes dog travel safer and car rides cleaner. Our hard-bottom dog car cover keeps dogs secure while protecting your seats from fur, dirt, and spills. Easy to install, easy to clean\u2014built for real life.",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 45,
+    "keenable_credits_used": 2,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "vocacoffee.com",
+    "company_name": "VOCA COFFEE",
+    "website": "https://vocacoffee.com",
+    "status": "error",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "robots_disallowed",
+    "pages_fetched": 0
+  }
+]
