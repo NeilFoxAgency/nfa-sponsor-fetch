@@ -1,0 +1,1108 @@
+[
+  {
+    "company_domain": "hellotres.com",
+    "company_name": "TRES",
+    "website": "https://hellotres.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://hellotres.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://hellotres.com/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://hellotres.com/pages/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://hellotres.com/support/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://hellotres.com/contact/",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://hellotres.com/us/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://hellotres.com/ads/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://hellotres.com/films/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://hellotres.com/music-videos/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://hellotres.com/directors/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://hellotres.com/directors/imeria/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://hellotres.com/directors/alexey/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://hellotres.com/directors/edwin/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://hellotres.com/directors/daniel/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://hellotres.com/directors/marcel/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://hellotres.com/directors/joe/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://hellotres.com/wp-content/uploads/2024/02/TRES_yo-y-las-bestias-FRAME.webp",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://hellotres.com/wp-content/uploads/2024/02/TRES_Adidas-fRAME.webp",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://hellotres.com/directors",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [
+      {
+        "page_url": "https://hellotres.com/contact",
+        "action": "",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://hellotres.com/pages/contact",
+        "action": "",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://hellotres.com/support/contact",
+        "action": "",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://hellotres.com/contact/",
+        "action": "",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      }
+    ],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 49,
+    "keenable_credits_used": 5,
+    "keenable_pages_checked": 3
+  },
+  {
+    "company_domain": "hergolf.com",
+    "company_name": "HERGOLF",
+    "website": "https://hergolf.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [
+      {
+        "address": "hello@hergolf.com",
+        "confidence": "high",
+        "source_url": "https://hergolf.com",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "from our list at any time. Contact. Questions? Reach us at hello@hergolf.com. \u00d7 Terms of Service Welcome to HerGolf. By using this sit"
+      }
+    ],
+    "role_emails": [
+      "hello@hergolf.com"
+    ],
+    "email_candidates": [
+      {
+        "address": "kasten@hergolf.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Nicole Kasten",
+        "person_title": "Co-Founder",
+        "source_url": "https://hergolf.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "n.kasten@hergolf.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Nicole Kasten",
+        "person_title": "Co-Founder",
+        "source_url": "https://hergolf.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "nicole.kasten@hergolf.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Nicole Kasten",
+        "person_title": "Co-Founder",
+        "source_url": "https://hergolf.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "nicole@hergolf.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Nicole Kasten",
+        "person_title": "Co-Founder",
+        "source_url": "https://hergolf.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "nicole_kasten@hergolf.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Nicole Kasten",
+        "person_title": "Co-Founder",
+        "source_url": "https://hergolf.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "nicolek@hergolf.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Nicole Kasten",
+        "person_title": "Co-Founder",
+        "source_url": "https://hergolf.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "porter@hergolf.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Tanya Porter",
+        "person_title": "Co-Founder",
+        "source_url": "https://hergolf.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "t.porter@hergolf.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Tanya Porter",
+        "person_title": "Co-Founder",
+        "source_url": "https://hergolf.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "tanya.porter@hergolf.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Tanya Porter",
+        "person_title": "Co-Founder",
+        "source_url": "https://hergolf.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "tanya@hergolf.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Tanya Porter",
+        "person_title": "Co-Founder",
+        "source_url": "https://hergolf.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "tanya_porter@hergolf.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Tanya Porter",
+        "person_title": "Co-Founder",
+        "source_url": "https://hergolf.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "tanyap@hergolf.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Tanya Porter",
+        "person_title": "Co-Founder",
+        "source_url": "https://hergolf.com",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_pages": [
+      {
+        "url": "https://hergolf.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "HerGolf is a women's golf performance and lifestyle platform \u2014 bringing your game, wellness, community, events, and content together in one place, powered by TeeMate AI. Built entirely for women.",
+    "source_urls": [
+      "https://hergolf.com"
+    ],
+    "reason": "no_named_contacts",
+    "pages_fetched": 28,
+    "keenable_credits_used": 0,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "humynlabs.ai",
+    "company_name": "Humyn Labs",
+    "website": "https://humynlabs.ai",
+    "status": "error",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "challenge_page",
+    "pages_fetched": 2
+  },
+  {
+    "company_domain": "iamthemillstone.com",
+    "company_name": "I AM THE MILLSTONE",
+    "website": "https://iamthemillstone.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://iamthemillstone.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://iamthemillstone.com/pages/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://iamthemillstone.com/",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://iamthemillstone.com/customer_authentication/redirect?locale=en\u00aeion_country=US",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://iamthemillstone.com/cart",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://iamthemillstone.com/products/unisex-organic-cotton-t-shirt",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://iamthemillstone.com/products/unisex-organic-cotton-t-shirt-2",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://iamthemillstone.com/products/unisex-hoodie",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://iamthemillstone.com/products/organic-ribbed-beanie",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://iamthemillstone.com/policies/privacy-policy",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [
+      {
+        "page_url": "https://iamthemillstone.com/pages/contact",
+        "action": "/contact#ContactForm",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      }
+    ],
+    "company_summary": "I AM the MILLSTONE",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 38,
+    "keenable_credits_used": 3,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "inflascope.co.uk",
+    "company_name": "Join Inflascope - Creator Marketplace",
+    "website": "https://inflascope.co.uk",
+    "status": "error",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "dns_failure",
+    "pages_fetched": 2
+  },
+  {
+    "company_domain": "islandpepgirl.com",
+    "company_name": "ISLAND PEP GIRL",
+    "website": "https://islandpepgirl.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://islandpepgirl.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://islandpepgirl.com/our-story",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://islandpepgirl.com/",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://islandpepgirl.com/store",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://islandpepgirl.com/cart",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://islandpepgirl.com/store/p/dosesnapstm",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://islandpepgirl.com/store/p/colorful-syringes",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://islandpepgirl.com/store/p/fdhytc9dxgdcics2khyjjrb3zt9xkn",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://islandpepgirl.com/store/p/custom-vial-holders",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://islandpepgirl.com/store/p/dosesnapstm-p9fms",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://islandpepgirl.com/store/p/alcohol-wipes",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://islandpepgirl.com/store/p/bac-water-cases",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://islandpepgirl.com/store/p/island-pep-girl-korean-glutathione-case",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://islandpepgirl.com/store/p/foldable-multi-pen-reusable-pen-case",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://islandpepgirl.com/store/p/pen-case-with-lid",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://islandpepgirl.com/store/p/custom-vial-caps-3ml",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://islandpepgirl.com/store/p/10-ml-vial-caps",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://islandpepgirl.com/store/p/lv-vial-lids",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://islandpepgirl.com/store/p/the-discount-bin",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://islandpepgirl.com/store/p/hydra-glow-by-island-pep-girl-spiral-moisturizers",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://islandpepgirl.com/store/p/vial-label-applicator-3-ml-10-ml-size-options-reusable-label-alignment-tool",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://islandpepgirl.com/store/p/custom-vial-holders-acl58",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://islandpepgirl.com/store/p/concha-vial-caps-for-3ml-or-10ml",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://islandpepgirl.com/privacy-policy",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Shop colorful DoseSnaps\u00ae, PenSnaps\u2122, vial cases, pen organizers, syringes, and custom accessories designed to make everyday organization beautiful with island style.",
+    "source_urls": [],
+    "reason": "domain_time_budget",
+    "pages_fetched": 52,
+    "keenable_credits_used": 0,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "issima.com",
+    "company_name": "ISSIMA",
+    "website": "https://issima.com",
+    "status": "error",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "robots_disallowed",
+    "pages_fetched": 0
+  },
+  {
+    "company_domain": "jamocracy.io",
+    "company_name": "Jamocracy - Democratic Spotify Jams",
+    "website": "https://jamocracy.io",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://jamocracy.io",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://jamocracy.io/",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Jamocracy is the ultimate spotify music/playlist tool that makes parties and events more fun! Let guests vote on songs, keep the vibe alive, and stay in control of your playlist. Perfect for parties, weddings, and any gathering.",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 30,
+    "keenable_credits_used": 4,
+    "keenable_pages_checked": 1
+  },
+  {
+    "company_domain": "justhugme.com",
+    "company_name": "JUST HUG ME",
+    "website": "https://justhugme.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": "Check out this GoDaddy hosted webpage! http://justhugme.com.",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 29,
+    "keenable_credits_used": 3,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "kaif.com",
+    "company_name": "KAIF",
+    "website": "https://kaif.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [
+      {
+        "address": "info@kaif.com",
+        "confidence": "high",
+        "source_url": "https://kaif.com/impressum/",
+        "source_type": "archived",
+        "snapshot_date": "2025-09-14",
+        "context_snippet": "14 97980 Bad Mergentheim Dennis Eberle Kontakt: E-Mail: info@kaif.com Registereintrag: Eintragung im Handelsregister. Verant"
+      }
+    ],
+    "role_emails": [
+      "info@kaif.com"
+    ],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://kaif.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://kaif.com/contact",
+        "page_type": "contact",
+        "source_type": "archived",
+        "snapshot_date": "2025-06-14"
+      },
+      {
+        "url": "https://kaif.com/impressum/",
+        "page_type": "press",
+        "source_type": "archived",
+        "snapshot_date": "2025-09-14"
+      },
+      {
+        "url": "https://kaif.com/",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://kaif.com/#newsletter",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://kaif.com/#comeback",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://kaif.com/#black",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://kaif.com/#mojito",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://kaif.com/#kaufen",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://kaif.com/#momente",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://kaif.com/datenschutz/",
+        "page_type": "other",
+        "source_type": "archived",
+        "snapshot_date": "2025-04-29"
+      }
+    ],
+    "contact_forms": [
+      {
+        "page_url": "https://kaif.com/contact",
+        "action": "https://www.kaif.com/contact/",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      }
+    ],
+    "company_summary": "KAIF ist zur\u00fcck: KAIF black und KAIF mojito, 500 ml, alkoholfrei. Jetzt bei MIX MARKT. so schmeckt energie.",
+    "source_urls": [
+      "https://kaif.com/impressum/",
+      "https://kaif.com/datenschutz/"
+    ],
+    "reason": "no_named_contacts",
+    "pages_fetched": 37,
+    "keenable_credits_used": 0,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "kakadiajewels.com",
+    "company_name": "KAKADIA JEWELS",
+    "website": "https://kakadiajewels.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://kakadiajewels.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://kakadiajewels.com/pages/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://kakadiajewels.com/",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://kakadiajewels.com/cart",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://kakadiajewels.com/collections/all",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://kakadiajewels.com/collections",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://kakadiajewels.com/blogs/news",
+        "page_type": "press",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://kakadiajewels.com/policies/privacy-policy",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://kakadiajewels.com/products/rope-chain-1",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://kakadiajewels.com/products/4-1mm-stainless-steel-snake-chain-necklace",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://kakadiajewels.com/products/figaro-chain",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://kakadiajewels.com/products/7-2mm-stainless-steel-curb-chain-necklace",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://kakadiajewels.com/products/2-5mm-stainless-steel-box-chain-necklace",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://kakadiajewels.com/products/2-5mm-stainless-steel-box-chain-necklace?variant=67710992318754",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://kakadiajewels.com/products/2-5mm-stainless-steel-box-chain-necklace?variant=67710992417058",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://kakadiajewels.com/products/cuban-chain",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://kakadiajewels.com/products/cuban-chain?variant=67710796857634",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://kakadiajewels.com/products/cuban-chain?variant=67710796955938",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://kakadiajewels.com/products/franco-chain",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://kakadiajewels.com/products/franco-chain?variant=67710803607842",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://kakadiajewels.com/products/franco-chain?variant=67710803706146",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://kakadiajewels.com/products/3-6mm-stainless-steel-round-snake-chain-necklace",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://kakadiajewels.com/products/3-6mm-stainless-steel-round-snake-chain-necklace?variant=67711267438882",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://kakadiajewels.com/products/3-6mm-stainless-steel-round-snake-chain-necklace?variant=67711267504418",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://kakadiajewels.com/products/4-1mm-stainless-steel-snake-chain-necklace?variant=67711248433442",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://kakadiajewels.com/products/4-1mm-stainless-steel-snake-chain-necklace?variant=67711248498978",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://kakadiajewels.com/products/3mm-stainless-steel-twisted-cobra-chain-necklace",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://kakadiajewels.com/products/3mm-stainless-steel-twisted-cobra-chain-necklace?variant=67710929600802",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [
+      {
+        "page_url": "https://kakadiajewels.com",
+        "action": "/contact#contact-us-page",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": true
+      },
+      {
+        "page_url": "https://kakadiajewels.com/pages/contact",
+        "action": "/contact#contact-us-page",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": true
+      },
+      {
+        "page_url": "https://kakadiajewels.com/",
+        "action": "/contact#contact-us-page",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": true
+      }
+    ],
+    "company_summary": "Discover a dazzling collection of Gold and Diamond Jewelry, including Rings, Earrings, Pendants, Necklace, Bangles, and Bracelets. Explore our exquisite designs and find the perfect piece to adorn yourself or to gift someone special.",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 80,
+    "keenable_credits_used": 6,
+    "keenable_pages_checked": 3
+  },
+  {
+    "company_domain": "lagroomed.com",
+    "company_name": "L.A. GROOMED",
+    "website": "https://lagroomed.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [
+      {
+        "address": "support@lagroomed.com",
+        "confidence": "high",
+        "source_url": "https://lagroomed.com/policies/privacy-policy",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "cise any of the rights available to you, please email us at support@lagroomed.com. You can find our other contact details on our contact info"
+      }
+    ],
+    "role_emails": [
+      "support@lagroomed.com"
+    ],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://lagroomed.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://lagroomed.com/pages/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://lagroomed.com/policies/privacy-policy",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://lagroomed.com/",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://lagroomed.com/collections/all",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [
+      {
+        "page_url": "https://lagroomed.com/pages/contact",
+        "action": "/contact#ContactForm-AeTVEY21oTUJsNVRZK__contact_form_UwiCkQ",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      }
+    ],
+    "company_summary": "L.A. Groomed Apparel",
+    "source_urls": [
+      "https://lagroomed.com/policies/privacy-policy"
+    ],
+    "reason": "no_named_contacts",
+    "pages_fetched": 31,
+    "keenable_credits_used": 0,
+    "keenable_pages_checked": 0
+  }
+]
