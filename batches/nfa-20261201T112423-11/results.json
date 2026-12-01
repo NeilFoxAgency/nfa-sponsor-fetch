@@ -1,0 +1,803 @@
+[
+  {
+    "company_domain": "neverdownai.com",
+    "company_name": "NEVER DOWN AI",
+    "website": "https://neverdownai.com",
+    "status": "error",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "robots_disallowed",
+    "pages_fetched": 0
+  },
+  {
+    "company_domain": "nolca.app",
+    "company_name": "Adrien Long",
+    "website": "https://nolca.app",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "identity_domain_mismatch",
+    "pages_fetched": 1
+  },
+  {
+    "company_domain": "onwellbeing.com",
+    "company_name": "ON WELL-BEING",
+    "website": "https://onwellbeing.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [
+      {
+        "address": "info@onwellbeing.co.uk",
+        "confidence": "medium",
+        "source_url": "https://onwellbeing.com/privacy-policy",
+        "source_type": "archived",
+        "snapshot_date": "2026-07-13",
+        "context_snippet": ""
+      },
+      {
+        "address": "info@onwellbeing.com",
+        "confidence": "medium",
+        "source_url": "https://onwellbeing.com",
+        "source_type": "archived",
+        "snapshot_date": "2026-08-08",
+        "context_snippet": ""
+      }
+    ],
+    "role_emails": [
+      "info@onwellbeing.co.uk",
+      "info@onwellbeing.com"
+    ],
+    "email_candidates": [
+      {
+        "address": "moynihan@onwellbeing.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Niamh Moynihan",
+        "person_title": "Founder",
+        "source_url": "https://onwellbeing.com/meet-the-team",
+        "source_type": "archived",
+        "snapshot_date": "2024-06-23"
+      },
+      {
+        "address": "n.moynihan@onwellbeing.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Niamh Moynihan",
+        "person_title": "Founder",
+        "source_url": "https://onwellbeing.com/meet-the-team",
+        "source_type": "archived",
+        "snapshot_date": "2024-06-23"
+      },
+      {
+        "address": "niamh.moynihan@onwellbeing.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Niamh Moynihan",
+        "person_title": "Founder",
+        "source_url": "https://onwellbeing.com/meet-the-team",
+        "source_type": "archived",
+        "snapshot_date": "2024-06-23"
+      },
+      {
+        "address": "niamh@onwellbeing.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Niamh Moynihan",
+        "person_title": "Founder",
+        "source_url": "https://onwellbeing.com/meet-the-team",
+        "source_type": "archived",
+        "snapshot_date": "2024-06-23"
+      },
+      {
+        "address": "niamh_moynihan@onwellbeing.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Niamh Moynihan",
+        "person_title": "Founder",
+        "source_url": "https://onwellbeing.com/meet-the-team",
+        "source_type": "archived",
+        "snapshot_date": "2024-06-23"
+      },
+      {
+        "address": "niamhm@onwellbeing.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Niamh Moynihan",
+        "person_title": "Founder",
+        "source_url": "https://onwellbeing.com/meet-the-team",
+        "source_type": "archived",
+        "snapshot_date": "2024-06-23"
+      }
+    ],
+    "contact_pages": [
+      {
+        "url": "https://onwellbeing.com",
+        "page_type": "home",
+        "source_type": "archived",
+        "snapshot_date": "2026-08-08"
+      },
+      {
+        "url": "https://onwellbeing.com/meet-the-team",
+        "page_type": "team",
+        "source_type": "archived",
+        "snapshot_date": "2024-06-23"
+      },
+      {
+        "url": "https://onwellbeing.com/in-the-press",
+        "page_type": "press",
+        "source_type": "archived",
+        "snapshot_date": "2026-08-08"
+      },
+      {
+        "url": "https://onwellbeing.com/media-enquiries",
+        "page_type": "contact",
+        "source_type": "archived",
+        "snapshot_date": "2026-07-13"
+      },
+      {
+        "url": "https://onwellbeing.com/",
+        "page_type": "home",
+        "source_type": "archived",
+        "snapshot_date": "2026-08-08"
+      },
+      {
+        "url": "https://onwellbeing.com/how-it-works",
+        "page_type": "other",
+        "source_type": "archived",
+        "snapshot_date": "2026-07-13"
+      },
+      {
+        "url": "https://onwellbeing.com/your-toolbox",
+        "page_type": "other",
+        "source_type": "archived",
+        "snapshot_date": "2026-08-08"
+      },
+      {
+        "url": "https://onwellbeing.com/your-space",
+        "page_type": "other",
+        "source_type": "archived",
+        "snapshot_date": "2026-06-08"
+      },
+      {
+        "url": "https://onwellbeing.com/your-community",
+        "page_type": "other",
+        "source_type": "archived",
+        "snapshot_date": "2026-06-08"
+      },
+      {
+        "url": "https://onwellbeing.com/insights",
+        "page_type": "other",
+        "source_type": "archived",
+        "snapshot_date": "2026-08-08"
+      },
+      {
+        "url": "https://onwellbeing.com/articles",
+        "page_type": "other",
+        "source_type": "archived",
+        "snapshot_date": "2026-03-11"
+      },
+      {
+        "url": "https://onwellbeing.com/upcoming-events",
+        "page_type": "other",
+        "source_type": "archived",
+        "snapshot_date": "2026-07-13"
+      },
+      {
+        "url": "https://onwellbeing.com/past-webinars",
+        "page_type": "other",
+        "source_type": "archived",
+        "snapshot_date": "2026-07-13"
+      },
+      {
+        "url": "https://onwellbeing.com/for-business",
+        "page_type": "other",
+        "source_type": "archived",
+        "snapshot_date": "2026-05-11"
+      },
+      {
+        "url": "https://onwellbeing.com/for-business/employees",
+        "page_type": "other",
+        "source_type": "archived",
+        "snapshot_date": "2026-06-08"
+      },
+      {
+        "url": "https://onwellbeing.com/for-business/resources/employee-burnout",
+        "page_type": "other",
+        "source_type": "archived",
+        "snapshot_date": "2026-07-13"
+      },
+      {
+        "url": "https://onwellbeing.com/general-enquiries",
+        "page_type": "contact",
+        "source_type": "archived",
+        "snapshot_date": "2026-06-08"
+      },
+      {
+        "url": "https://onwellbeing.com/newsletter-signup",
+        "page_type": "press",
+        "source_type": "archived",
+        "snapshot_date": "2026-08-08"
+      },
+      {
+        "url": "https://onwellbeing.com/learning-hub",
+        "page_type": "other",
+        "source_type": "archived",
+        "snapshot_date": "2026-05-11"
+      },
+      {
+        "url": "https://onwellbeing.com/whitepaper",
+        "page_type": "other",
+        "source_type": "archived",
+        "snapshot_date": "2026-07-13"
+      },
+      {
+        "url": "https://onwellbeing.com/privacy-policy",
+        "page_type": "legal",
+        "source_type": "archived",
+        "snapshot_date": "2026-07-13"
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Discover the ultimate mental health support system. A unique skills-based, science-led platform that\u2019s good for employees\u2019 wellbeing and good for business.",
+    "source_urls": [
+      "https://onwellbeing.com",
+      "https://onwellbeing.com/",
+      "https://onwellbeing.com/privacy-policy"
+    ],
+    "reason": "no_named_contacts",
+    "pages_fetched": 63,
+    "keenable_credits_used": 0,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "proairsuspension.com",
+    "company_name": "PROAIR SUSPENSION",
+    "website": "https://proairsuspension.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [
+      {
+        "address": "aaron.lundy@proairsuspension.com",
+        "confidence": "high",
+        "source_url": "https://proairsuspension.com/policies/privacy-policy",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "cise any of the rights available to you, please email us at aaron.lundy@proairsuspension.com. You can find our other contact details on our contact info"
+      }
+    ],
+    "role_emails": [
+      "aaron.lundy@proairsuspension.com"
+    ],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://proairsuspension.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://proairsuspension.com/pages/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://proairsuspension.com/?view=proair-catalog#load-support",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://proairsuspension.com/pages/about-proair",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://proairsuspension.com/collections/all",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://proairsuspension.com/cart",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://proairsuspension.com/#signup",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://proairsuspension.com/",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://proairsuspension.com/?view=proair-catalog",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://proairsuspension.com/?view=proair-catalog#Banner-template--28218775142500__launch_fitment",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://proairsuspension.com/?view=proair-air-volume",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://proairsuspension.com/?view=proair-item-15460287578212",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://proairsuspension.com/?view=proair-item-15460287479908",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://proairsuspension.com/?view=proair-item-15460287414372",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://proairsuspension.com/?view=proair-item-15460287447140",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://proairsuspension.com/?view=proair-item-15460287545444",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://proairsuspension.com/?view=proair-item-15460287512676",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://proairsuspension.com/policies/privacy-policy",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [
+      {
+        "page_url": "https://proairsuspension.com/pages/contact",
+        "action": "/contact#template--28247695360100__contact_form_QkxQTX-contact",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      }
+    ],
+    "company_summary": "Restore or upgrade your vehicle's air suspension with ProAIR. Shop aftermarket compressors, air bags, and complete systems with fitment-guaranteed parts for your year, make, and model.",
+    "source_urls": [
+      "https://proairsuspension.com/policies/privacy-policy"
+    ],
+    "reason": "no_named_contacts",
+    "pages_fetched": 45,
+    "keenable_credits_used": 0,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "roundcue.com",
+    "company_name": "ROUNDCUE",
+    "website": "https://roundcue.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://roundcue.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://roundcue.com/join",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://roundcue.com/teacher",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Teacher-led prompts for classroom discussion and vocabulary practice. Students join a class by room code without an account.",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 31,
+    "keenable_credits_used": 3,
+    "keenable_pages_checked": 1
+  },
+  {
+    "company_domain": "silveysolutions.com",
+    "company_name": "SILVEY SOLUTIONS",
+    "website": "https://silveysolutions.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [
+      {
+        "address": "admin@silveysolutions.com",
+        "confidence": "highest",
+        "source_url": "https://silveysolutions.com/contact",
+        "source_type": "archived",
+        "snapshot_date": "2024-02-28",
+        "context_snippet": "to discover how our data services can benefit your company. admin@silveysolutions.com Submit Thanks for submitting! Olathe, Kansas United States"
+      }
+    ],
+    "role_emails": [
+      "admin@silveysolutions.com"
+    ],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://silveysolutions.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://silveysolutions.com/contact",
+        "page_type": "contact",
+        "source_type": "archived",
+        "snapshot_date": "2024-02-28"
+      },
+      {
+        "url": "https://silveysolutions.com/about",
+        "page_type": "about",
+        "source_type": "archived",
+        "snapshot_date": "2025-02-18"
+      },
+      {
+        "url": "https://silveysolutions.com/cdn-cgi/l/email-protection",
+        "page_type": "other",
+        "source_type": "archived",
+        "snapshot_date": "2025-11-13"
+      },
+      {
+        "url": "https://silveysolutions.com/cdn-cgi/l/email-protection#e283868f8b8ca2918b8e94879b918d8e97968b8d8c91cc818d8f",
+        "page_type": "other",
+        "source_type": "archived",
+        "snapshot_date": "2025-11-13"
+      }
+    ],
+    "contact_forms": [
+      {
+        "page_url": "https://silveysolutions.com",
+        "action": "",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://silveysolutions.com/contact",
+        "action": "",
+        "method": "GET",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      }
+    ],
+    "company_summary": "Silvey Solutions offers data science consulting, analytics, and training services to help businesses unlock the power of their data.",
+    "source_urls": [
+      "https://silveysolutions.com",
+      "https://silveysolutions.com/contact"
+    ],
+    "reason": "no_named_contacts",
+    "pages_fetched": 30,
+    "keenable_credits_used": 0,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "simplefrat.com",
+    "company_name": "IowaComputerGurus, Inc.",
+    "website": "https://www.simplefrat.com/",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "identity_domain_mismatch",
+    "pages_fetched": 1
+  },
+  {
+    "company_domain": "smartrfsolutions.com",
+    "company_name": "SmartRF Solutions LLC",
+    "website": "http://www.smartrfsolutions.com/",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [
+      {
+        "address": "info@smartrfsolutions.com",
+        "confidence": "highest",
+        "source_url": "http://www.smartrfsolutions.com/",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": ""
+      },
+      {
+        "address": "support@smartrfsolutions.com",
+        "confidence": "highest",
+        "source_url": "http://www.smartrfsolutions.com/",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "you feel we are not abiding by this policy, contact us at support@smartrfsolutions.com . \u00a9 SmartRF Solutions. All Rights Reser"
+      }
+    ],
+    "role_emails": [
+      "info@smartrfsolutions.com",
+      "support@smartrfsolutions.com"
+    ],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "http://www.smartrfsolutions.com/",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "SmartRF Solutions - Simple solutions for complex processes. Mobile apps, IoT, and Blockchain development.",
+    "source_urls": [
+      "http://www.smartrfsolutions.com/"
+    ],
+    "reason": "no_named_contacts",
+    "pages_fetched": 41,
+    "keenable_credits_used": 0,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "storqlabs.com",
+    "company_name": "Storq Labs BV",
+    "website": "https://clarity-reader.storqlabs.com/",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [
+      {
+        "address": "hello@storqlabs.com",
+        "confidence": "high",
+        "source_url": "https://clarity-reader.storqlabs.com/",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": ""
+      }
+    ],
+    "role_emails": [
+      "hello@storqlabs.com"
+    ],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://clarity-reader.storqlabs.com/",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://clarity-reader.storqlabs.com/landing/clarity-reader/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Transform cluttered webpages into clean, readable text. One tap removes ads and distractions. Customize fonts, themes, and spacing. $0.99 one-time.",
+    "source_urls": [
+      "https://clarity-reader.storqlabs.com/",
+      "https://clarity-reader.storqlabs.com/landing/clarity-reader/"
+    ],
+    "reason": "no_named_contacts",
+    "pages_fetched": 37,
+    "keenable_credits_used": 0,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "synctohealth.com",
+    "company_name": "Ricardo Dantas Goncalves",
+    "website": "https://synctohealth.com/",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "identity_domain_mismatch",
+    "pages_fetched": 1
+  },
+  {
+    "company_domain": "tcloudbaseapp.com",
+    "company_name": "\u665f\u8c6a \u674e",
+    "website": "https://race-recorder-prod-7dpmv3c4700c9-1404147088.tcloudbaseapp.com/promo/en.html?v=20261031",
+    "status": "error",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "tls_error",
+    "pages_fetched": 2
+  },
+  {
+    "company_domain": "teesight.com",
+    "company_name": "TEESIGHT",
+    "website": "https://teesight.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [
+      {
+        "address": "privacy@teesight.com",
+        "confidence": "high",
+        "source_url": "https://teesight.com/privacy",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "r our data practices, please contact us at: TeeSight Email: privacy@teesight.com Website: teesight.com TeeSight\u2122 Member retention intelligen"
+      },
+      {
+        "address": "support@teesight.com",
+        "confidence": "high",
+        "source_url": "https://teesight.com/terms",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "erms of Service, please contact us: TeeSight Support Email: support@teesight.com \u2190 Back to Home TeeSight\u2122 Member retention intelligence for"
+      }
+    ],
+    "role_emails": [
+      "privacy@teesight.com",
+      "support@teesight.com"
+    ],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://teesight.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://teesight.com/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://teesight.com/login",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://teesight.com/",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://teesight.com/privacy",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://teesight.com/terms",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [
+      {
+        "page_url": "https://teesight.com",
+        "action": "",
+        "method": "GET",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": true
+      },
+      {
+        "page_url": "https://teesight.com/contact",
+        "action": "",
+        "method": "GET",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": true
+      },
+      {
+        "page_url": "https://teesight.com/",
+        "action": "",
+        "method": "GET",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": true
+      }
+    ],
+    "company_summary": "TeeSight flags golf club members who are drifting away, explains why, and tells you who to call first, from the tee sheet, point-of-sale and event data you already have.",
+    "source_urls": [
+      "https://teesight.com/privacy",
+      "https://teesight.com/terms"
+    ],
+    "reason": "no_named_contacts",
+    "pages_fetched": 32,
+    "keenable_credits_used": 0,
+    "keenable_pages_checked": 0
+  }
+]
