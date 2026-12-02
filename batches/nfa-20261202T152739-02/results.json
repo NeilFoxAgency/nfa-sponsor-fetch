@@ -1,0 +1,4488 @@
+[
+  {
+    "company_domain": "amgdetection.com",
+    "company_name": "AMG DETECTION",
+    "website": "https://amgdetection.com",
+    "status": "error",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "http_403",
+    "pages_fetched": 2
+  },
+  {
+    "company_domain": "atwe.com",
+    "company_name": "ATWE",
+    "website": "https://atwe.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [
+      {
+        "address": "privacy@atwe.com",
+        "confidence": "high",
+        "source_url": "https://atwe.com/privacy.html",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "pp. 10. Contact Questions about privacy? Reach us at privacy@atwe.com . \u00a9 Atwe \u00b7 Terms of Service \u00b7 Home"
+      },
+      {
+        "address": "support@atwe.com",
+        "confidence": "high",
+        "source_url": "https://atwe.com/terms.html",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "12. Contact Questions about these Terms? Reach us at support@atwe.com . \u00a9 Atwe \u00b7 Privacy Policy \u00b7 Home"
+      }
+    ],
+    "role_emails": [
+      "privacy@atwe.com",
+      "support@atwe.com"
+    ],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://atwe.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://atwe.com/support",
+        "page_type": "support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://atwe.com/team",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://atwe.com/help",
+        "page_type": "support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://atwe.com/support/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://atwe.com/terms.html",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://atwe.com/privacy.html",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://atwe.com?login=1",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://atwe.com/guidelines.html",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "The network built for business. Connect, message, hire, sell and grow, all in one place.",
+    "source_urls": [
+      "https://atwe.com/terms.html",
+      "https://atwe.com/privacy.html",
+      "https://atwe.com/guidelines.html"
+    ],
+    "reason": "no_named_contacts",
+    "pages_fetched": 32,
+    "keenable_credits_used": 0,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "campsite.com",
+    "company_name": "CAMPSITE",
+    "website": "https://campsite.com",
+    "status": "found",
+    "contacts": [
+      {
+        "name": "Brian Lovin",
+        "title": "Ceo",
+        "email": "brian@campsite.com",
+        "source_url": "https://campsite.com/dpa"
+      }
+    ],
+    "people": [
+      {
+        "name": "Brian Lovin",
+        "title": "Ceo",
+        "email": "brian@campsite.com",
+        "source_url": "https://campsite.com/dpa"
+      }
+    ],
+    "emails": [
+      {
+        "address": "support@campsite.com",
+        "confidence": "highest",
+        "source_url": "https://campsite.com/follow/github",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "ite https://threads.net/trycampsite support@campsite.com Overview"
+      },
+      {
+        "address": "brian@campsite.com",
+        "confidence": "high",
+        "source_url": "https://campsite.com/dpa",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "y be hereafter designated by either Party: Brian Lovin, CEO brian@campsite.com 2261 Market Street #10319 San Francisco, CA 94114 10.2. Thi"
+      }
+    ],
+    "role_emails": [
+      "support@campsite.com"
+    ],
+    "email_candidates": [
+      {
+        "address": "b.fritz@campsite.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Benedict Fritz",
+        "person_title": "Co-Founder",
+        "source_url": "https://campsite.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "b.lovin@campsite.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Brian Lovin",
+        "person_title": "Co-Founder",
+        "source_url": "https://campsite.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "benedict.fritz@campsite.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Benedict Fritz",
+        "person_title": "Co-Founder",
+        "source_url": "https://campsite.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "benedict@campsite.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Benedict Fritz",
+        "person_title": "Co-Founder",
+        "source_url": "https://campsite.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "benedict_fritz@campsite.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Benedict Fritz",
+        "person_title": "Co-Founder",
+        "source_url": "https://campsite.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "benedictf@campsite.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Benedict Fritz",
+        "person_title": "Co-Founder",
+        "source_url": "https://campsite.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "brian.lovin@campsite.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Brian Lovin",
+        "person_title": "Co-Founder",
+        "source_url": "https://campsite.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "brian@campsite.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Brian Lovin",
+        "person_title": "Co-Founder",
+        "source_url": "https://campsite.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "brian_lovin@campsite.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Brian Lovin",
+        "person_title": "Co-Founder",
+        "source_url": "https://campsite.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "brianl@campsite.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Brian Lovin",
+        "person_title": "Co-Founder",
+        "source_url": "https://campsite.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "fritz@campsite.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Benedict Fritz",
+        "person_title": "Co-Founder",
+        "source_url": "https://campsite.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "lovin@campsite.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Brian Lovin",
+        "person_title": "Co-Founder",
+        "source_url": "https://campsite.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "m.operations@campsite.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Manager Strategy Operations",
+        "person_title": "President",
+        "source_url": "https://campsite.com/follow/linkedin",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "manager.operations@campsite.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Manager Strategy Operations",
+        "person_title": "President",
+        "source_url": "https://campsite.com/follow/linkedin",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "manager@campsite.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Manager Strategy Operations",
+        "person_title": "President",
+        "source_url": "https://campsite.com/follow/linkedin",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "manager_operations@campsite.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Manager Strategy Operations",
+        "person_title": "President",
+        "source_url": "https://campsite.com/follow/linkedin",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "managero@campsite.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Manager Strategy Operations",
+        "person_title": "President",
+        "source_url": "https://campsite.com/follow/linkedin",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "operations@campsite.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Manager Strategy Operations",
+        "person_title": "President",
+        "source_url": "https://campsite.com/follow/linkedin",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "p.richelsen@campsite.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Peer Richelsen",
+        "person_title": "Co-Founder",
+        "source_url": "https://campsite.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "peer.richelsen@campsite.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Peer Richelsen",
+        "person_title": "Co-Founder",
+        "source_url": "https://campsite.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "peer@campsite.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Peer Richelsen",
+        "person_title": "Co-Founder",
+        "source_url": "https://campsite.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "peer_richelsen@campsite.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Peer Richelsen",
+        "person_title": "Co-Founder",
+        "source_url": "https://campsite.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "peerr@campsite.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Peer Richelsen",
+        "person_title": "Co-Founder",
+        "source_url": "https://campsite.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "richelsen@campsite.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Peer Richelsen",
+        "person_title": "Co-Founder",
+        "source_url": "https://campsite.com",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_pages": [
+      {
+        "url": "https://campsite.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://campsite.com/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://campsite.com/support",
+        "page_type": "support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://campsite.com/",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://campsite.com/blog",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://campsite.com/changelog",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.campsite.com/blog/campsite-winding-down",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://campsite.com/follow/threads",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://campsite.com/follow/linkedin",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://campsite.com/follow/github",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://campsite.com/privacy",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://campsite.com/terms",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://campsite.com/dpa",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://campsite.com/cookies",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [
+      {
+        "page_url": "https://campsite.com/contact",
+        "action": "",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://campsite.com/support",
+        "action": "",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      }
+    ],
+    "company_summary": "Campsite is designed for distributed teams to cut through the noise of daily work \u2014 move faster with more transparent, organized, and thoughtful conversations.",
+    "source_urls": [
+      "https://campsite.com/follow/github",
+      "https://campsite.com/privacy",
+      "https://campsite.com/terms",
+      "https://campsite.com/dpa"
+    ],
+    "reason": null,
+    "pages_fetched": 41,
+    "keenable_credits_used": 0,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "delvekin.com",
+    "company_name": "DELVEKIN",
+    "website": "https://delvekin.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://delvekin.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Build your dungeon. Command your monsters. Stop the heroes. Welcome to DelveKin.",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 29,
+    "keenable_credits_used": 5,
+    "keenable_pages_checked": 3
+  },
+  {
+    "company_domain": "digui.co",
+    "company_name": "DIGUI",
+    "website": "https://digui.co",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [
+      {
+        "address": "support@digui.ai",
+        "confidence": "highest",
+        "source_url": "https://digui.co",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "a real call. Call Your Receptionist digui \u00a9 2026 Digui LLC support@digui.ai +1 888-804-4237 English English Espa\u00f1ol Fran\u00e7ais Catal\u00e0 Pro"
+      },
+      {
+        "address": "recap@digui.ai",
+        "confidence": "high",
+        "source_url": "https://digui.co/faq/",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "hing booked or promised, and what to do next) by email from recap@digui.ai, by text from Digui's number, or both. It's sent even when"
+      },
+      {
+        "address": "u003e@digui.ai",
+        "confidence": "high",
+        "source_url": "https://digui.co/faq/",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": ""
+      }
+    ],
+    "role_emails": [
+      "recap@digui.ai",
+      "support@digui.ai",
+      "u003e@digui.ai"
+    ],
+    "email_candidates": [
+      {
+        "address": "a.italiano@digui.co",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Angolo Italiano",
+        "person_title": "Owner",
+        "source_url": "https://digui.co",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "angolo.italiano@digui.co",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Angolo Italiano",
+        "person_title": "Owner",
+        "source_url": "https://digui.co",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "angolo@digui.co",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Angolo Italiano",
+        "person_title": "Owner",
+        "source_url": "https://digui.co",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "angolo_italiano@digui.co",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Angolo Italiano",
+        "person_title": "Owner",
+        "source_url": "https://digui.co",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "angoloi@digui.co",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Angolo Italiano",
+        "person_title": "Owner",
+        "source_url": "https://digui.co",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "italiano@digui.co",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Angolo Italiano",
+        "person_title": "Owner",
+        "source_url": "https://digui.co",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "medina@digui.co",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Ronald Medina",
+        "person_title": "Founder",
+        "source_url": "https://digui.co",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "r.medina@digui.co",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Ronald Medina",
+        "person_title": "Founder",
+        "source_url": "https://digui.co",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "ronald.medina@digui.co",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Ronald Medina",
+        "person_title": "Founder",
+        "source_url": "https://digui.co",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "ronald@digui.co",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Ronald Medina",
+        "person_title": "Founder",
+        "source_url": "https://digui.co",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "ronald_medina@digui.co",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Ronald Medina",
+        "person_title": "Founder",
+        "source_url": "https://digui.co",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "ronaldm@digui.co",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Ronald Medina",
+        "person_title": "Founder",
+        "source_url": "https://digui.co",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_pages": [
+      {
+        "url": "https://digui.co",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://digui.co/",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://digui.co/ai-receptionist/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://digui.co/website-chat/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://digui.co/outbound-calls/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://digui.co/whatsapp/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://digui.co/iphone-app/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://digui.co/appointment-booking/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://digui.co/after-hours-answering/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://digui.co/bring-your-own-tools/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://digui.co/gyms/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://digui.co/restaurants/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://digui.co/clinics/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://digui.co/salons/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://digui.co/dental-offices/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://digui.co/veterinary-clinics/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://digui.co/law-firms/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://digui.co/real-estate/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://digui.co/property-managers/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://digui.co/insurance-agents/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://digui.co/plumbers/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://digui.co/hvac/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://digui.co/electricians/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://digui.co/contractors/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://digui.co/roofers/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://digui.co/cleaning-companies/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://digui.co/locksmiths/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://digui.co/auto-repair/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://digui.co/online-stores/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://digui.co/accountants/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://digui.co/industries/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://digui.co/pricing/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://digui.co/faq/",
+        "page_type": "support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://digui.co/login/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://digui.co/dashboard/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://digui.co/customers/zar-del-fitness/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://digui.co/customers/langolo-italiano/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://digui.co/es/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://digui.co/fr/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://digui.co/ca/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://digui.co/ai-receptionist/home-services/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://digui.co/ai-receptionist/dental/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://digui.co/ai-receptionist/salons/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://digui.co/compare/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://digui.co/compare/rosie/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://digui.co/compare/dialzara/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://digui.co/compare/goodcall/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://digui.co/compare/my-ai-front-desk/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://digui.co/compare/upfirst/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://digui.co/compare/smith-ai/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Try Digui's AI receptionist free in 30 seconds. It answers calls in multiple languages, books appointments, and transfers callers to your team.",
+    "source_urls": [
+      "https://digui.co",
+      "https://digui.co/",
+      "https://digui.co/ai-receptionist/",
+      "https://digui.co/website-chat/",
+      "https://digui.co/outbound-calls/",
+      "https://digui.co/whatsapp/",
+      "https://digui.co/iphone-app/",
+      "https://digui.co/appointment-booking/",
+      "https://digui.co/after-hours-answering/",
+      "https://digui.co/bring-your-own-tools/",
+      "https://digui.co/gyms/",
+      "https://digui.co/restaurants/",
+      "https://digui.co/clinics/",
+      "https://digui.co/salons/",
+      "https://digui.co/dental-offices/",
+      "https://digui.co/veterinary-clinics/",
+      "https://digui.co/law-firms/",
+      "https://digui.co/real-estate/",
+      "https://digui.co/property-managers/",
+      "https://digui.co/insurance-agents/",
+      "https://digui.co/plumbers/",
+      "https://digui.co/hvac/",
+      "https://digui.co/electricians/",
+      "https://digui.co/contractors/",
+      "https://digui.co/roofers/",
+      "https://digui.co/cleaning-companies/",
+      "https://digui.co/locksmiths/",
+      "https://digui.co/auto-repair/",
+      "https://digui.co/online-stores/",
+      "https://digui.co/accountants/",
+      "https://digui.co/industries/",
+      "https://digui.co/pricing/",
+      "https://digui.co/faq/",
+      "https://digui.co/login/",
+      "https://digui.co/dashboard/",
+      "https://digui.co/customers/zar-del-fitness/",
+      "https://digui.co/customers/langolo-italiano/",
+      "https://digui.co/es/",
+      "https://digui.co/fr/",
+      "https://digui.co/ca/",
+      "https://digui.co/ai-receptionist/home-services/",
+      "https://digui.co/ai-receptionist/dental/",
+      "https://digui.co/ai-receptionist/salons/",
+      "https://digui.co/compare/",
+      "https://digui.co/compare/rosie/",
+      "https://digui.co/compare/dialzara/",
+      "https://digui.co/compare/goodcall/",
+      "https://digui.co/compare/my-ai-front-desk/",
+      "https://digui.co/compare/upfirst/",
+      "https://digui.co/compare/smith-ai/"
+    ],
+    "reason": "no_named_contacts",
+    "pages_fetched": 77,
+    "keenable_credits_used": 0,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "globalleadersmagazine.com",
+    "company_name": "GLOBAL LEADERS MAGAZINE",
+    "website": "https://globalleadersmagazine.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [
+      {
+        "address": "info@globalleadersmagazine.com",
+        "confidence": "high",
+        "source_url": "https://globalleadersmagazine.com/contact",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "ries or feedback regarding our content, please email us at [info@globalleadersmagazine.com]. Subscription Support: If you have questions or need a"
+      }
+    ],
+    "role_emails": [
+      "info@globalleadersmagazine.com"
+    ],
+    "email_candidates": [
+      {
+        "address": "achievement@globalleadersmagazine.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Presidential Lifetime Achievement",
+        "person_title": "Founder",
+        "source_url": "https://globalleadersmagazine.com/her-excellency-dr-theresa-a-moseley-a-life-of-service-leadership-and-peace/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "b.gilbert@globalleadersmagazine.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "By Mercy Gilbert",
+        "person_title": "President",
+        "source_url": "https://globalleadersmagazine.com/category/articles/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "b.prof@globalleadersmagazine.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "But Prof",
+        "person_title": "Founder",
+        "source_url": "https://globalleadersmagazine.com/are-we-still-thinking-for-ourselves-prof-dr-stoyana-natseva-on-ai-critical-thinking-identity-and-human-agency/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "but.prof@globalleadersmagazine.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "But Prof",
+        "person_title": "Founder",
+        "source_url": "https://globalleadersmagazine.com/are-we-still-thinking-for-ourselves-prof-dr-stoyana-natseva-on-ai-critical-thinking-identity-and-human-agency/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "but@globalleadersmagazine.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "But Prof",
+        "person_title": "Founder",
+        "source_url": "https://globalleadersmagazine.com/are-we-still-thinking-for-ourselves-prof-dr-stoyana-natseva-on-ai-critical-thinking-identity-and-human-agency/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "but_prof@globalleadersmagazine.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "But Prof",
+        "person_title": "Founder",
+        "source_url": "https://globalleadersmagazine.com/are-we-still-thinking-for-ourselves-prof-dr-stoyana-natseva-on-ai-critical-thinking-identity-and-human-agency/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "butp@globalleadersmagazine.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "But Prof",
+        "person_title": "Founder",
+        "source_url": "https://globalleadersmagazine.com/are-we-still-thinking-for-ourselves-prof-dr-stoyana-natseva-on-ai-critical-thinking-identity-and-human-agency/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "by.gilbert@globalleadersmagazine.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "By Mercy Gilbert",
+        "person_title": "President",
+        "source_url": "https://globalleadersmagazine.com/category/articles/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "by@globalleadersmagazine.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "By Mercy Gilbert",
+        "person_title": "President",
+        "source_url": "https://globalleadersmagazine.com/category/articles/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "by_gilbert@globalleadersmagazine.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "By Mercy Gilbert",
+        "person_title": "President",
+        "source_url": "https://globalleadersmagazine.com/category/articles/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "byg@globalleadersmagazine.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "By Mercy Gilbert",
+        "person_title": "President",
+        "source_url": "https://globalleadersmagazine.com/category/articles/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "c.reese@globalleadersmagazine.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Catrina Reese",
+        "person_title": "Founder",
+        "source_url": "https://globalleadersmagazine.com/the-woman-who-holds-the-day-together-dr-catrina-holman-reese/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "catrina.reese@globalleadersmagazine.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Catrina Reese",
+        "person_title": "Founder",
+        "source_url": "https://globalleadersmagazine.com/the-woman-who-holds-the-day-together-dr-catrina-holman-reese/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "catrina@globalleadersmagazine.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Catrina Reese",
+        "person_title": "Founder",
+        "source_url": "https://globalleadersmagazine.com/the-woman-who-holds-the-day-together-dr-catrina-holman-reese/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "catrina_reese@globalleadersmagazine.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Catrina Reese",
+        "person_title": "Founder",
+        "source_url": "https://globalleadersmagazine.com/the-woman-who-holds-the-day-together-dr-catrina-holman-reese/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "catrinar@globalleadersmagazine.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Catrina Reese",
+        "person_title": "Founder",
+        "source_url": "https://globalleadersmagazine.com/the-woman-who-holds-the-day-together-dr-catrina-holman-reese/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "coach@globalleadersmagazine.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "The Momentum Coach",
+        "person_title": "Owner",
+        "source_url": "https://globalleadersmagazine.com/women-emerge-inc-elevation-life-momentum-coaching-renowned-organizations-committed-to-empowering-women/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "cycle@globalleadersmagazine.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Top Revenue Cycle",
+        "person_title": "Ceo",
+        "source_url": "https://globalleadersmagazine.com/elite-revenue-recovery-llc-transforming-healthcare-organizations-through-expert-revenue-cycle-management/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "e.momentum@globalleadersmagazine.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Elevation Life Momentum",
+        "person_title": "Founder",
+        "source_url": "https://globalleadersmagazine.com/women-emerge-inc-elevation-life-momentum-coaching-renowned-organizations-committed-to-empowering-women/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "e.recovery@globalleadersmagazine.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Elite Revenue Recovery",
+        "person_title": "Founder",
+        "source_url": "https://globalleadersmagazine.com/elite-revenue-recovery-llc-transforming-healthcare-organizations-through-expert-revenue-cycle-management/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "elevation.momentum@globalleadersmagazine.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Elevation Life Momentum",
+        "person_title": "Founder",
+        "source_url": "https://globalleadersmagazine.com/women-emerge-inc-elevation-life-momentum-coaching-renowned-organizations-committed-to-empowering-women/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "elevation@globalleadersmagazine.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Elevation Life Momentum",
+        "person_title": "Founder",
+        "source_url": "https://globalleadersmagazine.com/women-emerge-inc-elevation-life-momentum-coaching-renowned-organizations-committed-to-empowering-women/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "elevation_momentum@globalleadersmagazine.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Elevation Life Momentum",
+        "person_title": "Founder",
+        "source_url": "https://globalleadersmagazine.com/women-emerge-inc-elevation-life-momentum-coaching-renowned-organizations-committed-to-empowering-women/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "elevationm@globalleadersmagazine.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Elevation Life Momentum",
+        "person_title": "Founder",
+        "source_url": "https://globalleadersmagazine.com/women-emerge-inc-elevation-life-momentum-coaching-renowned-organizations-committed-to-empowering-women/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "elite.recovery@globalleadersmagazine.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Elite Revenue Recovery",
+        "person_title": "Founder",
+        "source_url": "https://globalleadersmagazine.com/elite-revenue-recovery-llc-transforming-healthcare-organizations-through-expert-revenue-cycle-management/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "elite@globalleadersmagazine.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Elite Revenue Recovery",
+        "person_title": "Founder",
+        "source_url": "https://globalleadersmagazine.com/elite-revenue-recovery-llc-transforming-healthcare-organizations-through-expert-revenue-cycle-management/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "elite_recovery@globalleadersmagazine.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Elite Revenue Recovery",
+        "person_title": "Founder",
+        "source_url": "https://globalleadersmagazine.com/elite-revenue-recovery-llc-transforming-healthcare-organizations-through-expert-revenue-cycle-management/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "eliter@globalleadersmagazine.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Elite Revenue Recovery",
+        "person_title": "Founder",
+        "source_url": "https://globalleadersmagazine.com/elite-revenue-recovery-llc-transforming-healthcare-organizations-through-expert-revenue-cycle-management/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "f.life@globalleadersmagazine.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "From Happy Life",
+        "person_title": "Founder",
+        "source_url": "https://globalleadersmagazine.com/are-we-still-thinking-for-ourselves-prof-dr-stoyana-natseva-on-ai-critical-thinking-identity-and-human-agency/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "face@globalleadersmagazine.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "International Face",
+        "person_title": "Ceo",
+        "source_url": "https://globalleadersmagazine.com/her-excellency-dr-theresa-a-moseley-a-life-of-service-leadership-and-peace/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "from.life@globalleadersmagazine.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "From Happy Life",
+        "person_title": "Founder",
+        "source_url": "https://globalleadersmagazine.com/are-we-still-thinking-for-ourselves-prof-dr-stoyana-natseva-on-ai-critical-thinking-identity-and-human-agency/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "from@globalleadersmagazine.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "From Happy Life",
+        "person_title": "Founder",
+        "source_url": "https://globalleadersmagazine.com/are-we-still-thinking-for-ourselves-prof-dr-stoyana-natseva-on-ai-critical-thinking-identity-and-human-agency/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "from_life@globalleadersmagazine.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "From Happy Life",
+        "person_title": "Founder",
+        "source_url": "https://globalleadersmagazine.com/are-we-still-thinking-for-ourselves-prof-dr-stoyana-natseva-on-ai-critical-thinking-identity-and-human-agency/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "froml@globalleadersmagazine.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "From Happy Life",
+        "person_title": "Founder",
+        "source_url": "https://globalleadersmagazine.com/are-we-still-thinking-for-ourselves-prof-dr-stoyana-natseva-on-ai-critical-thinking-identity-and-human-agency/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "gilbert@globalleadersmagazine.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "By Mercy Gilbert",
+        "person_title": "President",
+        "source_url": "https://globalleadersmagazine.com/category/articles/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "i.face@globalleadersmagazine.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "International Face",
+        "person_title": "Ceo",
+        "source_url": "https://globalleadersmagazine.com/her-excellency-dr-theresa-a-moseley-a-life-of-service-leadership-and-peace/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "international.face@globalleadersmagazine.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "International Face",
+        "person_title": "Ceo",
+        "source_url": "https://globalleadersmagazine.com/her-excellency-dr-theresa-a-moseley-a-life-of-service-leadership-and-peace/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "international@globalleadersmagazine.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "International Face",
+        "person_title": "Ceo",
+        "source_url": "https://globalleadersmagazine.com/her-excellency-dr-theresa-a-moseley-a-life-of-service-leadership-and-peace/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "international_face@globalleadersmagazine.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "International Face",
+        "person_title": "Ceo",
+        "source_url": "https://globalleadersmagazine.com/her-excellency-dr-theresa-a-moseley-a-life-of-service-leadership-and-peace/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "internationalf@globalleadersmagazine.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "International Face",
+        "person_title": "Ceo",
+        "source_url": "https://globalleadersmagazine.com/her-excellency-dr-theresa-a-moseley-a-life-of-service-leadership-and-peace/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "life@globalleadersmagazine.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "From Happy Life",
+        "person_title": "Founder",
+        "source_url": "https://globalleadersmagazine.com/are-we-still-thinking-for-ourselves-prof-dr-stoyana-natseva-on-ai-critical-thinking-identity-and-human-agency/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "momentum@globalleadersmagazine.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Elevation Life Momentum",
+        "person_title": "Founder",
+        "source_url": "https://globalleadersmagazine.com/women-emerge-inc-elevation-life-momentum-coaching-renowned-organizations-committed-to-empowering-women/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "natseva@globalleadersmagazine.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Stoyana Natseva",
+        "person_title": "Founder",
+        "source_url": "https://globalleadersmagazine.com/are-we-still-thinking-for-ourselves-prof-dr-stoyana-natseva-on-ai-critical-thinking-identity-and-human-agency/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "p.achievement@globalleadersmagazine.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Presidential Lifetime Achievement",
+        "person_title": "Founder",
+        "source_url": "https://globalleadersmagazine.com/her-excellency-dr-theresa-a-moseley-a-life-of-service-leadership-and-peace/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "p.therapists@globalleadersmagazine.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Professional Therapists",
+        "person_title": "President",
+        "source_url": "https://globalleadersmagazine.com/are-we-still-thinking-for-ourselves-prof-dr-stoyana-natseva-on-ai-critical-thinking-identity-and-human-agency/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "path@globalleadersmagazine.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "The Wellness Path",
+        "person_title": "Founder",
+        "source_url": "https://globalleadersmagazine.com/category/articles/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "peace@globalleadersmagazine.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "United Nations Peace",
+        "person_title": "Chief Executive Officer",
+        "source_url": "https://globalleadersmagazine.com/her-excellency-dr-theresa-a-moseley-a-life-of-service-leadership-and-peace/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "presidential.achievement@globalleadersmagazine.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Presidential Lifetime Achievement",
+        "person_title": "Founder",
+        "source_url": "https://globalleadersmagazine.com/her-excellency-dr-theresa-a-moseley-a-life-of-service-leadership-and-peace/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "presidential@globalleadersmagazine.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Presidential Lifetime Achievement",
+        "person_title": "Founder",
+        "source_url": "https://globalleadersmagazine.com/her-excellency-dr-theresa-a-moseley-a-life-of-service-leadership-and-peace/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "presidential_achievement@globalleadersmagazine.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Presidential Lifetime Achievement",
+        "person_title": "Founder",
+        "source_url": "https://globalleadersmagazine.com/her-excellency-dr-theresa-a-moseley-a-life-of-service-leadership-and-peace/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "presidentiala@globalleadersmagazine.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Presidential Lifetime Achievement",
+        "person_title": "Founder",
+        "source_url": "https://globalleadersmagazine.com/her-excellency-dr-theresa-a-moseley-a-life-of-service-leadership-and-peace/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "prof@globalleadersmagazine.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "But Prof",
+        "person_title": "Founder",
+        "source_url": "https://globalleadersmagazine.com/are-we-still-thinking-for-ourselves-prof-dr-stoyana-natseva-on-ai-critical-thinking-identity-and-human-agency/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "professional.therapists@globalleadersmagazine.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Professional Therapists",
+        "person_title": "President",
+        "source_url": "https://globalleadersmagazine.com/are-we-still-thinking-for-ourselves-prof-dr-stoyana-natseva-on-ai-critical-thinking-identity-and-human-agency/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "professional@globalleadersmagazine.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Professional Therapists",
+        "person_title": "President",
+        "source_url": "https://globalleadersmagazine.com/are-we-still-thinking-for-ourselves-prof-dr-stoyana-natseva-on-ai-critical-thinking-identity-and-human-agency/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "professional_therapists@globalleadersmagazine.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Professional Therapists",
+        "person_title": "President",
+        "source_url": "https://globalleadersmagazine.com/are-we-still-thinking-for-ourselves-prof-dr-stoyana-natseva-on-ai-critical-thinking-identity-and-human-agency/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "professionalt@globalleadersmagazine.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Professional Therapists",
+        "person_title": "President",
+        "source_url": "https://globalleadersmagazine.com/are-we-still-thinking-for-ourselves-prof-dr-stoyana-natseva-on-ai-critical-thinking-identity-and-human-agency/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "recovery@globalleadersmagazine.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Elite Revenue Recovery",
+        "person_title": "Founder",
+        "source_url": "https://globalleadersmagazine.com/elite-revenue-recovery-llc-transforming-healthcare-organizations-through-expert-revenue-cycle-management/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "reese@globalleadersmagazine.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Catrina Reese",
+        "person_title": "Founder",
+        "source_url": "https://globalleadersmagazine.com/the-woman-who-holds-the-day-together-dr-catrina-holman-reese/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "s.natseva@globalleadersmagazine.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Stoyana Natseva",
+        "person_title": "Founder",
+        "source_url": "https://globalleadersmagazine.com/are-we-still-thinking-for-ourselves-prof-dr-stoyana-natseva-on-ai-critical-thinking-identity-and-human-agency/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "stoyana.natseva@globalleadersmagazine.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Stoyana Natseva",
+        "person_title": "Founder",
+        "source_url": "https://globalleadersmagazine.com/are-we-still-thinking-for-ourselves-prof-dr-stoyana-natseva-on-ai-critical-thinking-identity-and-human-agency/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "stoyana@globalleadersmagazine.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Stoyana Natseva",
+        "person_title": "Founder",
+        "source_url": "https://globalleadersmagazine.com/are-we-still-thinking-for-ourselves-prof-dr-stoyana-natseva-on-ai-critical-thinking-identity-and-human-agency/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "stoyana_natseva@globalleadersmagazine.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Stoyana Natseva",
+        "person_title": "Founder",
+        "source_url": "https://globalleadersmagazine.com/are-we-still-thinking-for-ourselves-prof-dr-stoyana-natseva-on-ai-critical-thinking-identity-and-human-agency/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "stoyanan@globalleadersmagazine.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Stoyana Natseva",
+        "person_title": "Founder",
+        "source_url": "https://globalleadersmagazine.com/are-we-still-thinking-for-ourselves-prof-dr-stoyana-natseva-on-ai-critical-thinking-identity-and-human-agency/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "t.coach@globalleadersmagazine.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "The Momentum Coach",
+        "person_title": "Owner",
+        "source_url": "https://globalleadersmagazine.com/women-emerge-inc-elevation-life-momentum-coaching-renowned-organizations-committed-to-empowering-women/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "t.cycle@globalleadersmagazine.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Top Revenue Cycle",
+        "person_title": "Ceo",
+        "source_url": "https://globalleadersmagazine.com/elite-revenue-recovery-llc-transforming-healthcare-organizations-through-expert-revenue-cycle-management/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "t.path@globalleadersmagazine.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "The Wellness Path",
+        "person_title": "Founder",
+        "source_url": "https://globalleadersmagazine.com/category/articles/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "the.coach@globalleadersmagazine.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "The Momentum Coach",
+        "person_title": "Owner",
+        "source_url": "https://globalleadersmagazine.com/women-emerge-inc-elevation-life-momentum-coaching-renowned-organizations-committed-to-empowering-women/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "the.path@globalleadersmagazine.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "The Wellness Path",
+        "person_title": "Founder",
+        "source_url": "https://globalleadersmagazine.com/category/articles/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "the@globalleadersmagazine.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "The Wellness Path",
+        "person_title": "Founder",
+        "source_url": "https://globalleadersmagazine.com/category/articles/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "the_coach@globalleadersmagazine.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "The Momentum Coach",
+        "person_title": "Owner",
+        "source_url": "https://globalleadersmagazine.com/women-emerge-inc-elevation-life-momentum-coaching-renowned-organizations-committed-to-empowering-women/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "the_path@globalleadersmagazine.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "The Wellness Path",
+        "person_title": "Founder",
+        "source_url": "https://globalleadersmagazine.com/category/articles/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "thec@globalleadersmagazine.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "The Momentum Coach",
+        "person_title": "Owner",
+        "source_url": "https://globalleadersmagazine.com/women-emerge-inc-elevation-life-momentum-coaching-renowned-organizations-committed-to-empowering-women/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "thep@globalleadersmagazine.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "The Wellness Path",
+        "person_title": "Founder",
+        "source_url": "https://globalleadersmagazine.com/category/articles/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "therapists@globalleadersmagazine.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Professional Therapists",
+        "person_title": "President",
+        "source_url": "https://globalleadersmagazine.com/are-we-still-thinking-for-ourselves-prof-dr-stoyana-natseva-on-ai-critical-thinking-identity-and-human-agency/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "top.cycle@globalleadersmagazine.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Top Revenue Cycle",
+        "person_title": "Ceo",
+        "source_url": "https://globalleadersmagazine.com/elite-revenue-recovery-llc-transforming-healthcare-organizations-through-expert-revenue-cycle-management/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "top@globalleadersmagazine.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Top Revenue Cycle",
+        "person_title": "Ceo",
+        "source_url": "https://globalleadersmagazine.com/elite-revenue-recovery-llc-transforming-healthcare-organizations-through-expert-revenue-cycle-management/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "top_cycle@globalleadersmagazine.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Top Revenue Cycle",
+        "person_title": "Ceo",
+        "source_url": "https://globalleadersmagazine.com/elite-revenue-recovery-llc-transforming-healthcare-organizations-through-expert-revenue-cycle-management/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "topc@globalleadersmagazine.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Top Revenue Cycle",
+        "person_title": "Ceo",
+        "source_url": "https://globalleadersmagazine.com/elite-revenue-recovery-llc-transforming-healthcare-organizations-through-expert-revenue-cycle-management/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "u.peace@globalleadersmagazine.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "United Nations Peace",
+        "person_title": "Chief Executive Officer",
+        "source_url": "https://globalleadersmagazine.com/her-excellency-dr-theresa-a-moseley-a-life-of-service-leadership-and-peace/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "united.peace@globalleadersmagazine.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "United Nations Peace",
+        "person_title": "Chief Executive Officer",
+        "source_url": "https://globalleadersmagazine.com/her-excellency-dr-theresa-a-moseley-a-life-of-service-leadership-and-peace/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "united@globalleadersmagazine.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "United Nations Peace",
+        "person_title": "Chief Executive Officer",
+        "source_url": "https://globalleadersmagazine.com/her-excellency-dr-theresa-a-moseley-a-life-of-service-leadership-and-peace/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "united_peace@globalleadersmagazine.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "United Nations Peace",
+        "person_title": "Chief Executive Officer",
+        "source_url": "https://globalleadersmagazine.com/her-excellency-dr-theresa-a-moseley-a-life-of-service-leadership-and-peace/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "unitedp@globalleadersmagazine.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "United Nations Peace",
+        "person_title": "Chief Executive Officer",
+        "source_url": "https://globalleadersmagazine.com/her-excellency-dr-theresa-a-moseley-a-life-of-service-leadership-and-peace/",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_pages": [
+      {
+        "url": "https://globalleadersmagazine.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://globalleadersmagazine.com/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://globalleadersmagazine.com/about",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://globalleadersmagazine.com/contact-us",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://globalleadersmagazine.com/about-us",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://globalleadersmagazine.com/pages/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://globalleadersmagazine.com/pages/contact-us",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://globalleadersmagazine.com/support/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://globalleadersmagazine.com/about-us/",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://globalleadersmagazine.com/contact-us/",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://globalleadersmagazine.com/her-excellency-dr-theresa-a-moseley-a-life-of-service-leadership-and-peace/",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://globalleadersmagazine.com/her-excellency-dr-theresa-a-moseley-a-life-of-service-leadership-and-peace/#respond",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://globalleadersmagazine.com/elite-revenue-recovery-llc-transforming-healthcare-organizations-through-expert-revenue-cycle-management/",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://globalleadersmagazine.com/elite-revenue-recovery-llc-transforming-healthcare-organizations-through-expert-revenue-cycle-management/#respond",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://globalleadersmagazine.com/author/thepkmediagmail-com/",
+        "page_type": "press",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://globalleadersmagazine.com/advertisement/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://globalleadersmagazine.com/",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://globalleadersmagazine.com/news/",
+        "page_type": "press",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://globalleadersmagazine.com/privacy-policy/",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://globalleadersmagazine.com/category/articles/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://globalleadersmagazine.com/category/home/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://globalleadersmagazine.com/author/global-leaders/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://globalleadersmagazine.com/the-village-she-built-a-daughter-on-her-mothers-courage/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://globalleadersmagazine.com/the-village-she-built-a-daughter-on-her-mothers-courage/#respond",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://globalleadersmagazine.com/elisabeth-gabauer-the-woman-who-stopped-being-nice/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://globalleadersmagazine.com/elisabeth-gabauer-the-woman-who-stopped-being-nice/#respond",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://globalleadersmagazine.com/the-road-less-rescued-mehrban-sadiqs-race-against-time/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://globalleadersmagazine.com/the-road-less-rescued-mehrban-sadiqs-race-against-time/#respond",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://globalleadersmagazine.com/the-woman-who-holds-the-day-together-dr-catrina-holman-reese/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://globalleadersmagazine.com/category/business/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://globalleadersmagazine.com/category/news/",
+        "page_type": "press",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://globalleadersmagazine.com/the-woman-who-holds-the-day-together-dr-catrina-holman-reese/#respond",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://globalleadersmagazine.com/dr-lisa-daniel-phd-an-accomplished-revenue-cycle-rcm-leader-2/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://globalleadersmagazine.com/dr-lisa-daniel-phd-an-accomplished-revenue-cycle-rcm-leader-2/#respond",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://globalleadersmagazine.com/women-emerge-inc-elevation-life-momentum-coaching-renowned-organizations-committed-to-empowering-women/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://globalleadersmagazine.com/women-emerge-inc-elevation-life-momentum-coaching-renowned-organizations-committed-to-empowering-women/#respond",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://globalleadersmagazine.com/are-we-still-thinking-for-ourselves-prof-dr-stoyana-natseva-on-ai-critical-thinking-identity-and-human-agency/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://globalleadersmagazine.com/category/tech/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://globalleadersmagazine.com/are-we-still-thinking-for-ourselves-prof-dr-stoyana-natseva-on-ai-critical-thinking-identity-and-human-agency/#respond",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://globalleadersmagazine.com/from-kerala-to-the-kuwaiti-desert-sreedevi-prasanth-and-the-quiet-work-of-powering-the-remote/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://globalleadersmagazine.com/from-kerala-to-the-kuwaiti-desert-sreedevi-prasanth-and-the-quiet-work-of-powering-the-remote/#respond",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://globalleadersmagazine.com/almaha-al-jassim-a-model-for-female-engineers-entrepreneurs-and-sustainability-ai-trainers/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://globalleadersmagazine.com/almaha-al-jassim-a-model-for-female-engineers-entrepreneurs-and-sustainability-ai-trainers/#respond",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://globalleadersmagazine.com/category/education/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://globalleadersmagazine.com/category/health/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://globalleadersmagazine.com/category/fashion/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://globalleadersmagazine.com/category/politics/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://globalleadersmagazine.com/category/awards-recognitions/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://globalleadersmagazine.com/promise-akwaowo-joins-the-foundever-ai100-uk-2026-as-enterprise-ai-shifts-from-experimentation-to-accountable-deployment/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://globalleadersmagazine.com/promise-akwaowo-joins-the-foundever-ai100-uk-2026-as-enterprise-ai-shifts-from-experimentation-to-accountable-deployment/#respond",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [
+      {
+        "page_url": "https://globalleadersmagazine.com/contact",
+        "action": "/contact-us/#wpcf7-f134-p19-o1",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://globalleadersmagazine.com/contact-us",
+        "action": "/contact-us/#wpcf7-f134-p19-o1",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://globalleadersmagazine.com/pages/contact",
+        "action": "/contact-us/#wpcf7-f134-p19-o1",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://globalleadersmagazine.com/pages/contact-us",
+        "action": "/contact-us/#wpcf7-f134-p19-o1",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://globalleadersmagazine.com/support/contact",
+        "action": "/contact-us/#wpcf7-f134-p19-o1",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://globalleadersmagazine.com/contact-us/",
+        "action": "/contact-us/#wpcf7-f134-p19-o1",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://globalleadersmagazine.com/her-excellency-dr-theresa-a-moseley-a-life-of-service-leadership-and-peace/",
+        "action": "https://globalleadersmagazine.com/wp-comments-post.php",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://globalleadersmagazine.com/her-excellency-dr-theresa-a-moseley-a-life-of-service-leadership-and-peace/#respond",
+        "action": "https://globalleadersmagazine.com/wp-comments-post.php",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://globalleadersmagazine.com/elite-revenue-recovery-llc-transforming-healthcare-organizations-through-expert-revenue-cycle-management/",
+        "action": "https://globalleadersmagazine.com/wp-comments-post.php",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://globalleadersmagazine.com/elite-revenue-recovery-llc-transforming-healthcare-organizations-through-expert-revenue-cycle-management/#respond",
+        "action": "https://globalleadersmagazine.com/wp-comments-post.php",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://globalleadersmagazine.com/the-village-she-built-a-daughter-on-her-mothers-courage/",
+        "action": "https://globalleadersmagazine.com/wp-comments-post.php",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://globalleadersmagazine.com/the-village-she-built-a-daughter-on-her-mothers-courage/#respond",
+        "action": "https://globalleadersmagazine.com/wp-comments-post.php",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://globalleadersmagazine.com/elisabeth-gabauer-the-woman-who-stopped-being-nice/",
+        "action": "https://globalleadersmagazine.com/wp-comments-post.php",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://globalleadersmagazine.com/elisabeth-gabauer-the-woman-who-stopped-being-nice/#respond",
+        "action": "https://globalleadersmagazine.com/wp-comments-post.php",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://globalleadersmagazine.com/the-road-less-rescued-mehrban-sadiqs-race-against-time/",
+        "action": "https://globalleadersmagazine.com/wp-comments-post.php",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://globalleadersmagazine.com/the-road-less-rescued-mehrban-sadiqs-race-against-time/#respond",
+        "action": "https://globalleadersmagazine.com/wp-comments-post.php",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://globalleadersmagazine.com/the-woman-who-holds-the-day-together-dr-catrina-holman-reese/",
+        "action": "https://globalleadersmagazine.com/wp-comments-post.php",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://globalleadersmagazine.com/the-woman-who-holds-the-day-together-dr-catrina-holman-reese/#respond",
+        "action": "https://globalleadersmagazine.com/wp-comments-post.php",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://globalleadersmagazine.com/dr-lisa-daniel-phd-an-accomplished-revenue-cycle-rcm-leader-2/",
+        "action": "https://globalleadersmagazine.com/wp-comments-post.php",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://globalleadersmagazine.com/dr-lisa-daniel-phd-an-accomplished-revenue-cycle-rcm-leader-2/#respond",
+        "action": "https://globalleadersmagazine.com/wp-comments-post.php",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://globalleadersmagazine.com/women-emerge-inc-elevation-life-momentum-coaching-renowned-organizations-committed-to-empowering-women/",
+        "action": "https://globalleadersmagazine.com/wp-comments-post.php",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://globalleadersmagazine.com/women-emerge-inc-elevation-life-momentum-coaching-renowned-organizations-committed-to-empowering-women/#respond",
+        "action": "https://globalleadersmagazine.com/wp-comments-post.php",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://globalleadersmagazine.com/are-we-still-thinking-for-ourselves-prof-dr-stoyana-natseva-on-ai-critical-thinking-identity-and-human-agency/",
+        "action": "https://globalleadersmagazine.com/wp-comments-post.php",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://globalleadersmagazine.com/are-we-still-thinking-for-ourselves-prof-dr-stoyana-natseva-on-ai-critical-thinking-identity-and-human-agency/#respond",
+        "action": "https://globalleadersmagazine.com/wp-comments-post.php",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://globalleadersmagazine.com/from-kerala-to-the-kuwaiti-desert-sreedevi-prasanth-and-the-quiet-work-of-powering-the-remote/",
+        "action": "https://globalleadersmagazine.com/wp-comments-post.php",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://globalleadersmagazine.com/from-kerala-to-the-kuwaiti-desert-sreedevi-prasanth-and-the-quiet-work-of-powering-the-remote/#respond",
+        "action": "https://globalleadersmagazine.com/wp-comments-post.php",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://globalleadersmagazine.com/almaha-al-jassim-a-model-for-female-engineers-entrepreneurs-and-sustainability-ai-trainers/",
+        "action": "https://globalleadersmagazine.com/wp-comments-post.php",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://globalleadersmagazine.com/almaha-al-jassim-a-model-for-female-engineers-entrepreneurs-and-sustainability-ai-trainers/#respond",
+        "action": "https://globalleadersmagazine.com/wp-comments-post.php",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://globalleadersmagazine.com/promise-akwaowo-joins-the-foundever-ai100-uk-2026-as-enterprise-ai-shifts-from-experimentation-to-accountable-deployment/",
+        "action": "https://globalleadersmagazine.com/wp-comments-post.php",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://globalleadersmagazine.com/promise-akwaowo-joins-the-foundever-ai100-uk-2026-as-enterprise-ai-shifts-from-experimentation-to-accountable-deployment/#respond",
+        "action": "https://globalleadersmagazine.com/wp-comments-post.php",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      }
+    ],
+    "company_summary": null,
+    "source_urls": [
+      "https://globalleadersmagazine.com/contact",
+      "https://globalleadersmagazine.com/contact-us",
+      "https://globalleadersmagazine.com/pages/contact",
+      "https://globalleadersmagazine.com/pages/contact-us",
+      "https://globalleadersmagazine.com/support/contact",
+      "https://globalleadersmagazine.com/contact-us/"
+    ],
+    "reason": "no_named_contacts",
+    "pages_fetched": 70,
+    "keenable_credits_used": 0,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "jobkore.com",
+    "company_name": "JOBKORE",
+    "website": "https://jobkore.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [
+      {
+        "address": "a.consent@jobkore.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Auth Consent",
+        "person_title": "Owner",
+        "source_url": "https://jobkore.com/support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "admin@jobkore.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Platform Admin",
+        "person_title": "Owner",
+        "source_url": "https://jobkore.com/support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "auth.consent@jobkore.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Auth Consent",
+        "person_title": "Owner",
+        "source_url": "https://jobkore.com/support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "auth@jobkore.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Auth Consent",
+        "person_title": "Owner",
+        "source_url": "https://jobkore.com/support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "auth_consent@jobkore.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Auth Consent",
+        "person_title": "Owner",
+        "source_url": "https://jobkore.com/support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "authc@jobkore.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Auth Consent",
+        "person_title": "Owner",
+        "source_url": "https://jobkore.com/support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "c.import@jobkore.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Customer Import",
+        "person_title": "Owner",
+        "source_url": "https://jobkore.com/support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "c.log@jobkore.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Call Log",
+        "person_title": "Owner",
+        "source_url": "https://jobkore.com/support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "c.portal@jobkore.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Customer Portal",
+        "person_title": "Owner",
+        "source_url": "https://jobkore.com/support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "call.log@jobkore.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Call Log",
+        "person_title": "Owner",
+        "source_url": "https://jobkore.com/support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "call@jobkore.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Call Log",
+        "person_title": "Owner",
+        "source_url": "https://jobkore.com/support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "call_log@jobkore.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Call Log",
+        "person_title": "Owner",
+        "source_url": "https://jobkore.com/support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "calll@jobkore.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Call Log",
+        "person_title": "Owner",
+        "source_url": "https://jobkore.com/support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "catalog@jobkore.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Service Catalog",
+        "person_title": "Owner",
+        "source_url": "https://jobkore.com/support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "center@jobkore.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Messaging Center",
+        "person_title": "Owner",
+        "source_url": "https://jobkore.com/support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "consent@jobkore.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Auth Consent",
+        "person_title": "Owner",
+        "source_url": "https://jobkore.com/support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "customer.import@jobkore.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Customer Import",
+        "person_title": "Owner",
+        "source_url": "https://jobkore.com/support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "customer.portal@jobkore.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Customer Portal",
+        "person_title": "Owner",
+        "source_url": "https://jobkore.com/support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "customer@jobkore.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Customer Import",
+        "person_title": "Owner",
+        "source_url": "https://jobkore.com/support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "customer_import@jobkore.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Customer Import",
+        "person_title": "Owner",
+        "source_url": "https://jobkore.com/support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "customer_portal@jobkore.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Customer Portal",
+        "person_title": "Owner",
+        "source_url": "https://jobkore.com/support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "customeri@jobkore.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Customer Import",
+        "person_title": "Owner",
+        "source_url": "https://jobkore.com/support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "customerp@jobkore.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Customer Portal",
+        "person_title": "Owner",
+        "source_url": "https://jobkore.com/support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "detail@jobkore.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Inspection Detail",
+        "person_title": "Owner",
+        "source_url": "https://jobkore.com/support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "f.live@jobkore.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Fleet Live",
+        "person_title": "Owner",
+        "source_url": "https://jobkore.com/support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "f.password@jobkore.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Forgot Password",
+        "person_title": "Owner",
+        "source_url": "https://jobkore.com/support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "fleet.live@jobkore.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Fleet Live",
+        "person_title": "Owner",
+        "source_url": "https://jobkore.com/support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "fleet@jobkore.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Fleet Live",
+        "person_title": "Owner",
+        "source_url": "https://jobkore.com/support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "fleet_live@jobkore.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Fleet Live",
+        "person_title": "Owner",
+        "source_url": "https://jobkore.com/support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "fleetl@jobkore.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Fleet Live",
+        "person_title": "Owner",
+        "source_url": "https://jobkore.com/support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "forgot.password@jobkore.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Forgot Password",
+        "person_title": "Owner",
+        "source_url": "https://jobkore.com/support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "forgot@jobkore.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Forgot Password",
+        "person_title": "Owner",
+        "source_url": "https://jobkore.com/support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "forgot_password@jobkore.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Forgot Password",
+        "person_title": "Owner",
+        "source_url": "https://jobkore.com/support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "forgotp@jobkore.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Forgot Password",
+        "person_title": "Owner",
+        "source_url": "https://jobkore.com/support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "form@jobkore.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Inspection Form",
+        "person_title": "Owner",
+        "source_url": "https://jobkore.com/support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "history@jobkore.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Trap Check History",
+        "person_title": "Owner",
+        "source_url": "https://jobkore.com/support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "i.detail@jobkore.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Inspection Detail",
+        "person_title": "Owner",
+        "source_url": "https://jobkore.com/support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "i.form@jobkore.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Inspection Form",
+        "person_title": "Owner",
+        "source_url": "https://jobkore.com/support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "import@jobkore.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Customer Import",
+        "person_title": "Owner",
+        "source_url": "https://jobkore.com/support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "inspection.detail@jobkore.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Inspection Detail",
+        "person_title": "Owner",
+        "source_url": "https://jobkore.com/support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "inspection.form@jobkore.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Inspection Form",
+        "person_title": "Owner",
+        "source_url": "https://jobkore.com/support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "inspection@jobkore.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Inspection Detail",
+        "person_title": "Owner",
+        "source_url": "https://jobkore.com/support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "inspection_detail@jobkore.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Inspection Detail",
+        "person_title": "Owner",
+        "source_url": "https://jobkore.com/support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "inspection_form@jobkore.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Inspection Form",
+        "person_title": "Owner",
+        "source_url": "https://jobkore.com/support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "inspectiond@jobkore.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Inspection Detail",
+        "person_title": "Owner",
+        "source_url": "https://jobkore.com/support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "inspectionf@jobkore.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Inspection Form",
+        "person_title": "Owner",
+        "source_url": "https://jobkore.com/support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "live@jobkore.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Fleet Live",
+        "person_title": "Owner",
+        "source_url": "https://jobkore.com/support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "log@jobkore.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Call Log",
+        "person_title": "Owner",
+        "source_url": "https://jobkore.com/support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "m.center@jobkore.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Messaging Center",
+        "person_title": "Owner",
+        "source_url": "https://jobkore.com/support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "messaging.center@jobkore.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Messaging Center",
+        "person_title": "Owner",
+        "source_url": "https://jobkore.com/support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "messaging@jobkore.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Messaging Center",
+        "person_title": "Owner",
+        "source_url": "https://jobkore.com/support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "messaging_center@jobkore.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Messaging Center",
+        "person_title": "Owner",
+        "source_url": "https://jobkore.com/support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "messagingc@jobkore.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Messaging Center",
+        "person_title": "Owner",
+        "source_url": "https://jobkore.com/support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "o.profile@jobkore.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Onboarding Profile",
+        "person_title": "Owner",
+        "source_url": "https://jobkore.com/support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "onboarding.profile@jobkore.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Onboarding Profile",
+        "person_title": "Owner",
+        "source_url": "https://jobkore.com/support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "onboarding@jobkore.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Onboarding Profile",
+        "person_title": "Owner",
+        "source_url": "https://jobkore.com/support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "onboarding_profile@jobkore.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Onboarding Profile",
+        "person_title": "Owner",
+        "source_url": "https://jobkore.com/support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "onboardingp@jobkore.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Onboarding Profile",
+        "person_title": "Owner",
+        "source_url": "https://jobkore.com/support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "p.admin@jobkore.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Platform Admin",
+        "person_title": "Owner",
+        "source_url": "https://jobkore.com/support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "password@jobkore.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Forgot Password",
+        "person_title": "Owner",
+        "source_url": "https://jobkore.com/support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "platform.admin@jobkore.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Platform Admin",
+        "person_title": "Owner",
+        "source_url": "https://jobkore.com/support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "platform@jobkore.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Platform Admin",
+        "person_title": "Owner",
+        "source_url": "https://jobkore.com/support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "platform_admin@jobkore.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Platform Admin",
+        "person_title": "Owner",
+        "source_url": "https://jobkore.com/support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "platforma@jobkore.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Platform Admin",
+        "person_title": "Owner",
+        "source_url": "https://jobkore.com/support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "portal@jobkore.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Customer Portal",
+        "person_title": "Owner",
+        "source_url": "https://jobkore.com/support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "profile@jobkore.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Onboarding Profile",
+        "person_title": "Owner",
+        "source_url": "https://jobkore.com/support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "r.password@jobkore.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Reset Password",
+        "person_title": "Owner",
+        "source_url": "https://jobkore.com/support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "reminders@jobkore.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Trigger Reminders",
+        "person_title": "Owner",
+        "source_url": "https://jobkore.com/support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "reset.password@jobkore.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Reset Password",
+        "person_title": "Owner",
+        "source_url": "https://jobkore.com/support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "reset@jobkore.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Reset Password",
+        "person_title": "Owner",
+        "source_url": "https://jobkore.com/support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "reset_password@jobkore.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Reset Password",
+        "person_title": "Owner",
+        "source_url": "https://jobkore.com/support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "resetp@jobkore.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Reset Password",
+        "person_title": "Owner",
+        "source_url": "https://jobkore.com/support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "s.catalog@jobkore.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Service Catalog",
+        "person_title": "Owner",
+        "source_url": "https://jobkore.com/support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "s.test@jobkore.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Style Test",
+        "person_title": "Owner",
+        "source_url": "https://jobkore.com/support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "service.catalog@jobkore.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Service Catalog",
+        "person_title": "Owner",
+        "source_url": "https://jobkore.com/support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "service@jobkore.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Service Catalog",
+        "person_title": "Owner",
+        "source_url": "https://jobkore.com/support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "service_catalog@jobkore.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Service Catalog",
+        "person_title": "Owner",
+        "source_url": "https://jobkore.com/support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "servicec@jobkore.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Service Catalog",
+        "person_title": "Owner",
+        "source_url": "https://jobkore.com/support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "settings@jobkore.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Tenant Settings",
+        "person_title": "Owner",
+        "source_url": "https://jobkore.com/support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "style.test@jobkore.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Style Test",
+        "person_title": "Owner",
+        "source_url": "https://jobkore.com/support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "style@jobkore.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Style Test",
+        "person_title": "Owner",
+        "source_url": "https://jobkore.com/support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "style_test@jobkore.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Style Test",
+        "person_title": "Owner",
+        "source_url": "https://jobkore.com/support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "stylet@jobkore.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Style Test",
+        "person_title": "Owner",
+        "source_url": "https://jobkore.com/support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "t.history@jobkore.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Trap Check History",
+        "person_title": "Owner",
+        "source_url": "https://jobkore.com/support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "t.reminders@jobkore.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Trigger Reminders",
+        "person_title": "Owner",
+        "source_url": "https://jobkore.com/support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "t.settings@jobkore.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Tenant Settings",
+        "person_title": "Owner",
+        "source_url": "https://jobkore.com/support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "t.test@jobkore.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Tracking Test",
+        "person_title": "Owner",
+        "source_url": "https://jobkore.com/support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "tenant.settings@jobkore.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Tenant Settings",
+        "person_title": "Owner",
+        "source_url": "https://jobkore.com/support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "tenant@jobkore.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Tenant Settings",
+        "person_title": "Owner",
+        "source_url": "https://jobkore.com/support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "tenant_settings@jobkore.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Tenant Settings",
+        "person_title": "Owner",
+        "source_url": "https://jobkore.com/support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "tenants@jobkore.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Tenant Settings",
+        "person_title": "Owner",
+        "source_url": "https://jobkore.com/support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "test@jobkore.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Style Test",
+        "person_title": "Owner",
+        "source_url": "https://jobkore.com/support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "tracking.test@jobkore.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Tracking Test",
+        "person_title": "Owner",
+        "source_url": "https://jobkore.com/support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "tracking@jobkore.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Tracking Test",
+        "person_title": "Owner",
+        "source_url": "https://jobkore.com/support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "tracking_test@jobkore.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Tracking Test",
+        "person_title": "Owner",
+        "source_url": "https://jobkore.com/support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "trackingt@jobkore.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Tracking Test",
+        "person_title": "Owner",
+        "source_url": "https://jobkore.com/support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "trap.history@jobkore.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Trap Check History",
+        "person_title": "Owner",
+        "source_url": "https://jobkore.com/support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "trap@jobkore.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Trap Check History",
+        "person_title": "Owner",
+        "source_url": "https://jobkore.com/support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "trap_history@jobkore.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Trap Check History",
+        "person_title": "Owner",
+        "source_url": "https://jobkore.com/support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "traph@jobkore.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Trap Check History",
+        "person_title": "Owner",
+        "source_url": "https://jobkore.com/support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "trigger.reminders@jobkore.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Trigger Reminders",
+        "person_title": "Owner",
+        "source_url": "https://jobkore.com/support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "trigger@jobkore.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Trigger Reminders",
+        "person_title": "Owner",
+        "source_url": "https://jobkore.com/support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "trigger_reminders@jobkore.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Trigger Reminders",
+        "person_title": "Owner",
+        "source_url": "https://jobkore.com/support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "triggerr@jobkore.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Trigger Reminders",
+        "person_title": "Owner",
+        "source_url": "https://jobkore.com/support",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_pages": [
+      {
+        "url": "https://jobkore.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://jobkore.com/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://jobkore.com/support",
+        "page_type": "support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://jobkore.com/about",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://jobkore.com/team",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://jobkore.com/contact-us",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://jobkore.com/contactus",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://jobkore.com/about-us",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://jobkore.com/our-team",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://jobkore.com/meet-the-team",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://jobkore.com/leadership",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://jobkore.com/founders",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://jobkore.com/people",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://jobkore.com/staff",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://jobkore.com/press",
+        "page_type": "press",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://jobkore.com/media",
+        "page_type": "press",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://jobkore.com/help",
+        "page_type": "support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://jobkore.com/company",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://jobkore.com/who-we-are",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://jobkore.com/our-story",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://jobkore.com/our-mission",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://jobkore.com/get-in-touch",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://jobkore.com/reach-us",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://jobkore.com/enquiries",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://jobkore.com/impressum",
+        "page_type": "press",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://jobkore.com/pages/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://jobkore.com/pages/contact-us",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://jobkore.com/support/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://jobkore.com/AIAssistant",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://jobkore.com/Appointments",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://jobkore.com/CallLog",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://jobkore.com/CustomerImport",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://jobkore.com/Customers",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://jobkore.com/Drivers",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://jobkore.com/Estimates",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://jobkore.com/Financials",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://jobkore.com/Fleet",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://jobkore.com/FleetLive",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://jobkore.com/Home",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://jobkore.com/InspectionDetail",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://jobkore.com/InspectionForm",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://jobkore.com/Inspections",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://jobkore.com/Invoices",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://jobkore.com/MessagingCenter",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://jobkore.com/Notifications",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://jobkore.com/OfflineManager",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://jobkore.com/OnboardingProfile",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://jobkore.com/Projects",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://jobkore.com/ServiceCatalog",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://jobkore.com/Settings",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "JobKore is built by a service business owner with a clear mission: give small businesses the power to grow and scale using affordable, practical tools\u2014while helping customers clearly understand every step of the service process.\nFrom simple scheduling to efficient inspections and fully transparent, ",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 52,
+    "keenable_credits_used": 3,
+    "keenable_pages_checked": 1
+  },
+  {
+    "company_domain": "outduet.com",
+    "company_name": "OUTDUET",
+    "website": "https://outduet.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [
+      {
+        "address": "hello@outduet.com",
+        "confidence": "high",
+        "source_url": "https://outduet.com/terms",
+        "source_type": "keenable",
+        "snapshot_date": null,
+        "context_snippet": ""
+      }
+    ],
+    "role_emails": [
+      "hello@outduet.com"
+    ],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://outduet.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://outduet.com/business#about",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://outduet.com/",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://outduet.com/search",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://outduet.com/how-it-works",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://outduet.com/business",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://outduet.com/#faq",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://outduet.com/sign-in",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://outduet.com/plan",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://outduet.com/things-to-do",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://outduet.com/plan?mode=just_us",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://outduet.com/plan?mode=just_me",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://outduet.com/plan?mode=with_kids",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://outduet.com/plan?mode=order_in",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://outduet.com/plan?mode=surprise_us",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://outduet.com/things-to-do/raleigh",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://outduet.com/things-to-do/cary",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://outduet.com/things-to-do/durham",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://outduet.com/things-to-do/apex",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://outduet.com/things-to-do/chapel-hill",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://outduet.com/date-night/raleigh",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://outduet.com/date-night/cary",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://outduet.com/date-night/durham",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://outduet.com/date-night/apex",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://outduet.com/date-night/chapel-hill",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://outduet.com/drop/raleigh",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://outduet.com/drop/cary",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://outduet.com/drop/durham",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://outduet.com/drop/apex",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://outduet.com/drop/charlotte",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://outduet.com/passport",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://outduet.com/wall",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://outduet.com/community",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://outduet.com/calendar",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://outduet.com/things-to-do/morrisville",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://outduet.com/things-to-do/carrboro",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://outduet.com/things-to-do/hillsborough",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://outduet.com/things-to-do/garner",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://outduet.com/things-to-do/holly-springs",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://outduet.com/things-to-do/fuquay-varina",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://outduet.com/things-to-do/wake-forest",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://outduet.com/things-to-do/knightdale",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://outduet.com/things-to-do/wendell",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://outduet.com/things-to-do/zebulon",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://outduet.com/things-to-do/rolesville",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://outduet.com/things-to-do/clayton",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://outduet.com/things-to-do/smithfield",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://outduet.com/things-to-do/selma",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://outduet.com/things-to-do/angier",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://outduet.com/things-to-do/pittsboro",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://outduet.com/terms",
+        "page_type": "legal",
+        "source_type": "keenable",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Discover date night ideas, family activities and fun things to do near you. Plan personalized weekends, explore local gems and create lasting memories together.",
+    "source_urls": [
+      "https://outduet.com/terms"
+    ],
+    "reason": "no_named_contacts",
+    "pages_fetched": 77,
+    "keenable_credits_used": 5,
+    "keenable_pages_checked": 3
+  },
+  {
+    "company_domain": "playerzedge.com",
+    "company_name": "PLAYERZ EDGE",
+    "website": "https://playerzedge.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://playerzedge.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://playerzedge.com/",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Sign up for our email list for updates, promotions, and more.",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 30,
+    "keenable_credits_used": 3,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "rynuu.com",
+    "company_name": "RYNUU",
+    "website": "https://rynuu.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [
+      {
+        "address": "admin@rynuu.com",
+        "confidence": "highest",
+        "source_url": "https://rynuu.com/policies",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "ask us to delete this information at any time by emailing admin@rynuu.com . Intake answers, check-ins, body weight, body measurements"
+      }
+    ],
+    "role_emails": [
+      "admin@rynuu.com"
+    ],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://rynuu.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://rynuu.com/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://rynuu.com/about",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://rynuu.com/cart",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://rynuu.com/",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://rynuu.com/stepping-into-2027",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://rynuu.com/nohibernation",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://rynuu.com/services-content",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://rynuu.com/customers",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://rynuu.com/policies",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://rynuu.com/delete-account",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Most people don't lose progress because they don't know what to do. They lose progress because consistency gets harder when life gets busy, the weather gets colder, and motivation fades.",
+    "source_urls": [
+      "https://rynuu.com",
+      "https://rynuu.com/contact",
+      "https://rynuu.com/about",
+      "https://rynuu.com/cart",
+      "https://rynuu.com/",
+      "https://rynuu.com/stepping-into-2027",
+      "https://rynuu.com/nohibernation",
+      "https://rynuu.com/services-content",
+      "https://rynuu.com/customers",
+      "https://rynuu.com/policies",
+      "https://rynuu.com/delete-account"
+    ],
+    "reason": "no_named_contacts",
+    "pages_fetched": 39,
+    "keenable_credits_used": 0,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "tilelujah.com",
+    "company_name": "TILELUJAH",
+    "website": "https://tilelujah.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [
+      {
+        "address": "support@tilelujah.com",
+        "confidence": "highest",
+        "source_url": "https://tilelujah.com",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "e it and stay, we earn too. Tile lujah Tiles. Pearls. Word. support@tilelujah.com Privacy Policy \u00b7 Terms of Service Tilelujah\u2122 \u00b7 \u00a9 2026 Desti"
+      }
+    ],
+    "role_emails": [
+      "support@tilelujah.com"
+    ],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://tilelujah.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://tilelujah.com/",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://tilelujah.com/privacy",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://tilelujah.com/terms",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Tilelujah is a Bible puzzle game. Match, build, and sort tiles, earn Pearls, and discover Scripture.",
+    "source_urls": [
+      "https://tilelujah.com",
+      "https://tilelujah.com/",
+      "https://tilelujah.com/privacy",
+      "https://tilelujah.com/terms"
+    ],
+    "reason": "no_named_contacts",
+    "pages_fetched": 31,
+    "keenable_credits_used": 0,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "yellow.com",
+    "company_name": "YELLOW.",
+    "website": "https://yellow.com",
+    "status": "error",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "challenge_page",
+    "pages_fetched": 2
+  }
+]
