@@ -1,0 +1,1388 @@
+[
+  {
+    "company_domain": "carters.com",
+    "company_name": "Carter's Retail, Inc.",
+    "website": "http://www.carters.com/",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [
+      {
+        "address": "appsupport@carters.com",
+        "confidence": "high",
+        "source_url": "http://www.carters.com/contact-us",
+        "source_type": "archived",
+        "snapshot_date": "2020-07-27",
+        "context_snippet": ""
+      },
+      {
+        "address": "contactus@carters.com",
+        "confidence": "high",
+        "source_url": "http://www.carters.com/contact-us",
+        "source_type": "archived",
+        "snapshot_date": "2020-07-27",
+        "context_snippet": ""
+      }
+    ],
+    "role_emails": [
+      "appsupport@carters.com",
+      "contactus@carters.com"
+    ],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "http://www.carters.com/",
+        "page_type": "home",
+        "source_type": "archived",
+        "snapshot_date": "2026-12-01"
+      },
+      {
+        "url": "http://www.carters.com/contact-us",
+        "page_type": "contact",
+        "source_type": "archived",
+        "snapshot_date": "2020-07-27"
+      },
+      {
+        "url": "http://www.carters.com/c/black-friday-deals",
+        "page_type": "other",
+        "source_type": "archived",
+        "snapshot_date": "2026-12-01"
+      },
+      {
+        "url": "http://www.carters.com/c/holiday-outfits-clothing",
+        "page_type": "other",
+        "source_type": "archived",
+        "snapshot_date": "2026-12-01"
+      },
+      {
+        "url": "http://www.carters.com/c/baby-girl-pajamas/f/fab/cotton",
+        "page_type": "other",
+        "source_type": "archived",
+        "snapshot_date": "2026-11-29"
+      },
+      {
+        "url": "http://www.carters.com/c/baby-girl-pajamas/f/fab/organic-cotton",
+        "page_type": "other",
+        "source_type": "archived",
+        "snapshot_date": "2026-11-20"
+      },
+      {
+        "url": "http://www.carters.com/c/baby-girl-pajamas/f/typ/Sleep-Bags",
+        "page_type": "other",
+        "source_type": "archived",
+        "snapshot_date": "2026-11-21"
+      },
+      {
+        "url": "http://www.carters.com/c/baby-girl-pajamas",
+        "page_type": "other",
+        "source_type": "archived",
+        "snapshot_date": "2026-11-29"
+      },
+      {
+        "url": "http://www.carters.com/c/baby-girl-graphic-tees",
+        "page_type": "other",
+        "source_type": "archived",
+        "snapshot_date": "2026-11-19"
+      },
+      {
+        "url": "http://www.carters.com/c/baby-girl-tops/f/typ/fashion-tops",
+        "page_type": "other",
+        "source_type": "archived",
+        "snapshot_date": "2026-11-19"
+      },
+      {
+        "url": "http://www.carters.com/c/baby-girl-sweaters",
+        "page_type": "other",
+        "source_type": "archived",
+        "snapshot_date": "2026-11-19"
+      },
+      {
+        "url": "http://www.carters.com/c/baby-girl-leggings",
+        "page_type": "other",
+        "source_type": "archived",
+        "snapshot_date": "2026-11-19"
+      },
+      {
+        "url": "http://www.carters.com/c/baby-girl-jeans",
+        "page_type": "other",
+        "source_type": "archived",
+        "snapshot_date": "2026-11-19"
+      },
+      {
+        "url": "http://www.carters.com/c/baby-girl-sweatpants",
+        "page_type": "other",
+        "source_type": "archived",
+        "snapshot_date": "2026-11-19"
+      },
+      {
+        "url": "http://www.carters.com/c/baby-girl-dresses/f/slv/long-sleeve",
+        "page_type": "other",
+        "source_type": "archived",
+        "snapshot_date": "2026-11-09"
+      },
+      {
+        "url": "http://www.carters.com/c/baby-girl-jackets/f/typ/parkas",
+        "page_type": "other",
+        "source_type": "archived",
+        "snapshot_date": "2026-11-09"
+      },
+      {
+        "url": "http://www.carters.com/c/baby-girl-jackets/f/typ/denim-jackets",
+        "page_type": "other",
+        "source_type": "archived",
+        "snapshot_date": "2026-04-17"
+      },
+      {
+        "url": "http://www.carters.com/c/baby-girl-jackets",
+        "page_type": "other",
+        "source_type": "archived",
+        "snapshot_date": "2026-11-09"
+      },
+      {
+        "url": "http://www.carters.com/c/baby-girl-shoes/f/typ/boots",
+        "page_type": "other",
+        "source_type": "archived",
+        "snapshot_date": "2026-04-17"
+      },
+      {
+        "url": "http://www.carters.com/c/baby-girl-shoes/f/typ/casual-shoes",
+        "page_type": "other",
+        "source_type": "archived",
+        "snapshot_date": "2026-09-24"
+      },
+      {
+        "url": "http://www.carters.com/c/baby-girl-shoes",
+        "page_type": "other",
+        "source_type": "archived",
+        "snapshot_date": "2026-09-24"
+      }
+    ],
+    "contact_forms": [
+      {
+        "page_url": "http://www.carters.com/contact-us",
+        "action": "https://carters-sandbox--osfteam.cs70.my.salesforce.com/servlet/servlet.WebToCase?encoding=UTF-8",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": true
+      }
+    ],
+    "company_summary": "Shop for baby clothing, baby necessities and essentials at Carter\u2019s, the most trusted name in baby, kids, and toddler clothing. Shop our selection of cute baby & kids clothing.",
+    "source_urls": [
+      "http://www.carters.com/contact-us"
+    ],
+    "reason": "domain_time_budget",
+    "pages_fetched": 100
+  },
+  {
+    "company_domain": "catchthelightapp.com",
+    "company_name": "Luke Cassady-Dorion",
+    "website": "https://www.catchthelightapp.com/",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "identity_domain_mismatch",
+    "pages_fetched": 1
+  },
+  {
+    "company_domain": "chattersocial.io",
+    "company_name": "Chatter Social Inc",
+    "website": "https://chattersocial.io",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [
+      {
+        "address": "lea@chattersocial.io",
+        "confidence": "highest",
+        "source_url": "https://chattersocial.io/live/morravey",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "ok a session Watch Morravey\u2019s set Or write to Lea at lea@chattersocial.io 01 Intimate by design No arena and no feed. A room wh"
+      },
+      {
+        "address": "info@chattersocial.io",
+        "confidence": "high",
+        "source_url": "https://chattersocial.io/terms-of-service",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "1401 21st St #15341 Sacramento, CA 95811, USA Email: info@chattersocial.io \u200d Alternatively, you may use any online form we provide ("
+      },
+      {
+        "address": "support@chattersocial.io",
+        "confidence": "high",
+        "source_url": "https://chattersocial.io/community-guidelines",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "ent Record section of your account settings, or by emailing support@chattersocial.io. What happens to automated actions. If you appeal a Tier 1"
+      }
+    ],
+    "role_emails": [
+      "info@chattersocial.io",
+      "lea@chattersocial.io",
+      "support@chattersocial.io"
+    ],
+    "email_candidates": [
+      {
+        "address": "c.infringement@chattersocial.io",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Copyright Infringement",
+        "person_title": "Owner",
+        "source_url": "https://chattersocial.io/terms-of-service",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "content@chattersocial.io",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "User Content",
+        "person_title": "Owner",
+        "source_url": "https://chattersocial.io/terms-of-service",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "copyright.infringement@chattersocial.io",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Copyright Infringement",
+        "person_title": "Owner",
+        "source_url": "https://chattersocial.io/terms-of-service",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "copyright@chattersocial.io",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Copyright Infringement",
+        "person_title": "Owner",
+        "source_url": "https://chattersocial.io/terms-of-service",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "copyright_infringement@chattersocial.io",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Copyright Infringement",
+        "person_title": "Owner",
+        "source_url": "https://chattersocial.io/terms-of-service",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "copyrighti@chattersocial.io",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Copyright Infringement",
+        "person_title": "Owner",
+        "source_url": "https://chattersocial.io/terms-of-service",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "g.specifics@chattersocial.io",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Group Subscription Specifics",
+        "person_title": "Owner",
+        "source_url": "https://chattersocial.io/terms-of-service",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "group.specifics@chattersocial.io",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Group Subscription Specifics",
+        "person_title": "Owner",
+        "source_url": "https://chattersocial.io/terms-of-service",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "group@chattersocial.io",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Group Subscription Specifics",
+        "person_title": "Owner",
+        "source_url": "https://chattersocial.io/terms-of-service",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "group_specifics@chattersocial.io",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Group Subscription Specifics",
+        "person_title": "Owner",
+        "source_url": "https://chattersocial.io/terms-of-service",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "groups@chattersocial.io",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Group Subscription Specifics",
+        "person_title": "Owner",
+        "source_url": "https://chattersocial.io/terms-of-service",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "infringement@chattersocial.io",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Copyright Infringement",
+        "person_title": "Owner",
+        "source_url": "https://chattersocial.io/terms-of-service",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "specifics@chattersocial.io",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Group Subscription Specifics",
+        "person_title": "Owner",
+        "source_url": "https://chattersocial.io/terms-of-service",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "u.content@chattersocial.io",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "User Content",
+        "person_title": "Owner",
+        "source_url": "https://chattersocial.io/terms-of-service",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "user.content@chattersocial.io",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "User Content",
+        "person_title": "Owner",
+        "source_url": "https://chattersocial.io/terms-of-service",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "user@chattersocial.io",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "User Content",
+        "person_title": "Owner",
+        "source_url": "https://chattersocial.io/terms-of-service",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "user_content@chattersocial.io",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "User Content",
+        "person_title": "Owner",
+        "source_url": "https://chattersocial.io/terms-of-service",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "userc@chattersocial.io",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "User Content",
+        "person_title": "Owner",
+        "source_url": "https://chattersocial.io/terms-of-service",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_pages": [
+      {
+        "url": "https://chattersocial.io",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://chattersocial.io/",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://chattersocial.io/live/morravey",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://chattersocial.io/#live",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://chattersocial.io/#groups",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://chattersocial.io/#moments",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://chattersocial.io/#creators",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://chattersocial.io/studio",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://chattersocial.io/community-guidelines",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://chattersocial.io/terms-of-service",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://chattersocial.io/privacy-policy",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://chattersocial.io/sms-terms",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://chattersocial.io/live/morravey#ep",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Chatter is where communities actually meet: live audio and video rooms you can walk straight into, group chat that keeps going after, and the moments worth replaying. Not a feed. A place.",
+    "source_urls": [
+      "https://chattersocial.io/live/morravey",
+      "https://chattersocial.io/community-guidelines",
+      "https://chattersocial.io/terms-of-service",
+      "https://chattersocial.io/privacy-policy",
+      "https://chattersocial.io/sms-terms",
+      "https://chattersocial.io/live/morravey#ep"
+    ],
+    "reason": "no_named_contacts",
+    "pages_fetched": 40,
+    "keenable_credits_used": 0,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "coupon24.com",
+    "company_name": "SigmaLedger, Inc.",
+    "website": "https://coupon24.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "identity_domain_mismatch",
+    "pages_fetched": 1
+  },
+  {
+    "company_domain": "csjohnson.us",
+    "company_name": "C S JOHNSON CONSULTING LTD",
+    "website": "https://csjohnson.us",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [
+      {
+        "address": "info@csjohnson.us",
+        "confidence": "medium",
+        "source_url": "https://csjohnson.us",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": ""
+      }
+    ],
+    "role_emails": [
+      "info@csjohnson.us"
+    ],
+    "email_candidates": [
+      {
+        "address": "business@csjohnson.us",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Small Business",
+        "person_title": "Owner",
+        "source_url": "https://csjohnson.us",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "s.business@csjohnson.us",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Small Business",
+        "person_title": "Owner",
+        "source_url": "https://csjohnson.us",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "small.business@csjohnson.us",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Small Business",
+        "person_title": "Owner",
+        "source_url": "https://csjohnson.us",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "small@csjohnson.us",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Small Business",
+        "person_title": "Owner",
+        "source_url": "https://csjohnson.us",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "small_business@csjohnson.us",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Small Business",
+        "person_title": "Owner",
+        "source_url": "https://csjohnson.us",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "smallb@csjohnson.us",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Small Business",
+        "person_title": "Owner",
+        "source_url": "https://csjohnson.us",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_pages": [
+      {
+        "url": "https://csjohnson.us",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [
+      {
+        "page_url": "https://csjohnson.us",
+        "action": "",
+        "method": "GET",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      }
+    ],
+    "company_summary": "We provide independent, transparent, and expert credit advisory and financial consulting for individuals, businesses, and institutions. Built on integrity, analytical rigour, and long-term partnership.",
+    "source_urls": [
+      "https://csjohnson.us"
+    ],
+    "reason": "no_named_contacts",
+    "pages_fetched": 29,
+    "keenable_credits_used": 0,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "digitalnomadstudio.io",
+    "company_name": "Digital Nomad Studio Pty Ltd",
+    "website": "https://www.digitalnomadstudio.io/reefglass.html",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [
+      {
+        "address": "team@digitalnomadstudio.io",
+        "confidence": "highest",
+        "source_url": "https://www.digitalnomadstudio.io/about.html",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": ""
+      }
+    ],
+    "role_emails": [
+      "team@digitalnomadstudio.io"
+    ],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://www.digitalnomadstudio.io/reefglass.html",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.digitalnomadstudio.io/about.html",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.digitalnomadstudio.io/#contact",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.digitalnomadstudio.io/support.html",
+        "page_type": "support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.digitalnomadstudio.io/",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.digitalnomadstudio.io/#products",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.digitalnomadstudio.io/software-development.html",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.digitalnomadstudio.io/privacy.html",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.digitalnomadstudio.io/ai-services.html",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.digitalnomadstudio.io/terms.html",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Reefglass - A living coral reef aquarium for iPhone, built for the folding iPhone Duo. Nearly forty simulated fish, five reefs, a bedside clock and light that follows the real day. Now on the App Store.",
+    "source_urls": [
+      "https://www.digitalnomadstudio.io/about.html",
+      "https://www.digitalnomadstudio.io/#contact",
+      "https://www.digitalnomadstudio.io/support.html",
+      "https://www.digitalnomadstudio.io/",
+      "https://www.digitalnomadstudio.io/#products",
+      "https://www.digitalnomadstudio.io/software-development.html",
+      "https://www.digitalnomadstudio.io/privacy.html",
+      "https://www.digitalnomadstudio.io/ai-services.html",
+      "https://www.digitalnomadstudio.io/terms.html"
+    ],
+    "reason": "no_named_contacts",
+    "pages_fetched": 37,
+    "keenable_credits_used": 0,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "elfalert.com",
+    "company_name": "Bolandia Creative Inc.",
+    "website": "https://elfalert.com/",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "identity_domain_mismatch",
+    "pages_fetched": 1
+  },
+  {
+    "company_domain": "exodus90.com",
+    "company_name": "Exodus, Inc.",
+    "website": "http://exodus90.com",
+    "status": "error",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "challenge_page",
+    "pages_fetched": 2
+  },
+  {
+    "company_domain": "fluxer.com",
+    "company_name": "Fluxer Platform AB",
+    "website": "https://fluxer.com",
+    "status": "found",
+    "contacts": [
+      {
+        "name": "Hampus Kraft",
+        "title": "Founder",
+        "email": "hampus@fluxer.com",
+        "source_url": "https://fluxer.com"
+      }
+    ],
+    "people": [
+      {
+        "name": "Hampus Kraft",
+        "title": "Founder",
+        "email": "hampus@fluxer.com",
+        "source_url": "https://fluxer.com"
+      }
+    ],
+    "emails": [
+      {
+        "address": "accessibility@fluxer.com",
+        "confidence": "highest",
+        "source_url": "https://fluxer.com/company-information",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "com Funding and grants funding@fluxer.com Accessibility accessibility@fluxer.com EU Digital Services Act Our single point of contact f"
+      },
+      {
+        "address": "appeals@fluxer.com",
+        "confidence": "highest",
+        "source_url": "https://fluxer.com/company-information",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "egal and law enforcement legal@fluxer.com Account appeals appeals@fluxer.com Press press@fluxer.com Funding and grants funding@fluxe"
+      },
+      {
+        "address": "copyright@fluxer.com",
+        "confidence": "highest",
+        "source_url": "https://fluxer.com/company-information",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "ivacy@fluxer.com Security security@fluxer.com Copyright copyright@fluxer.com Trust and safety safety@fluxer.com Legal and law enforc"
+      },
+      {
+        "address": "funding@fluxer.com",
+        "confidence": "highest",
+        "source_url": "https://fluxer.com/company-information",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "ls@fluxer.com Press press@fluxer.com Funding and grants funding@fluxer.com Accessibility accessibility@fluxer.com EU Digital Ser"
+      },
+      {
+        "address": "legal@fluxer.com",
+        "confidence": "highest",
+        "source_url": "https://fluxer.com/company-information",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "st and safety safety@fluxer.com Legal and law enforcement legal@fluxer.com Account appeals appeals@fluxer.com Press press@fluxer.c"
+      },
+      {
+        "address": "press@fluxer.com",
+        "confidence": "highest",
+        "source_url": "https://fluxer.com/press",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "nd Android apps. Official instance fluxer.com Press contact press@fluxer.com Fluxer is free and open source software under the AGPL lic"
+      },
+      {
+        "address": "privacy@fluxer.com",
+        "confidence": "highest",
+        "source_url": "https://fluxer.com/company-information",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "ntact Support and accounts support@fluxer.com Privacy privacy@fluxer.com Security security@fluxer.com Copyright copyright@fluxer"
+      },
+      {
+        "address": "safety@fluxer.com",
+        "confidence": "highest",
+        "source_url": "https://fluxer.com/company-information",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "xer.com Copyright copyright@fluxer.com Trust and safety safety@fluxer.com Legal and law enforcement legal@fluxer.com Account appe"
+      },
+      {
+        "address": "security@fluxer.com",
+        "confidence": "highest",
+        "source_url": "https://fluxer.com/company-information",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "support@fluxer.com Privacy privacy@fluxer.com Security security@fluxer.com Copyright copyright@fluxer.com Trust and safety safety@"
+      },
+      {
+        "address": "support@fluxer.com",
+        "confidence": "highest",
+        "source_url": "https://fluxer.com",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": ""
+      },
+      {
+        "address": "hampus@fluxer.com",
+        "confidence": "high",
+        "source_url": "https://fluxer.com",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": ", tell me what it needs to replace your tools. Email me at hampus@fluxer.com , and I'll reply when I can. Hampus Kraft Creator of Fluxer"
+      }
+    ],
+    "role_emails": [
+      "accessibility@fluxer.com",
+      "appeals@fluxer.com",
+      "copyright@fluxer.com",
+      "funding@fluxer.com",
+      "hampus@fluxer.com",
+      "legal@fluxer.com",
+      "press@fluxer.com",
+      "privacy@fluxer.com",
+      "safety@fluxer.com",
+      "security@fluxer.com",
+      "support@fluxer.com"
+    ],
+    "email_candidates": [
+      {
+        "address": "authority@fluxer.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Swedish Authority",
+        "person_title": "Ceo",
+        "source_url": "https://fluxer.com/privacy",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "f.platform@fluxer.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Fluxer Platform",
+        "person_title": "Owner",
+        "source_url": "https://fluxer.com/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "fluxer.platform@fluxer.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Fluxer Platform",
+        "person_title": "Owner",
+        "source_url": "https://fluxer.com/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "fluxer@fluxer.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Fluxer Platform",
+        "person_title": "Owner",
+        "source_url": "https://fluxer.com/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "fluxer_platform@fluxer.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Fluxer Platform",
+        "person_title": "Owner",
+        "source_url": "https://fluxer.com/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "fluxerp@fluxer.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Fluxer Platform",
+        "person_title": "Owner",
+        "source_url": "https://fluxer.com/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "h.kraft@fluxer.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Hampus Kraft",
+        "person_title": "Founder",
+        "source_url": "https://fluxer.com/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "hampus.kraft@fluxer.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Hampus Kraft",
+        "person_title": "Founder",
+        "source_url": "https://fluxer.com/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "hampus@fluxer.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Hampus Kraft",
+        "person_title": "Founder",
+        "source_url": "https://fluxer.com/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "hampus_kraft@fluxer.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Hampus Kraft",
+        "person_title": "Founder",
+        "source_url": "https://fluxer.com/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "hampusk@fluxer.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Hampus Kraft",
+        "person_title": "Founder",
+        "source_url": "https://fluxer.com/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "kraft@fluxer.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Hampus Kraft",
+        "person_title": "Founder",
+        "source_url": "https://fluxer.com/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "platform@fluxer.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Fluxer Platform",
+        "person_title": "Owner",
+        "source_url": "https://fluxer.com/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "s.authority@fluxer.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Swedish Authority",
+        "person_title": "Ceo",
+        "source_url": "https://fluxer.com/privacy",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "swedish.authority@fluxer.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Swedish Authority",
+        "person_title": "Ceo",
+        "source_url": "https://fluxer.com/privacy",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "swedish@fluxer.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Swedish Authority",
+        "person_title": "Ceo",
+        "source_url": "https://fluxer.com/privacy",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "swedish_authority@fluxer.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Swedish Authority",
+        "person_title": "Ceo",
+        "source_url": "https://fluxer.com/privacy",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "swedisha@fluxer.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Swedish Authority",
+        "person_title": "Ceo",
+        "source_url": "https://fluxer.com/privacy",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_pages": [
+      {
+        "url": "https://fluxer.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://fluxer.com/about",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://fluxer.com/press",
+        "page_type": "press",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://fluxer.com/help",
+        "page_type": "support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://fluxer.com/company-information",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://fluxer.com/",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://fluxer.com/blog/fluxer-is-now-hosted-in-the-eu",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://fluxer.com/download",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://fluxer.com/plutonium",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://fluxer.com/pass",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://fluxer.com/selfhost",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://fluxer.com/blog",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://fluxer.com/blog/patch-notes",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://fluxer.com/roadmap",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://fluxer.com/donate",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://fluxer.com/app",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://fluxer.com/help/fund-fluxer",
+        "page_type": "support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://fluxer.com/blog/how-i-built-fluxer",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://fluxer.com/help/verification-and-explore",
+        "page_type": "support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://fluxer.com/help/open-source#contribute",
+        "page_type": "support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://fluxer.com/terms",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://fluxer.com/privacy",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://fluxer.com/guidelines",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://fluxer.com/security",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://fluxer.com/governance",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://fluxer.com/trademark",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://fluxer.com/ai-stance",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://fluxer.com/licenses",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://fluxer.com/blog/rss.xml",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://fluxer.com/help/open-source",
+        "page_type": "support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://fluxer.com/blog/fluxer-november-2026#at-a-glance",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://fluxer.com/governance#maintainers",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://fluxer.com/governance#rfcs",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://fluxer.com/help/translate-fluxer",
+        "page_type": "support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://fluxer.com/help/who-runs-fluxer#legit",
+        "page_type": "support",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Fluxer is a free, open source Discord alternative for friends and communities, with text, voice, video, screen sharing and self-hosting.",
+    "source_urls": [
+      "https://fluxer.com",
+      "https://fluxer.com/about",
+      "https://fluxer.com/press",
+      "https://fluxer.com/help",
+      "https://fluxer.com/company-information",
+      "https://fluxer.com/",
+      "https://fluxer.com/blog/fluxer-is-now-hosted-in-the-eu",
+      "https://fluxer.com/download",
+      "https://fluxer.com/plutonium",
+      "https://fluxer.com/pass",
+      "https://fluxer.com/selfhost",
+      "https://fluxer.com/blog",
+      "https://fluxer.com/blog/patch-notes",
+      "https://fluxer.com/roadmap",
+      "https://fluxer.com/donate",
+      "https://fluxer.com/help/fund-fluxer",
+      "https://fluxer.com/blog/how-i-built-fluxer",
+      "https://fluxer.com/help/verification-and-explore",
+      "https://fluxer.com/help/open-source#contribute",
+      "https://fluxer.com/terms",
+      "https://fluxer.com/privacy",
+      "https://fluxer.com/guidelines",
+      "https://fluxer.com/security",
+      "https://fluxer.com/governance",
+      "https://fluxer.com/trademark",
+      "https://fluxer.com/ai-stance",
+      "https://fluxer.com/licenses",
+      "https://fluxer.com/blog/rss.xml",
+      "https://fluxer.com/help/open-source",
+      "https://fluxer.com/blog/fluxer-november-2026#at-a-glance",
+      "https://fluxer.com/governance#maintainers",
+      "https://fluxer.com/governance#rfcs",
+      "https://fluxer.com/help/translate-fluxer",
+      "https://fluxer.com/help/who-runs-fluxer#legit"
+    ],
+    "reason": null,
+    "pages_fetched": 59,
+    "keenable_credits_used": 0,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "ftponthego.com",
+    "company_name": "Headlight Software, Inc.",
+    "website": "http://www.ftponthego.com/",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "identity_domain_mismatch",
+    "pages_fetched": 1
+  },
+  {
+    "company_domain": "getmyflowapp.com",
+    "company_name": "Stephen Wright",
+    "website": "https://getmyflowapp.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "identity_domain_mismatch",
+    "pages_fetched": 1
+  },
+  {
+    "company_domain": "getpackpack.app",
+    "company_name": "brendan morante",
+    "website": "https://getpackpack.app",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "identity_domain_mismatch",
+    "pages_fetched": 1
+  }
+]
