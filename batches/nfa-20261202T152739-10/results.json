@@ -1,0 +1,1769 @@
+[
+  {
+    "company_domain": "massengine.com",
+    "company_name": "MASSENGINE",
+    "website": "https://massengine.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://massengine.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://massengine.com/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://massengine.com/",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://massengine.com/demo",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://massengine.com/benchmarks-144m",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://massengine.com/docs",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://massengine.com/console",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://massengine.com/benchmarks-es-faiss",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://massengine.com/benchmarks-multimodal",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://massengine.com/benchmarks",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://massengine.com/docs-eval",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://massengine.com/console?plan=per_core&nodes=2&cores=4",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [
+      {
+        "page_url": "https://massengine.com/contact",
+        "action": "/api/contact",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message"
+        ],
+        "captcha_protected": false
+      }
+    ],
+    "company_summary": "Self-hosted vector search engine that stays under 2 ms when filtering\u2014using 7x less RAM than HNSW or running directly from NVMe inside your VPC.",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 40,
+    "keenable_credits_used": 5,
+    "keenable_pages_checked": 3
+  },
+  {
+    "company_domain": "mealplansmethod.com",
+    "company_name": "MEAL P.L.A.N.S. METHOD",
+    "website": "https://mealplansmethod.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://mealplansmethod.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mealplansmethod.com/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mealplansmethod.com/support",
+        "page_type": "support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mealplansmethod.com/about",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mealplansmethod.com/team",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mealplansmethod.com/contact-us",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mealplansmethod.com/contactus",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mealplansmethod.com/about-us",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mealplansmethod.com/our-team",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mealplansmethod.com/meet-the-team",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mealplansmethod.com/leadership",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mealplansmethod.com/founders",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mealplansmethod.com/people",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mealplansmethod.com/staff",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mealplansmethod.com/press",
+        "page_type": "press",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mealplansmethod.com/media",
+        "page_type": "press",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mealplansmethod.com/help",
+        "page_type": "support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mealplansmethod.com/company",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mealplansmethod.com/who-we-are",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mealplansmethod.com/our-story",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mealplansmethod.com/our-mission",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mealplansmethod.com/get-in-touch",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mealplansmethod.com/reach-us",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mealplansmethod.com/enquiries",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mealplansmethod.com/impressum",
+        "page_type": "press",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mealplansmethod.com/pages/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mealplansmethod.com/pages/contact-us",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mealplansmethod.com/support/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Meal P.L.A.N.S. Method \u2014 a simple one-page meal planning method in an interactive online reader, a built-in planner, and planner-ready recipes for real weeknights.",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 30,
+    "keenable_credits_used": 3,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "melodmaker.com",
+    "company_name": "C-JM HONG KONG LIMITED",
+    "website": "https://melodmaker.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "identity_domain_mismatch",
+    "pages_fetched": 1
+  },
+  {
+    "company_domain": "midas.com",
+    "company_name": "MIDAS",
+    "website": "https://midas.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [
+      {
+        "address": "privacy@midas.com",
+        "confidence": "medium",
+        "source_url": "https://www.midas.com/about-midas/privacy-policy",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": ""
+      }
+    ],
+    "role_emails": [
+      "privacy@midas.com"
+    ],
+    "email_candidates": [
+      {
+        "address": "award@midas.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Year Award",
+        "person_title": "Owner",
+        "source_url": "https://www.midas.com/about-midas/project-spark",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "c.pitman@midas.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Craig Pitman",
+        "person_title": "Owner",
+        "source_url": "https://www.midas.com/about-midas/project-spark",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "c.vo@midas.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Chris Vo",
+        "person_title": "Owner",
+        "source_url": "https://www.midas.com/about-midas/project-spark",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "cheyenne@midas.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "While Cheyenne",
+        "person_title": "Owner",
+        "source_url": "https://www.midas.com/about-midas/project-spark",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "chris.vo@midas.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Chris Vo",
+        "person_title": "Owner",
+        "source_url": "https://www.midas.com/about-midas/project-spark",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "chris@midas.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Chris Vo",
+        "person_title": "Owner",
+        "source_url": "https://www.midas.com/about-midas/project-spark",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "chris_vo@midas.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Chris Vo",
+        "person_title": "Owner",
+        "source_url": "https://www.midas.com/about-midas/project-spark",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "chrisv@midas.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Chris Vo",
+        "person_title": "Owner",
+        "source_url": "https://www.midas.com/about-midas/project-spark",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "craig.pitman@midas.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Craig Pitman",
+        "person_title": "Owner",
+        "source_url": "https://www.midas.com/about-midas/project-spark",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "craig@midas.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Craig Pitman",
+        "person_title": "Owner",
+        "source_url": "https://www.midas.com/about-midas/project-spark",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "craig_pitman@midas.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Craig Pitman",
+        "person_title": "Owner",
+        "source_url": "https://www.midas.com/about-midas/project-spark",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "craigp@midas.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Craig Pitman",
+        "person_title": "Owner",
+        "source_url": "https://www.midas.com/about-midas/project-spark",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "international@midas.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Midas International",
+        "person_title": "Owner",
+        "source_url": "https://www.midas.com/about-midas/terms-conditions",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "janesville@midas.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "When Janesville",
+        "person_title": "Owner",
+        "source_url": "https://www.midas.com/about-midas/project-spark",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "k.mims@midas.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Kintalee Mims",
+        "person_title": "Owner",
+        "source_url": "https://www.midas.com/about-midas/project-spark",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "kintalee.mims@midas.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Kintalee Mims",
+        "person_title": "Owner",
+        "source_url": "https://www.midas.com/about-midas/project-spark",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "kintalee@midas.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Kintalee Mims",
+        "person_title": "Owner",
+        "source_url": "https://www.midas.com/about-midas/project-spark",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "kintalee_mims@midas.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Kintalee Mims",
+        "person_title": "Owner",
+        "source_url": "https://www.midas.com/about-midas/project-spark",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "kintaleem@midas.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Kintalee Mims",
+        "person_title": "Owner",
+        "source_url": "https://www.midas.com/about-midas/project-spark",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "m.international@midas.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Midas International",
+        "person_title": "Owner",
+        "source_url": "https://www.midas.com/about-midas/terms-conditions",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "midas.international@midas.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Midas International",
+        "person_title": "Owner",
+        "source_url": "https://www.midas.com/about-midas/terms-conditions",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "midas@midas.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "When Midas",
+        "person_title": "Owner",
+        "source_url": "https://www.midas.com/about-midas/project-spark",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "midas_international@midas.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Midas International",
+        "person_title": "Owner",
+        "source_url": "https://www.midas.com/about-midas/terms-conditions",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "midasi@midas.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Midas International",
+        "person_title": "Owner",
+        "source_url": "https://www.midas.com/about-midas/terms-conditions",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "mims@midas.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Kintalee Mims",
+        "person_title": "Owner",
+        "source_url": "https://www.midas.com/about-midas/project-spark",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "n.midas@midas.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "North Vancouver Midas",
+        "person_title": "Owner",
+        "source_url": "https://www.midas.com/about-midas/project-spark",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "north.midas@midas.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "North Vancouver Midas",
+        "person_title": "Owner",
+        "source_url": "https://www.midas.com/about-midas/project-spark",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "north@midas.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "North Vancouver Midas",
+        "person_title": "Owner",
+        "source_url": "https://www.midas.com/about-midas/project-spark",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "north_midas@midas.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "North Vancouver Midas",
+        "person_title": "Owner",
+        "source_url": "https://www.midas.com/about-midas/project-spark",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "northm@midas.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "North Vancouver Midas",
+        "person_title": "Owner",
+        "source_url": "https://www.midas.com/about-midas/project-spark",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "pitman@midas.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Craig Pitman",
+        "person_title": "Owner",
+        "source_url": "https://www.midas.com/about-midas/project-spark",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "s.waldron@midas.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Sergeant Nathan Waldron",
+        "person_title": "Owner",
+        "source_url": "https://www.midas.com/about-midas/project-spark",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "sergeant.waldron@midas.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Sergeant Nathan Waldron",
+        "person_title": "Owner",
+        "source_url": "https://www.midas.com/about-midas/project-spark",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "sergeant@midas.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Sergeant Nathan Waldron",
+        "person_title": "Owner",
+        "source_url": "https://www.midas.com/about-midas/project-spark",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "sergeant_waldron@midas.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Sergeant Nathan Waldron",
+        "person_title": "Owner",
+        "source_url": "https://www.midas.com/about-midas/project-spark",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "sergeantw@midas.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Sergeant Nathan Waldron",
+        "person_title": "Owner",
+        "source_url": "https://www.midas.com/about-midas/project-spark",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "sienna@midas.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Toyota Sienna",
+        "person_title": "Owner",
+        "source_url": "https://www.midas.com/about-midas/project-spark",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "t.sienna@midas.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Toyota Sienna",
+        "person_title": "Owner",
+        "source_url": "https://www.midas.com/about-midas/project-spark",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "t.website@midas.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "This Website",
+        "person_title": "Owner",
+        "source_url": "https://www.midas.com/about-midas/terms-conditions",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "this.website@midas.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "This Website",
+        "person_title": "Owner",
+        "source_url": "https://www.midas.com/about-midas/terms-conditions",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "this@midas.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "This Website",
+        "person_title": "Owner",
+        "source_url": "https://www.midas.com/about-midas/terms-conditions",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "this_website@midas.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "This Website",
+        "person_title": "Owner",
+        "source_url": "https://www.midas.com/about-midas/terms-conditions",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "thisw@midas.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "This Website",
+        "person_title": "Owner",
+        "source_url": "https://www.midas.com/about-midas/terms-conditions",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "toyota.sienna@midas.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Toyota Sienna",
+        "person_title": "Owner",
+        "source_url": "https://www.midas.com/about-midas/project-spark",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "toyota@midas.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Toyota Sienna",
+        "person_title": "Owner",
+        "source_url": "https://www.midas.com/about-midas/project-spark",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "toyota_sienna@midas.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Toyota Sienna",
+        "person_title": "Owner",
+        "source_url": "https://www.midas.com/about-midas/project-spark",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "toyotas@midas.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Toyota Sienna",
+        "person_title": "Owner",
+        "source_url": "https://www.midas.com/about-midas/project-spark",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "victores@midas.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "When Yoel Victores",
+        "person_title": "Owner",
+        "source_url": "https://www.midas.com/about-midas/project-spark",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "vo@midas.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Chris Vo",
+        "person_title": "Owner",
+        "source_url": "https://www.midas.com/about-midas/project-spark",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "w.cheyenne@midas.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "While Cheyenne",
+        "person_title": "Owner",
+        "source_url": "https://www.midas.com/about-midas/project-spark",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "w.janesville@midas.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "When Janesville",
+        "person_title": "Owner",
+        "source_url": "https://www.midas.com/about-midas/project-spark",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "w.midas@midas.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "When Midas",
+        "person_title": "Owner",
+        "source_url": "https://www.midas.com/about-midas/project-spark",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "w.victores@midas.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "When Yoel Victores",
+        "person_title": "Owner",
+        "source_url": "https://www.midas.com/about-midas/project-spark",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "waldron@midas.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Sergeant Nathan Waldron",
+        "person_title": "Owner",
+        "source_url": "https://www.midas.com/about-midas/project-spark",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "website@midas.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "This Website",
+        "person_title": "Owner",
+        "source_url": "https://www.midas.com/about-midas/terms-conditions",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "when.janesville@midas.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "When Janesville",
+        "person_title": "Owner",
+        "source_url": "https://www.midas.com/about-midas/project-spark",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "when.midas@midas.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "When Midas",
+        "person_title": "Owner",
+        "source_url": "https://www.midas.com/about-midas/project-spark",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "when.victores@midas.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "When Yoel Victores",
+        "person_title": "Owner",
+        "source_url": "https://www.midas.com/about-midas/project-spark",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "when@midas.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "When Yoel Victores",
+        "person_title": "Owner",
+        "source_url": "https://www.midas.com/about-midas/project-spark",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "when_janesville@midas.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "When Janesville",
+        "person_title": "Owner",
+        "source_url": "https://www.midas.com/about-midas/project-spark",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "when_midas@midas.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "When Midas",
+        "person_title": "Owner",
+        "source_url": "https://www.midas.com/about-midas/project-spark",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "when_victores@midas.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "When Yoel Victores",
+        "person_title": "Owner",
+        "source_url": "https://www.midas.com/about-midas/project-spark",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "whenj@midas.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "When Janesville",
+        "person_title": "Owner",
+        "source_url": "https://www.midas.com/about-midas/project-spark",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "whenm@midas.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "When Midas",
+        "person_title": "Owner",
+        "source_url": "https://www.midas.com/about-midas/project-spark",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "whenv@midas.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "When Yoel Victores",
+        "person_title": "Owner",
+        "source_url": "https://www.midas.com/about-midas/project-spark",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "while.cheyenne@midas.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "While Cheyenne",
+        "person_title": "Owner",
+        "source_url": "https://www.midas.com/about-midas/project-spark",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "while@midas.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "While Cheyenne",
+        "person_title": "Owner",
+        "source_url": "https://www.midas.com/about-midas/project-spark",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "while_cheyenne@midas.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "While Cheyenne",
+        "person_title": "Owner",
+        "source_url": "https://www.midas.com/about-midas/project-spark",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "whilec@midas.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "While Cheyenne",
+        "person_title": "Owner",
+        "source_url": "https://www.midas.com/about-midas/project-spark",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "y.award@midas.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Year Award",
+        "person_title": "Owner",
+        "source_url": "https://www.midas.com/about-midas/project-spark",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "year.award@midas.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Year Award",
+        "person_title": "Owner",
+        "source_url": "https://www.midas.com/about-midas/project-spark",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "year@midas.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Year Award",
+        "person_title": "Owner",
+        "source_url": "https://www.midas.com/about-midas/project-spark",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "year_award@midas.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Year Award",
+        "person_title": "Owner",
+        "source_url": "https://www.midas.com/about-midas/project-spark",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "yeara@midas.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Year Award",
+        "person_title": "Owner",
+        "source_url": "https://www.midas.com/about-midas/project-spark",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_pages": [
+      {
+        "url": "https://midas.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://midas.com/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://midas.com/support",
+        "page_type": "support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://midas.com/about",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://midas.com/team",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://midas.com/contact-us",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://midas.com/contactus",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://midas.com/about-us",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://midas.com/our-team",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://midas.com/meet-the-team",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://midas.com/leadership",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://midas.com/founders",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://midas.com/people",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://midas.com/staff",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://midas.com/press",
+        "page_type": "press",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://midas.com/media",
+        "page_type": "press",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://midas.com/help",
+        "page_type": "support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://midas.com/company",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://midas.com/who-we-are",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://midas.com/our-story",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://midas.com/our-mission",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://midas.com/get-in-touch",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://midas.com/reach-us",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://midas.com/enquiries",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://midas.com/impressum",
+        "page_type": "press",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://midas.com/pages/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://midas.com/pages/contact-us",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://midas.com/support/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.midas.com/auto-repair-services/tire-wheel-service/tire-pressure-check",
+        "page_type": "press",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.midas.com/about-midas/our-midas-guarantees#limited-life-time-tire",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.midas.com/about-midas/our-midas-guarantees#limited-life-time-parts",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.midas.com/about-midas/midas-credit-card-service-financing",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.midas.com/about-midas",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.midas.com/about-midas/project-spark",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.midas.com/about-midas/terms-conditions",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.midas.com/about-midas/privacy-policy",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.midas.com/about-midas/our-midas-guarantees",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.midas.com/about-midas/contact-us",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.midas.com/about-midas/accessibility",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.midas.com/about-midas/transparency-in-supply-chains-act",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://midas.com/",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.midas.com/bookappointment.aspx",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.midas.com/coupons.aspx",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.midas.com/tires.aspx",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.midas.com/estimate.aspx",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.midas.com/auto-repair-services/oil-change-service",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.midas.com/auto-repair-services/oil-change-service/synthetic-oil-change#doessynthetic-header",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.midas.com/auto-repair-services/oil-change-service/synthetic-vs-conventional-oil",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.midas.com/auto-repair-services/oil-change-service/high-mileage-oil-change",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [
+      {
+        "page_url": "https://www.midas.com/about-midas/contact-us",
+        "action": "",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      }
+    ],
+    "company_summary": "Midas is the best around \u2014 70 years of trusted oil changes, brakes, tires, and auto repair, guaranteed coast to coast. Find a Midas near you today.",
+    "source_urls": [
+      "https://www.midas.com/about-midas/privacy-policy"
+    ],
+    "reason": "no_named_contacts",
+    "pages_fetched": 50,
+    "keenable_credits_used": 0,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "monroeville.com",
+    "company_name": "MONROEVILLE",
+    "website": "https://monroeville.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://monroeville.com",
+        "page_type": "home",
+        "source_type": "archived",
+        "snapshot_date": "2025-04-20"
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 31,
+    "keenable_credits_used": 3,
+    "keenable_pages_checked": 1
+  },
+  {
+    "company_domain": "musikraken.com",
+    "company_name": "Markus Ruh",
+    "website": "https://www.musikraken.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "identity_domain_mismatch",
+    "pages_fetched": 1
+  },
+  {
+    "company_domain": "mydigitalmagnets.com",
+    "company_name": "Wanderson Siqueira",
+    "website": "https://mydigitalmagnets.com/",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "identity_domain_mismatch",
+    "pages_fetched": 1
+  },
+  {
+    "company_domain": "mysnowdays.com",
+    "company_name": "MYSNOWDAYS",
+    "website": "https://mysnowdays.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://mysnowdays.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mysnowdays.com/support",
+        "page_type": "support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mysnowdays.com/press",
+        "page_type": "press",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mysnowdays.com/privacy#location",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mysnowdays.com/answers/how-to-check-road-conditions-before-driving-to-the-ski-mountains",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mysnowdays.com/privacy",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mysnowdays.com/whats-new",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mysnowdays.com/answers",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mysnowdays.com/for-mountains",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mysnowdays.com/terms",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Pick your ski days. MySnowDays watches the mountain and the drive: forecast, lift status and roads, in a push the evening before. Free to download.",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 36,
+    "keenable_credits_used": 2,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "mytrainerhq.com",
+    "company_name": "Shopify Guro LTD",
+    "website": "https://accountancyhub.mytrainerhq.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "identity_domain_mismatch",
+    "pages_fetched": 1
+  },
+  {
+    "company_domain": "nagarajarivers.com",
+    "company_name": "Ryan Zander",
+    "website": "http://www.nagarajarivers.com/",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "identity_domain_mismatch",
+    "pages_fetched": 1
+  },
+  {
+    "company_domain": "najva.app",
+    "company_name": "Shima Rahmanimanesh",
+    "website": "https://www.najva.app",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "identity_domain_mismatch",
+    "pages_fetched": 1
+  },
+  {
+    "company_domain": "noches.co",
+    "company_name": "NOCHES",
+    "website": "https://noches.co",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://noches.co",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://noches.co/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://noches.co/support",
+        "page_type": "support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://noches.co/about",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://noches.co/team",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://noches.co/contact-us",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://noches.co/contactus",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://noches.co/about-us",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://noches.co/our-team",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://noches.co/meet-the-team",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://noches.co/leadership",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://noches.co/founders",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://noches.co/people",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://noches.co/staff",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://noches.co/press",
+        "page_type": "press",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://noches.co/media",
+        "page_type": "press",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://noches.co/help",
+        "page_type": "support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://noches.co/company",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://noches.co/who-we-are",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://noches.co/our-story",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://noches.co/our-mission",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://noches.co/get-in-touch",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://noches.co/reach-us",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://noches.co/enquiries",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://noches.co/impressum",
+        "page_type": "press",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://noches.co/pages/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://noches.co/pages/contact-us",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://noches.co/support/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Noches.co",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 31,
+    "keenable_credits_used": 2,
+    "keenable_pages_checked": 0
+  }
+]
