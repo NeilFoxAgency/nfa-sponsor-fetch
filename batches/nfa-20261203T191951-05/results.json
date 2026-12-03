@@ -1,0 +1,1166 @@
+[
+  {
+    "company_domain": "alice.com",
+    "company_name": "ALICE",
+    "website": "https://alice.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [
+      {
+        "address": "support@alice.com",
+        "confidence": "highest",
+        "source_url": "https://alice.com/contact",
+        "source_type": "archived",
+        "snapshot_date": "2013-08-22",
+        "context_snippet": "For questions regarding previous orders, please contact support@alice.com ."
+      }
+    ],
+    "role_emails": [
+      "support@alice.com"
+    ],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://alice.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://alice.com/contact",
+        "page_type": "contact",
+        "source_type": "archived",
+        "snapshot_date": "2013-08-22"
+      },
+      {
+        "url": "https://alice.com/account/login",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://alice.com/",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://alice.com/#survey",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://alice.com/pages/free-paid/#survey",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://alice.com/pages/alice-coffee-sample-e/#survey",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "The perfect cup of coffee. Customized to your taste, delivered to your doorstep.",
+    "source_urls": [
+      "https://alice.com/contact"
+    ],
+    "reason": "no_named_contacts",
+    "pages_fetched": 33,
+    "keenable_credits_used": 0,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "fotivo.com",
+    "company_name": "FOTIVO",
+    "website": "https://fotivo.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://fotivo.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://fotivo.com/",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Explore Fotivo for innovative visual storytelling and captivating photography services that create visual narratives tailored to your needs.",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 30,
+    "keenable_credits_used": 2,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "hellowynston.com",
+    "company_name": "HELLO WYNSTON",
+    "website": "https://hellowynston.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://hellowynston.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "This innovative platform finds solutions tailored to your needs, making daily tasks simpler\r\n                            and\r\n                            more\r\n                            efficient. Whether you need a skilled local technician, help with home projects, groceries\r\n                    ",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 34,
+    "keenable_credits_used": 4,
+    "keenable_pages_checked": 1
+  },
+  {
+    "company_domain": "inkandmoon.com",
+    "company_name": "INK AND MOON",
+    "website": "https://inkandmoon.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://inkandmoon.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://inkandmoon.com/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://inkandmoon.com/about",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://inkandmoon.com/about-us",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://inkandmoon.com/",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://inkandmoon.com/account",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://inkandmoon.com/login",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://inkandmoon.com/edition/amas-veritas",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://inkandmoon.com/gift",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://inkandmoon.com/vault",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://inkandmoon.com/suggest",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://inkandmoon.com/faq",
+        "page_type": "support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://inkandmoon.com/how-to-print",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://inkandmoon.com/unsubscribe",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://inkandmoon.com/admin",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [
+      {
+        "page_url": "https://inkandmoon.com/contact",
+        "action": "",
+        "method": "GET",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://inkandmoon.com/suggest",
+        "action": "",
+        "method": "GET",
+        "fields": [
+          "email",
+          "message"
+        ],
+        "captcha_protected": false
+      }
+    ],
+    "company_summary": "A $4.99 instant download. 113 limited-edition coloring pages. Our extended release debut is open \u2014 July 22 through October 31, 2026 \u2014 then retires forever. Print once, print a hundred times.",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 41,
+    "keenable_credits_used": 6,
+    "keenable_pages_checked": 3
+  },
+  {
+    "company_domain": "mlccai.com",
+    "company_name": "MLCCAI",
+    "website": "https://mlccai.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [
+      {
+        "address": "info@mlccai.com",
+        "confidence": "highest",
+        "source_url": "https://mlccai.com",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "est, CA 92630, USA Direct Line: +1 (949) 421-3889 General: info@mlccai.com Legal: legal@mlccai.com Explore About Us AI & Data Brands"
+      },
+      {
+        "address": "legal@mlccai.com",
+        "confidence": "highest",
+        "source_url": "https://mlccai.com",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "t Line: +1 (949) 421-3889 General: info@mlccai.com Legal: legal@mlccai.com Explore About Us AI & Data Brands & Network Investors News"
+      },
+      {
+        "address": "support@mlccai.com",
+        "confidence": "highest",
+        "source_url": "https://mlccai.com/news/eyang-nextgen-us-mlcc-distribution-authorization-renewal/",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "ocumentation, or RFQ support, visit mlccs.com or contact support@mlccai.com . Authorized distribution is held by NextGen Components, In"
+      }
+    ],
+    "role_emails": [
+      "info@mlccai.com",
+      "legal@mlccai.com",
+      "support@mlccai.com"
+    ],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://mlccai.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mlccai.com/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mlccai.com/about",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mlccai.com/about/",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mlccai.com/contact/",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mlccai.com/",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mlccai.com/technology/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mlccai.com/partners/our-brand/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mlccai.com/partners/authorized-distribution/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mlccai.com/partners/supplier-network/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mlccai.com/partners/become-a-partner/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mlccai.com/investors/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mlccai.com/news/",
+        "page_type": "press",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mlccai.com/events/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mlccai.com/news/eyang-nextgen-us-mlcc-distribution-authorization-renewal/",
+        "page_type": "press",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mlccai.com/news/mlccai-launches-mlcc-ai-part-search-cross-reference/",
+        "page_type": "press",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mlccai.com/events/aems-2026-anaheim/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mlccai.com/terms-of-use/",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mlccai.com/privacy-policy/",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mlccai.com/terms-of-service/",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "MLCCAI, Inc. connects structured Multilayer Ceramic Capacitors (MLCCs) product data, global supply networks and U.S.-based support through specialized resources.",
+    "source_urls": [
+      "https://mlccai.com",
+      "https://mlccai.com/contact",
+      "https://mlccai.com/about",
+      "https://mlccai.com/about/",
+      "https://mlccai.com/contact/",
+      "https://mlccai.com/",
+      "https://mlccai.com/technology/",
+      "https://mlccai.com/partners/our-brand/",
+      "https://mlccai.com/partners/authorized-distribution/",
+      "https://mlccai.com/partners/supplier-network/",
+      "https://mlccai.com/partners/become-a-partner/",
+      "https://mlccai.com/investors/",
+      "https://mlccai.com/news/",
+      "https://mlccai.com/events/",
+      "https://mlccai.com/news/eyang-nextgen-us-mlcc-distribution-authorization-renewal/",
+      "https://mlccai.com/news/mlccai-launches-mlcc-ai-part-search-cross-reference/",
+      "https://mlccai.com/events/aems-2026-anaheim/",
+      "https://mlccai.com/terms-of-use/",
+      "https://mlccai.com/privacy-policy/",
+      "https://mlccai.com/terms-of-service/"
+    ],
+    "reason": "no_named_contacts",
+    "pages_fetched": 45,
+    "keenable_credits_used": 0,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "myceta.co",
+    "company_name": "MYCETA",
+    "website": "https://myceta.co",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [
+      {
+        "address": "standards@myceta.dev",
+        "confidence": "medium",
+        "source_url": "https://myceta.co",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": ""
+      }
+    ],
+    "role_emails": [
+      "standards@myceta.dev"
+    ],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://myceta.co",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://myceta.co/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://myceta.co/support",
+        "page_type": "support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://myceta.co/about",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://myceta.co/team",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://myceta.co/contact-us",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://myceta.co/contactus",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://myceta.co/about-us",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://myceta.co/our-team",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://myceta.co/meet-the-team",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://myceta.co/leadership",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://myceta.co/founders",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://myceta.co/people",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://myceta.co/staff",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://myceta.co/press",
+        "page_type": "press",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://myceta.co/media",
+        "page_type": "press",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://myceta.co/help",
+        "page_type": "support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://myceta.co/company",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://myceta.co/who-we-are",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://myceta.co/our-story",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://myceta.co/our-mission",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://myceta.co/get-in-touch",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://myceta.co/reach-us",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://myceta.co/enquiries",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://myceta.co/impressum",
+        "page_type": "press",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://myceta.co/pages/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://myceta.co/pages/contact-us",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://myceta.co/support/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://myceta.co/",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://myceta.co/platform/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://myceta.co/guide/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://myceta.co/reference/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://myceta.co/specs/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://myceta.co/papers/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://myceta.co/guide/#microgrid-example",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://myceta.co/guide/use/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://myceta.co/guide/domain/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://myceta.co/guide/libraries/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://myceta.co/guide/#language-in-depth",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://myceta.co/platform/#native-execution",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://myceta.co/platform/#federation",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://myceta.co/reference/cli/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://myceta.co/papers/what-the-answer-forgets/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://myceta.co/.well-known/myceta-principal.json",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Build programs on a typed graph, follow a result to its inputs, explore the 2.0 multi-view design and inspect native execution through MLIR.",
+    "source_urls": [
+      "https://myceta.co",
+      "https://myceta.co/contact",
+      "https://myceta.co/support",
+      "https://myceta.co/about",
+      "https://myceta.co/team",
+      "https://myceta.co/contact-us",
+      "https://myceta.co/contactus",
+      "https://myceta.co/about-us",
+      "https://myceta.co/our-team",
+      "https://myceta.co/meet-the-team",
+      "https://myceta.co/leadership",
+      "https://myceta.co/founders",
+      "https://myceta.co/people",
+      "https://myceta.co/staff",
+      "https://myceta.co/press",
+      "https://myceta.co/media",
+      "https://myceta.co/help",
+      "https://myceta.co/company",
+      "https://myceta.co/who-we-are",
+      "https://myceta.co/our-story",
+      "https://myceta.co/our-mission",
+      "https://myceta.co/get-in-touch",
+      "https://myceta.co/reach-us",
+      "https://myceta.co/enquiries",
+      "https://myceta.co/impressum",
+      "https://myceta.co/pages/contact",
+      "https://myceta.co/pages/contact-us",
+      "https://myceta.co/support/contact",
+      "https://myceta.co/",
+      "https://myceta.co/platform/",
+      "https://myceta.co/guide/",
+      "https://myceta.co/reference/",
+      "https://myceta.co/specs/",
+      "https://myceta.co/papers/",
+      "https://myceta.co/guide/#microgrid-example",
+      "https://myceta.co/guide/use/",
+      "https://myceta.co/guide/domain/",
+      "https://myceta.co/guide/libraries/",
+      "https://myceta.co/guide/#language-in-depth",
+      "https://myceta.co/platform/#native-execution",
+      "https://myceta.co/platform/#federation",
+      "https://myceta.co/reference/cli/",
+      "https://myceta.co/papers/what-the-answer-forgets/",
+      "https://myceta.co/.well-known/myceta-principal.json"
+    ],
+    "reason": "no_named_contacts",
+    "pages_fetched": 46,
+    "keenable_credits_used": 0,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "pavlytics.com",
+    "company_name": "PAVLYTICS",
+    "website": "https://pavlytics.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://pavlytics.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [
+      {
+        "page_url": "https://pavlytics.com",
+        "action": "",
+        "method": "GET",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      }
+    ],
+    "company_summary": "Welcome to Pavlytics\u2122 an integrated AI-powered mobile intelligence platform combining business intelligence, pattern recognition, sensory technologies, and predictive analytics to transform complex data into personalized experiences and actionable outcomes .",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 29,
+    "keenable_credits_used": 2,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "practivity.com",
+    "company_name": "PRACTIVITY",
+    "website": "https://practivity.com",
+    "status": "error",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "robots_disallowed",
+    "pages_fetched": 0
+  },
+  {
+    "company_domain": "shopbluepoint.com",
+    "company_name": "BLUEPOINT",
+    "website": "https://shopbluepoint.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [
+      {
+        "address": "info@shopbluepoint.com",
+        "confidence": "highest",
+        "source_url": "https://shopbluepoint.com",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "ay: 9:00 AM \u2013 5:00 PM (MST) | Saturday \u2013 Sunday: Closed info@shopbluepoint.com 728-239-3208 \u00a9 2026 Bluepoint Surplus LLC. Al"
+      }
+    ],
+    "role_emails": [
+      "info@shopbluepoint.com"
+    ],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://shopbluepoint.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://shopbluepoint.com/contact-us",
+        "page_type": "contact",
+        "source_type": "archived",
+        "snapshot_date": "2021-03-03"
+      }
+    ],
+    "contact_forms": [
+      {
+        "page_url": "https://shopbluepoint.com",
+        "action": "",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://shopbluepoint.com/contact-us",
+        "action": "",
+        "method": "GET",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      }
+    ],
+    "company_summary": "Premium Wholesale Surplus Goods for Verified Business Clients",
+    "source_urls": [
+      "https://shopbluepoint.com"
+    ],
+    "reason": "no_named_contacts",
+    "pages_fetched": 28,
+    "keenable_credits_used": 0,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "smoregames.com",
+    "company_name": "SMORE GAMES",
+    "website": "https://smoregames.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://smoregames.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://smoregames.com/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://smoregames.com/support",
+        "page_type": "support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://smoregames.com/pages/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://smoregames.com/support/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://smoregames.com/support/",
+        "page_type": "support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://smoregames.com/contact/",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://smoregames.com/",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://smoregames.com/#focus",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://smoregames.com/games/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [
+      {
+        "page_url": "https://smoregames.com/contact",
+        "action": "https://smoregames.com/contact/",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://smoregames.com/pages/contact",
+        "action": "https://smoregames.com/contact/",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://smoregames.com/support/contact",
+        "action": "https://smoregames.com/contact/",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://smoregames.com/contact/",
+        "action": "https://smoregames.com/contact/",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://smoregames.com/games/",
+        "action": "",
+        "method": "GET",
+        "fields": [
+          "email",
+          "message"
+        ],
+        "captcha_protected": false
+      }
+    ],
+    "company_summary": "Smore Games makes fun and creative games for Android and iOS!",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 35,
+    "keenable_credits_used": 6,
+    "keenable_pages_checked": 3
+  },
+  {
+    "company_domain": "thesalubrityproject.com",
+    "company_name": "THE SALUBRITY PROJECT",
+    "website": "https://thesalubrityproject.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://thesalubrityproject.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Explore The Salubrity Project for your wellness project, focusing on health optimization and cookies for an enhanced experience.",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 29,
+    "keenable_credits_used": 3,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "zyvaris.com",
+    "company_name": "ZYVARIS",
+    "website": "https://zyvaris.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [
+      {
+        "address": "info@zyvaris.com",
+        "confidence": "highest",
+        "source_url": "https://zyvaris.com",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": ""
+      }
+    ],
+    "role_emails": [
+      "info@zyvaris.com"
+    ],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://zyvaris.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://zyvaris.com/contact-us",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://zyvaris.com/",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://zyvaris.com/#services",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://zyvaris.com/#approach",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://zyvaris.com/multi-property-hospitality-group",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [
+      {
+        "page_url": "https://zyvaris.com/contact-us",
+        "action": "",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      }
+    ],
+    "company_summary": "A clean, modern Framer template designed for creative studios. Built with flexible sections, smooth interactions, and fully editable components so you can launch a professional agency site quickly and for free.",
+    "source_urls": [
+      "https://zyvaris.com",
+      "https://zyvaris.com/contact-us",
+      "https://zyvaris.com/",
+      "https://zyvaris.com/#services",
+      "https://zyvaris.com/#approach"
+    ],
+    "reason": "no_named_contacts",
+    "pages_fetched": 32,
+    "keenable_credits_used": 0,
+    "keenable_pages_checked": 0
+  }
+]
