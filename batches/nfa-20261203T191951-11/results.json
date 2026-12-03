@@ -1,0 +1,2731 @@
+[
+  {
+    "company_domain": "autograph.com",
+    "company_name": "AUTOGRAPH",
+    "website": "https://autograph.com",
+    "status": "error",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "robots_disallowed",
+    "pages_fetched": 0
+  },
+  {
+    "company_domain": "axil.com",
+    "company_name": "AXIL",
+    "website": "https://axil.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://axil.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://axil.com/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://axil.com/contact-us",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://axil.com/pages/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://axil.com/pages/contact-us",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://axil.com/support/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.axil.com/",
+        "page_type": "home",
+        "source_type": "archived",
+        "snapshot_date": "2025-02-26"
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "domain_time_budget",
+    "pages_fetched": 30,
+    "keenable_credits_used": 5,
+    "keenable_pages_checked": 3
+  },
+  {
+    "company_domain": "beyondthebag.com",
+    "company_name": "BEYOND THE BAG",
+    "website": "https://beyondthebag.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://beyondthebag.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://beyondthebag.com/pages/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [
+      {
+        "page_url": "https://beyondthebag.com/pages/contact",
+        "action": "/contact#contact_form",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      }
+    ],
+    "company_summary": "Beyond The Bag is a curated luxury house specializing in authentic designer handbags and fine jewelry, presented with verified provenance and transparent condition reporting.",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 30,
+    "keenable_credits_used": 3,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "chromni.com",
+    "company_name": "CHROMNI",
+    "website": "https://chromni.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://chromni.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://chromni.com/",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Sign up for our email list for updates, promotions, and more.",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 30,
+    "keenable_credits_used": 2,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "cloaked.com",
+    "company_name": "CLOAKED",
+    "website": "https://cloaked.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [
+      {
+        "address": "dpo@cloaked.com",
+        "confidence": "medium",
+        "source_url": "https://cloaked.com/legal/privacy-policy",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": ""
+      },
+      {
+        "address": "privacy@cloaked.com",
+        "confidence": "medium",
+        "source_url": "https://cloaked.com/legal/privacy-policy",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": ""
+      },
+      {
+        "address": "privacy@cloaked.id",
+        "confidence": "medium",
+        "source_url": "https://cloaked.com",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": ""
+      },
+      {
+        "address": "support@cloaked.app",
+        "confidence": "medium",
+        "source_url": "https://cloaked.com/changelog",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": ""
+      },
+      {
+        "address": "support@cloaked.com",
+        "confidence": "medium",
+        "source_url": "https://cloaked.com/contact",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": ""
+      },
+      {
+        "address": "support@cloaked.com?subject=contact%20us%20email%20from%20cloaked",
+        "confidence": "medium",
+        "source_url": "https://cloaked.com/contact",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": ""
+      },
+      {
+        "address": "support@cloaked.id",
+        "confidence": "medium",
+        "source_url": "https://cloaked.com/changelog",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": ""
+      }
+    ],
+    "role_emails": [
+      "dpo@cloaked.com",
+      "privacy@cloaked.com",
+      "privacy@cloaked.id",
+      "support@cloaked.app",
+      "support@cloaked.com",
+      "support@cloaked.com?subject=contact%20us%20email%20from%20cloaked",
+      "support@cloaked.id"
+    ],
+    "email_candidates": [
+      {
+        "address": "a.bhatnagar@cloaked.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Abhijay Bhatnagar",
+        "person_title": "Ceo",
+        "source_url": "https://cloaked.com/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "abhijay.bhatnagar@cloaked.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Abhijay Bhatnagar",
+        "person_title": "Ceo",
+        "source_url": "https://cloaked.com/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "abhijay@cloaked.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Abhijay Bhatnagar",
+        "person_title": "Ceo",
+        "source_url": "https://cloaked.com/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "abhijay_bhatnagar@cloaked.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Abhijay Bhatnagar",
+        "person_title": "Ceo",
+        "source_url": "https://cloaked.com/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "abhijayb@cloaked.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Abhijay Bhatnagar",
+        "person_title": "Ceo",
+        "source_url": "https://cloaked.com/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "bhatnagar@cloaked.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Abhijay Bhatnagar",
+        "person_title": "Ceo",
+        "source_url": "https://cloaked.com/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "c.henry@cloaked.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Candy Henry",
+        "person_title": null,
+        "source_url": "https://cloaked.com/plans",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "candy.henry@cloaked.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Candy Henry",
+        "person_title": null,
+        "source_url": "https://cloaked.com/plans",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "candy@cloaked.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Candy Henry",
+        "person_title": null,
+        "source_url": "https://cloaked.com/plans",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "candy_henry@cloaked.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Candy Henry",
+        "person_title": null,
+        "source_url": "https://cloaked.com/plans",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "candyh@cloaked.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Candy Henry",
+        "person_title": null,
+        "source_url": "https://cloaked.com/plans",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "cloaked@cloaked.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "If Cloaked",
+        "person_title": "Owner",
+        "source_url": "https://cloaked.com/legal/privacy-policy",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "e.parrales@cloaked.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Edward Parrales",
+        "person_title": null,
+        "source_url": "https://cloaked.com/plans",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "edward.parrales@cloaked.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Edward Parrales",
+        "person_title": null,
+        "source_url": "https://cloaked.com/plans",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "edward@cloaked.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Edward Parrales",
+        "person_title": null,
+        "source_url": "https://cloaked.com/plans",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "edward_parrales@cloaked.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Edward Parrales",
+        "person_title": null,
+        "source_url": "https://cloaked.com/plans",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "edwardp@cloaked.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Edward Parrales",
+        "person_title": null,
+        "source_url": "https://cloaked.com/plans",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "henry@cloaked.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Candy Henry",
+        "person_title": null,
+        "source_url": "https://cloaked.com/plans",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "i.cloaked@cloaked.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "If Cloaked",
+        "person_title": "Owner",
+        "source_url": "https://cloaked.com/legal/privacy-policy",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "if.cloaked@cloaked.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "If Cloaked",
+        "person_title": "Owner",
+        "source_url": "https://cloaked.com/legal/privacy-policy",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "if@cloaked.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "If Cloaked",
+        "person_title": "Owner",
+        "source_url": "https://cloaked.com/legal/privacy-policy",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "if_cloaked@cloaked.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "If Cloaked",
+        "person_title": "Owner",
+        "source_url": "https://cloaked.com/legal/privacy-policy",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "ifc@cloaked.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "If Cloaked",
+        "person_title": "Owner",
+        "source_url": "https://cloaked.com/legal/privacy-policy",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "parrales@cloaked.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Edward Parrales",
+        "person_title": null,
+        "source_url": "https://cloaked.com/plans",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_pages": [
+      {
+        "url": "https://cloaked.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://cloaked.com/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://cloaked.com/support",
+        "page_type": "support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://cloaked.com/about",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://cloaked.com/team",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://cloaked.com/contact-us",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://cloaked.com/contactus",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://cloaked.com/about-us",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://cloaked.com/our-team",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://cloaked.com/meet-the-team",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://cloaked.com/leadership",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://cloaked.com/founders",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://cloaked.com/people",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://cloaked.com/staff",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://cloaked.com/press",
+        "page_type": "press",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://cloaked.com/media",
+        "page_type": "press",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://cloaked.com/help",
+        "page_type": "support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://cloaked.com/company",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://cloaked.com/who-we-are",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://cloaked.com/our-story",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://cloaked.com/our-mission",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://cloaked.com/get-in-touch",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://cloaked.com/reach-us",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://cloaked.com/enquiries",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://cloaked.com/impressum",
+        "page_type": "press",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://cloaked.com/pages/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://cloaked.com/pages/contact-us",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://cloaked.com/support/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://cloaked.com/in-the-press",
+        "page_type": "press",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://cloaked.com/",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://cloaked.com/features/identities",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://cloaked.com/features/data-removal",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://cloaked.com/features/identity-theft-insurance",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://cloaked.com/features/call-guard",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://cloaked.com/features",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://cloaked.com/features/dark-web-ssn-monitoring",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://cloaked.com/features/cloaked-vpn",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://cloaked.com/features/privacy-actions",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://cloaked.com/features/cloaked-pay",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://cloaked.com/downloads",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://cloaked.com/trust",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://cloaked.com/legal/privacy-policy",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://cloaked.com/opt-out-guides",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://cloaked.com/changelog",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://cloaked.com/blog",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://cloaked.com/research-hub",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://cloaked.com/guidebook",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://cloaked.com/plans",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://cloaked.com/investors",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://cloaked.com/get-started",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "We keep your data private, protecting what matters most. Take our free assessment to see if you\u2019ve been compromised.",
+    "source_urls": [
+      "https://cloaked.com",
+      "https://cloaked.com/contact",
+      "https://cloaked.com/support",
+      "https://cloaked.com/about",
+      "https://cloaked.com/team",
+      "https://cloaked.com/contact-us",
+      "https://cloaked.com/contactus",
+      "https://cloaked.com/about-us",
+      "https://cloaked.com/our-team",
+      "https://cloaked.com/meet-the-team",
+      "https://cloaked.com/leadership",
+      "https://cloaked.com/founders",
+      "https://cloaked.com/people",
+      "https://cloaked.com/staff",
+      "https://cloaked.com/press",
+      "https://cloaked.com/media",
+      "https://cloaked.com/help",
+      "https://cloaked.com/company",
+      "https://cloaked.com/who-we-are",
+      "https://cloaked.com/our-story",
+      "https://cloaked.com/our-mission",
+      "https://cloaked.com/get-in-touch",
+      "https://cloaked.com/reach-us",
+      "https://cloaked.com/enquiries",
+      "https://cloaked.com/impressum",
+      "https://cloaked.com/pages/contact",
+      "https://cloaked.com/pages/contact-us",
+      "https://cloaked.com/support/contact",
+      "https://cloaked.com/in-the-press",
+      "https://cloaked.com/",
+      "https://cloaked.com/features/identities",
+      "https://cloaked.com/features/data-removal",
+      "https://cloaked.com/features/identity-theft-insurance",
+      "https://cloaked.com/features/call-guard",
+      "https://cloaked.com/features",
+      "https://cloaked.com/features/dark-web-ssn-monitoring",
+      "https://cloaked.com/features/cloaked-vpn",
+      "https://cloaked.com/features/privacy-actions",
+      "https://cloaked.com/features/cloaked-pay",
+      "https://cloaked.com/downloads",
+      "https://cloaked.com/trust",
+      "https://cloaked.com/legal/privacy-policy",
+      "https://cloaked.com/opt-out-guides",
+      "https://cloaked.com/changelog",
+      "https://cloaked.com/blog",
+      "https://cloaked.com/research-hub",
+      "https://cloaked.com/guidebook",
+      "https://cloaked.com/plans",
+      "https://cloaked.com/investors",
+      "https://cloaked.com/get-started"
+    ],
+    "reason": "no_named_contacts",
+    "pages_fetched": 50,
+    "keenable_credits_used": 0,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "cropsize.com",
+    "company_name": "Aliaksei Khutarshchykau",
+    "website": "https://www.cropsize.com/contact",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "identity_domain_mismatch",
+    "pages_fetched": 1
+  },
+  {
+    "company_domain": "dirtrich.com",
+    "company_name": "DIRT RICH",
+    "website": "https://dirtrich.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [
+      {
+        "address": "berlanga@dirtrich.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Jose Berlanga",
+        "person_title": "Co-Founder",
+        "source_url": "https://dirtrich.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "capital@dirtrich.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Houstonian Capital",
+        "person_title": "Ceo",
+        "source_url": "https://dirtrich.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "create@dirtrich.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Seek Go Create",
+        "person_title": "Co-Founder",
+        "source_url": "https://dirtrich.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "d.rachiele@dirtrich.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Dino Rachiele",
+        "person_title": "Founder",
+        "source_url": "https://dirtrich.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "dino.rachiele@dirtrich.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Dino Rachiele",
+        "person_title": "Founder",
+        "source_url": "https://dirtrich.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "dino@dirtrich.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Dino Rachiele",
+        "person_title": "Founder",
+        "source_url": "https://dirtrich.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "dino_rachiele@dirtrich.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Dino Rachiele",
+        "person_title": "Founder",
+        "source_url": "https://dirtrich.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "dinor@dirtrich.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Dino Rachiele",
+        "person_title": "Founder",
+        "source_url": "https://dirtrich.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "h.capital@dirtrich.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Houstonian Capital",
+        "person_title": "Ceo",
+        "source_url": "https://dirtrich.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "homes@dirtrich.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Tricon Homes",
+        "person_title": "Co-Founder",
+        "source_url": "https://dirtrich.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "houstonian.capital@dirtrich.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Houstonian Capital",
+        "person_title": "Ceo",
+        "source_url": "https://dirtrich.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "houstonian@dirtrich.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Houstonian Capital",
+        "person_title": "Ceo",
+        "source_url": "https://dirtrich.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "houstonian_capital@dirtrich.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Houstonian Capital",
+        "person_title": "Ceo",
+        "source_url": "https://dirtrich.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "houstonianc@dirtrich.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Houstonian Capital",
+        "person_title": "Ceo",
+        "source_url": "https://dirtrich.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "j.berlanga@dirtrich.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Jose Berlanga",
+        "person_title": "Co-Founder",
+        "source_url": "https://dirtrich.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "jose.berlanga@dirtrich.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Jose Berlanga",
+        "person_title": "Co-Founder",
+        "source_url": "https://dirtrich.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "jose@dirtrich.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Jose Berlanga",
+        "person_title": "Co-Founder",
+        "source_url": "https://dirtrich.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "jose_berlanga@dirtrich.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Jose Berlanga",
+        "person_title": "Co-Founder",
+        "source_url": "https://dirtrich.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "joseb@dirtrich.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Jose Berlanga",
+        "person_title": "Co-Founder",
+        "source_url": "https://dirtrich.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "rachiele@dirtrich.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Dino Rachiele",
+        "person_title": "Founder",
+        "source_url": "https://dirtrich.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "reference@dirtrich.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Sales Strategeies Reference",
+        "person_title": "Ceo",
+        "source_url": "https://dirtrich.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "s.create@dirtrich.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Seek Go Create",
+        "person_title": "Co-Founder",
+        "source_url": "https://dirtrich.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "s.reference@dirtrich.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Sales Strategeies Reference",
+        "person_title": "Ceo",
+        "source_url": "https://dirtrich.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "sales.reference@dirtrich.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Sales Strategeies Reference",
+        "person_title": "Ceo",
+        "source_url": "https://dirtrich.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "sales@dirtrich.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Sales Strategeies Reference",
+        "person_title": "Ceo",
+        "source_url": "https://dirtrich.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "sales_reference@dirtrich.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Sales Strategeies Reference",
+        "person_title": "Ceo",
+        "source_url": "https://dirtrich.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "salesr@dirtrich.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Sales Strategeies Reference",
+        "person_title": "Ceo",
+        "source_url": "https://dirtrich.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "seek.create@dirtrich.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Seek Go Create",
+        "person_title": "Co-Founder",
+        "source_url": "https://dirtrich.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "seek@dirtrich.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Seek Go Create",
+        "person_title": "Co-Founder",
+        "source_url": "https://dirtrich.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "seek_create@dirtrich.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Seek Go Create",
+        "person_title": "Co-Founder",
+        "source_url": "https://dirtrich.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "seekc@dirtrich.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Seek Go Create",
+        "person_title": "Co-Founder",
+        "source_url": "https://dirtrich.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "t.homes@dirtrich.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Tricon Homes",
+        "person_title": "Co-Founder",
+        "source_url": "https://dirtrich.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "tricon.homes@dirtrich.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Tricon Homes",
+        "person_title": "Co-Founder",
+        "source_url": "https://dirtrich.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "tricon@dirtrich.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Tricon Homes",
+        "person_title": "Co-Founder",
+        "source_url": "https://dirtrich.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "tricon_homes@dirtrich.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Tricon Homes",
+        "person_title": "Co-Founder",
+        "source_url": "https://dirtrich.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "triconh@dirtrich.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Tricon Homes",
+        "person_title": "Co-Founder",
+        "source_url": "https://dirtrich.com",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_pages": [
+      {
+        "url": "https://dirtrich.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Learn about Jose Miguel Berlanga's 35 year career as a successful entrepreneur, developer and author. Explore his journey and story.",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 30,
+    "keenable_credits_used": 3,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "dythinker.com",
+    "company_name": "DYTHINKER",
+    "website": "https://dythinker.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://dythinker.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://dythinker.com/support",
+        "page_type": "support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://dythinker.com/#about",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://dythinker.com/support/",
+        "page_type": "support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://dythinker.com/",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://dythinker.com/adults/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://dythinker.com/privacy/",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "DYThinker Reading helps preschool and elementary learners build comprehension and critical thinking through narrated stories and conversation.",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 34,
+    "keenable_credits_used": 2,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "edseed.com",
+    "company_name": "ED SEED",
+    "website": "https://edseed.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [
+      {
+        "address": "a.rosener@edseed.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Andrew Rosener",
+        "person_title": "Ceo",
+        "source_url": "https://edseed.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "andrew.rosener@edseed.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Andrew Rosener",
+        "person_title": "Ceo",
+        "source_url": "https://edseed.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "andrew@edseed.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Andrew Rosener",
+        "person_title": "Ceo",
+        "source_url": "https://edseed.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "andrew_rosener@edseed.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Andrew Rosener",
+        "person_title": "Ceo",
+        "source_url": "https://edseed.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "andrewr@edseed.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Andrew Rosener",
+        "person_title": "Ceo",
+        "source_url": "https://edseed.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "fogarty@edseed.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Tracy Fogarty",
+        "person_title": "Founder",
+        "source_url": "https://edseed.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "gabriel@edseed.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Jeff Gabriel",
+        "person_title": "Ceo",
+        "source_url": "https://edseed.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "j.gabriel@edseed.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Jeff Gabriel",
+        "person_title": "Ceo",
+        "source_url": "https://edseed.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "jeff.gabriel@edseed.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Jeff Gabriel",
+        "person_title": "Ceo",
+        "source_url": "https://edseed.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "jeff@edseed.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Jeff Gabriel",
+        "person_title": "Ceo",
+        "source_url": "https://edseed.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "jeff_gabriel@edseed.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Jeff Gabriel",
+        "person_title": "Ceo",
+        "source_url": "https://edseed.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "jeffg@edseed.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Jeff Gabriel",
+        "person_title": "Ceo",
+        "source_url": "https://edseed.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "rosener@edseed.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Andrew Rosener",
+        "person_title": "Ceo",
+        "source_url": "https://edseed.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "t.fogarty@edseed.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Tracy Fogarty",
+        "person_title": "Founder",
+        "source_url": "https://edseed.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "tracy.fogarty@edseed.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Tracy Fogarty",
+        "person_title": "Founder",
+        "source_url": "https://edseed.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "tracy@edseed.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Tracy Fogarty",
+        "person_title": "Founder",
+        "source_url": "https://edseed.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "tracy_fogarty@edseed.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Tracy Fogarty",
+        "person_title": "Founder",
+        "source_url": "https://edseed.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "tracyf@edseed.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Tracy Fogarty",
+        "person_title": "Founder",
+        "source_url": "https://edseed.com",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_pages": [
+      {
+        "url": "https://edseed.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "http://edseed.com/similar/EdSeed.com",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "EdSeed.com - a great premium domain available for sale.",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 30,
+    "keenable_credits_used": 3,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "factualfilings.com",
+    "company_name": "FACTUAL FILINGS",
+    "website": "https://factualfilings.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://factualfilings.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "A Mac app for preparing court papers, discovery packets, and hearing materials from the record. In the works. By Haedo Labs\u2122.",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 29,
+    "keenable_credits_used": 3,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "firelinemultimission.com",
+    "company_name": "FIRE LINE MULTI MISSION",
+    "website": "https://firelinemultimission.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://firelinemultimission.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://firelinemultimission.com/Contact/",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://firelinemultimission.com/",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://firelinemultimission.com/Products/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://firelinemultimission.com/Products/?product_type=coats",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://firelinemultimission.com/Products/?product_type=pants",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://firelinemultimission.com/Products/?product_type=jumpsuits",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://firelinemultimission.com/Fabrics/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://firelinemultimission.com/SQUISH/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://firelinemultimission.com/Wear-Trials/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://firelinemultimission.com/Products/dual-certified-tech-rescue-wildland-firefighting-gear/78100-tactical-pants",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://firelinemultimission.com/Products/dual-certified-tech-rescue-wildland-firefighting-gear/68000-jumpsuit",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [
+      {
+        "page_url": "https://firelinemultimission.com/Wear-Trials/",
+        "action": "/Scripts/mail.php",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message"
+        ],
+        "captcha_protected": false
+      }
+    ],
+    "company_summary": "Lightweight, flexible and more responsive, FireLine\u2122 Multi Mission gear is built for the work you do. Proven fabrics offer the best combination of comfort, durability and thermal protection. Innovative designs with highly articulated elbows/knees, generous gusseting, radial sleeves and anatomical pa",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 41,
+    "keenable_credits_used": 6,
+    "keenable_pages_checked": 3
+  },
+  {
+    "company_domain": "getagentworks.com",
+    "company_name": "AGENTWORKS",
+    "website": "https://getagentworks.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [
+      {
+        "address": "privacy@getagentworks.com",
+        "confidence": "highest",
+        "source_url": "https://getagentworks.com/privacy",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "differently as a result. Requests may be made by email to privacy@getagentworks.com . We will verify the request and respond within the period"
+      },
+      {
+        "address": "support@getagentworks.com",
+        "confidence": "highest",
+        "source_url": "https://getagentworks.com/privacy",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "& Data Requests privacy@getagentworks.com Billing & Support support@getagentworks.com Phone +91-7011151436 Registered Address BPTP Park 81, Secto"
+      }
+    ],
+    "role_emails": [
+      "privacy@getagentworks.com",
+      "support@getagentworks.com"
+    ],
+    "email_candidates": [
+      {
+        "address": "a.rahman@getagentworks.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Aisha Rahman",
+        "person_title": "Co-Founder",
+        "source_url": "https://getagentworks.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "a.scout@getagentworks.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Agentworks Scout",
+        "person_title": "Owner",
+        "source_url": "https://getagentworks.com/blog/how-to-find-retail-buyers",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "agentworks.scout@getagentworks.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Agentworks Scout",
+        "person_title": "Owner",
+        "source_url": "https://getagentworks.com/blog/how-to-find-retail-buyers",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "agentworks@getagentworks.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Agentworks Scout",
+        "person_title": "Owner",
+        "source_url": "https://getagentworks.com/blog/how-to-find-retail-buyers",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "agentworks_scout@getagentworks.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Agentworks Scout",
+        "person_title": "Owner",
+        "source_url": "https://getagentworks.com/blog/how-to-find-retail-buyers",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "agentworkss@getagentworks.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Agentworks Scout",
+        "person_title": "Owner",
+        "source_url": "https://getagentworks.com/blog/how-to-find-retail-buyers",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "aisha.rahman@getagentworks.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Aisha Rahman",
+        "person_title": "Co-Founder",
+        "source_url": "https://getagentworks.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "aisha@getagentworks.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Aisha Rahman",
+        "person_title": "Co-Founder",
+        "source_url": "https://getagentworks.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "aisha_rahman@getagentworks.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Aisha Rahman",
+        "person_title": "Co-Founder",
+        "source_url": "https://getagentworks.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "aishar@getagentworks.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Aisha Rahman",
+        "person_title": "Co-Founder",
+        "source_url": "https://getagentworks.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "beverages@getagentworks.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Vela Functional Beverages",
+        "person_title": "Founder",
+        "source_url": "https://getagentworks.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "c.cloud@getagentworks.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Consumer Goods Cloud",
+        "person_title": "Founder",
+        "source_url": "https://getagentworks.com/blog/best-retail-outreach-software-for-cpg-brands",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "chen@getagentworks.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Maya Chen",
+        "person_title": "Founder",
+        "source_url": "https://getagentworks.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "cloud@getagentworks.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Consumer Goods Cloud",
+        "person_title": "Founder",
+        "source_url": "https://getagentworks.com/blog/best-retail-outreach-software-for-cpg-brands",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "coffee@getagentworks.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Two Birds Coffee",
+        "person_title": "Founder",
+        "source_url": "https://getagentworks.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "consumer.cloud@getagentworks.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Consumer Goods Cloud",
+        "person_title": "Founder",
+        "source_url": "https://getagentworks.com/blog/best-retail-outreach-software-for-cpg-brands",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "consumer@getagentworks.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Consumer Goods Cloud",
+        "person_title": "Founder",
+        "source_url": "https://getagentworks.com/blog/best-retail-outreach-software-for-cpg-brands",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "consumer_cloud@getagentworks.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Consumer Goods Cloud",
+        "person_title": "Founder",
+        "source_url": "https://getagentworks.com/blog/best-retail-outreach-software-for-cpg-brands",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "consumerc@getagentworks.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Consumer Goods Cloud",
+        "person_title": "Founder",
+        "source_url": "https://getagentworks.com/blog/best-retail-outreach-software-for-cpg-brands",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "d.okafor@getagentworks.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Daniel Okafor",
+        "person_title": "Founder",
+        "source_url": "https://getagentworks.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "daniel.okafor@getagentworks.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Daniel Okafor",
+        "person_title": "Founder",
+        "source_url": "https://getagentworks.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "daniel@getagentworks.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Daniel Okafor",
+        "person_title": "Founder",
+        "source_url": "https://getagentworks.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "daniel_okafor@getagentworks.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Daniel Okafor",
+        "person_title": "Founder",
+        "source_url": "https://getagentworks.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "danielo@getagentworks.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Daniel Okafor",
+        "person_title": "Founder",
+        "source_url": "https://getagentworks.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "f.snacks@getagentworks.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Field Day Snacks",
+        "person_title": "Founder",
+        "source_url": "https://getagentworks.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "field.snacks@getagentworks.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Field Day Snacks",
+        "person_title": "Founder",
+        "source_url": "https://getagentworks.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "field@getagentworks.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Field Day Snacks",
+        "person_title": "Founder",
+        "source_url": "https://getagentworks.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "field_snacks@getagentworks.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Field Day Snacks",
+        "person_title": "Founder",
+        "source_url": "https://getagentworks.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "fields@getagentworks.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Field Day Snacks",
+        "person_title": "Founder",
+        "source_url": "https://getagentworks.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "h.maria@getagentworks.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Hi Maria",
+        "person_title": "Founder",
+        "source_url": "https://getagentworks.com/blog/how-to-pitch-retail-buyers",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "hi.maria@getagentworks.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Hi Maria",
+        "person_title": "Founder",
+        "source_url": "https://getagentworks.com/blog/how-to-pitch-retail-buyers",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "hi@getagentworks.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Hi Maria",
+        "person_title": "Founder",
+        "source_url": "https://getagentworks.com/blog/how-to-pitch-retail-buyers",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "hi_maria@getagentworks.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Hi Maria",
+        "person_title": "Founder",
+        "source_url": "https://getagentworks.com/blog/how-to-pitch-retail-buyers",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "him@getagentworks.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Hi Maria",
+        "person_title": "Founder",
+        "source_url": "https://getagentworks.com/blog/how-to-pitch-retail-buyers",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "hydration@getagentworks.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Kindred Hydration",
+        "person_title": "Founder",
+        "source_url": "https://getagentworks.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "k.hydration@getagentworks.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Kindred Hydration",
+        "person_title": "Founder",
+        "source_url": "https://getagentworks.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "kindred.hydration@getagentworks.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Kindred Hydration",
+        "person_title": "Founder",
+        "source_url": "https://getagentworks.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "kindred@getagentworks.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Kindred Hydration",
+        "person_title": "Founder",
+        "source_url": "https://getagentworks.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "kindred_hydration@getagentworks.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Kindred Hydration",
+        "person_title": "Founder",
+        "source_url": "https://getagentworks.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "kindredh@getagentworks.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Kindred Hydration",
+        "person_title": "Founder",
+        "source_url": "https://getagentworks.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "l.moreau@getagentworks.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Lucas Moreau",
+        "person_title": "Founder",
+        "source_url": "https://getagentworks.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "lucas.moreau@getagentworks.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Lucas Moreau",
+        "person_title": "Founder",
+        "source_url": "https://getagentworks.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "lucas@getagentworks.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Lucas Moreau",
+        "person_title": "Founder",
+        "source_url": "https://getagentworks.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "lucas_moreau@getagentworks.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Lucas Moreau",
+        "person_title": "Founder",
+        "source_url": "https://getagentworks.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "lucasm@getagentworks.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Lucas Moreau",
+        "person_title": "Founder",
+        "source_url": "https://getagentworks.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "m.chen@getagentworks.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Maya Chen",
+        "person_title": "Founder",
+        "source_url": "https://getagentworks.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "maria@getagentworks.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Hi Maria",
+        "person_title": "Founder",
+        "source_url": "https://getagentworks.com/blog/how-to-pitch-retail-buyers",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "maya.chen@getagentworks.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Maya Chen",
+        "person_title": "Founder",
+        "source_url": "https://getagentworks.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "maya@getagentworks.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Maya Chen",
+        "person_title": "Founder",
+        "source_url": "https://getagentworks.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "maya_chen@getagentworks.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Maya Chen",
+        "person_title": "Founder",
+        "source_url": "https://getagentworks.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "mayac@getagentworks.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Maya Chen",
+        "person_title": "Founder",
+        "source_url": "https://getagentworks.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "moreau@getagentworks.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Lucas Moreau",
+        "person_title": "Founder",
+        "source_url": "https://getagentworks.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "nair@getagentworks.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Priya Nair",
+        "person_title": "Founder",
+        "source_url": "https://getagentworks.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "okafor@getagentworks.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Daniel Okafor",
+        "person_title": "Founder",
+        "source_url": "https://getagentworks.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "p.nair@getagentworks.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Priya Nair",
+        "person_title": "Founder",
+        "source_url": "https://getagentworks.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "priya.nair@getagentworks.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Priya Nair",
+        "person_title": "Founder",
+        "source_url": "https://getagentworks.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "priya@getagentworks.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Priya Nair",
+        "person_title": "Founder",
+        "source_url": "https://getagentworks.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "priya_nair@getagentworks.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Priya Nair",
+        "person_title": "Founder",
+        "source_url": "https://getagentworks.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "priyan@getagentworks.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Priya Nair",
+        "person_title": "Founder",
+        "source_url": "https://getagentworks.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "rahman@getagentworks.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Aisha Rahman",
+        "person_title": "Co-Founder",
+        "source_url": "https://getagentworks.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "recovery@getagentworks.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Tideway Recovery",
+        "person_title": "Co-Founder",
+        "source_url": "https://getagentworks.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "rossi@getagentworks.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Sofia Rossi",
+        "person_title": "Founder",
+        "source_url": "https://getagentworks.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "s.rossi@getagentworks.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Sofia Rossi",
+        "person_title": "Founder",
+        "source_url": "https://getagentworks.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "s.wellness@getagentworks.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Saanj Wellness",
+        "person_title": "Founder",
+        "source_url": "https://getagentworks.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "saanj.wellness@getagentworks.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Saanj Wellness",
+        "person_title": "Founder",
+        "source_url": "https://getagentworks.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "saanj@getagentworks.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Saanj Wellness",
+        "person_title": "Founder",
+        "source_url": "https://getagentworks.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "saanj_wellness@getagentworks.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Saanj Wellness",
+        "person_title": "Founder",
+        "source_url": "https://getagentworks.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "saanjw@getagentworks.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Saanj Wellness",
+        "person_title": "Founder",
+        "source_url": "https://getagentworks.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "scout@getagentworks.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Agentworks Scout",
+        "person_title": "Owner",
+        "source_url": "https://getagentworks.com/blog/how-to-find-retail-buyers",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "snacks@getagentworks.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Field Day Snacks",
+        "person_title": "Founder",
+        "source_url": "https://getagentworks.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "sofia.rossi@getagentworks.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Sofia Rossi",
+        "person_title": "Founder",
+        "source_url": "https://getagentworks.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "sofia@getagentworks.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Sofia Rossi",
+        "person_title": "Founder",
+        "source_url": "https://getagentworks.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "sofia_rossi@getagentworks.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Sofia Rossi",
+        "person_title": "Founder",
+        "source_url": "https://getagentworks.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "sofiar@getagentworks.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Sofia Rossi",
+        "person_title": "Founder",
+        "source_url": "https://getagentworks.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "t.coffee@getagentworks.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Two Birds Coffee",
+        "person_title": "Founder",
+        "source_url": "https://getagentworks.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "t.recovery@getagentworks.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Tideway Recovery",
+        "person_title": "Co-Founder",
+        "source_url": "https://getagentworks.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "tideway.recovery@getagentworks.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Tideway Recovery",
+        "person_title": "Co-Founder",
+        "source_url": "https://getagentworks.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "tideway@getagentworks.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Tideway Recovery",
+        "person_title": "Co-Founder",
+        "source_url": "https://getagentworks.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "tideway_recovery@getagentworks.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Tideway Recovery",
+        "person_title": "Co-Founder",
+        "source_url": "https://getagentworks.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "tidewayr@getagentworks.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Tideway Recovery",
+        "person_title": "Co-Founder",
+        "source_url": "https://getagentworks.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "two.coffee@getagentworks.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Two Birds Coffee",
+        "person_title": "Founder",
+        "source_url": "https://getagentworks.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "two@getagentworks.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Two Birds Coffee",
+        "person_title": "Founder",
+        "source_url": "https://getagentworks.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "two_coffee@getagentworks.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Two Birds Coffee",
+        "person_title": "Founder",
+        "source_url": "https://getagentworks.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "twoc@getagentworks.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Two Birds Coffee",
+        "person_title": "Founder",
+        "source_url": "https://getagentworks.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "v.beverages@getagentworks.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Vela Functional Beverages",
+        "person_title": "Founder",
+        "source_url": "https://getagentworks.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "vela.beverages@getagentworks.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Vela Functional Beverages",
+        "person_title": "Founder",
+        "source_url": "https://getagentworks.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "vela@getagentworks.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Vela Functional Beverages",
+        "person_title": "Founder",
+        "source_url": "https://getagentworks.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "vela_beverages@getagentworks.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Vela Functional Beverages",
+        "person_title": "Founder",
+        "source_url": "https://getagentworks.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "velab@getagentworks.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Vela Functional Beverages",
+        "person_title": "Founder",
+        "source_url": "https://getagentworks.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "wellness@getagentworks.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Saanj Wellness",
+        "person_title": "Founder",
+        "source_url": "https://getagentworks.com",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_pages": [
+      {
+        "url": "https://getagentworks.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://getagentworks.com/",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://getagentworks.com/tools/line-sheet-generator",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://getagentworks.com/tools/retail-margin-calculator",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://getagentworks.com/blog",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://getagentworks.com/pricing",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://getagentworks.com/solutions",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://getagentworks.com/solutions/retail-outreach-software",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://getagentworks.com/independent-retail",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://getagentworks.com/blog/how-to-find-retail-buyers",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://getagentworks.com/blog/how-to-pitch-retail-buyers",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://getagentworks.com/blog/how-to-make-a-wholesale-line-sheet",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://getagentworks.com/blog/retail-margins-slotting-pricing-cpg",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://getagentworks.com/blog/best-retail-outreach-software-for-cpg-brands",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://getagentworks.com/tools",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://getagentworks.com/#how-it-works",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://getagentworks.com/#integrations",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://getagentworks.com/#testimonials",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://getagentworks.com/#faq",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://getagentworks.com/privacy",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://getagentworks.com/terms",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Scout by Agentworks is an AI agent that finds the right caf\u00e9s, gyms, spas, and indie stores for your CPG brand, pitches them in your voice, and books meetings.",
+    "source_urls": [
+      "https://getagentworks.com",
+      "https://getagentworks.com/",
+      "https://getagentworks.com/tools/line-sheet-generator",
+      "https://getagentworks.com/tools/retail-margin-calculator",
+      "https://getagentworks.com/blog",
+      "https://getagentworks.com/pricing",
+      "https://getagentworks.com/solutions",
+      "https://getagentworks.com/solutions/retail-outreach-software",
+      "https://getagentworks.com/independent-retail",
+      "https://getagentworks.com/blog/how-to-find-retail-buyers",
+      "https://getagentworks.com/blog/how-to-pitch-retail-buyers",
+      "https://getagentworks.com/blog/how-to-make-a-wholesale-line-sheet",
+      "https://getagentworks.com/blog/retail-margins-slotting-pricing-cpg",
+      "https://getagentworks.com/blog/best-retail-outreach-software-for-cpg-brands",
+      "https://getagentworks.com/tools",
+      "https://getagentworks.com/#how-it-works",
+      "https://getagentworks.com/#integrations",
+      "https://getagentworks.com/#testimonials",
+      "https://getagentworks.com/#faq",
+      "https://getagentworks.com/privacy",
+      "https://getagentworks.com/terms"
+    ],
+    "reason": "no_named_contacts",
+    "pages_fetched": 48,
+    "keenable_credits_used": 0,
+    "keenable_pages_checked": 0
+  }
+]
