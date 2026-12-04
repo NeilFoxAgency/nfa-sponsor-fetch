@@ -1,0 +1,962 @@
+[
+  {
+    "company_domain": "adventfriends.app",
+    "company_name": "Advent Friends",
+    "website": "https://adventfriends.app/",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [
+      {
+        "address": "contact@adventfriends.app",
+        "confidence": "highest",
+        "source_url": "https://adventfriends.app/contact",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "Advent Friends / Contact Contact us Email contact@adventfriends.app for anything you can't solve on the site. To help us ans"
+      }
+    ],
+    "role_emails": [
+      "contact@adventfriends.app"
+    ],
+    "email_candidates": [
+      {
+        "address": "a.calendar@adventfriends.app",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Apple Calendar",
+        "person_title": "Owner",
+        "source_url": "https://adventfriends.app/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "a.friends@adventfriends.app",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Advent Friends",
+        "person_title": "Owner",
+        "source_url": "https://adventfriends.app/group-advent-calendar",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "advent.friends@adventfriends.app",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Advent Friends",
+        "person_title": "Owner",
+        "source_url": "https://adventfriends.app/group-advent-calendar",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "advent@adventfriends.app",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Advent Friends",
+        "person_title": "Owner",
+        "source_url": "https://adventfriends.app/group-advent-calendar",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "advent_friends@adventfriends.app",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Advent Friends",
+        "person_title": "Owner",
+        "source_url": "https://adventfriends.app/group-advent-calendar",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "adventf@adventfriends.app",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Advent Friends",
+        "person_title": "Owner",
+        "source_url": "https://adventfriends.app/group-advent-calendar",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "apple.calendar@adventfriends.app",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Apple Calendar",
+        "person_title": "Owner",
+        "source_url": "https://adventfriends.app/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "apple@adventfriends.app",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Apple Calendar",
+        "person_title": "Owner",
+        "source_url": "https://adventfriends.app/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "apple_calendar@adventfriends.app",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Apple Calendar",
+        "person_title": "Owner",
+        "source_url": "https://adventfriends.app/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "applec@adventfriends.app",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Apple Calendar",
+        "person_title": "Owner",
+        "source_url": "https://adventfriends.app/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "calendar@adventfriends.app",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Apple Calendar",
+        "person_title": "Owner",
+        "source_url": "https://adventfriends.app/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "five@adventfriends.app",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "The Tuesday Five",
+        "person_title": "Owner",
+        "source_url": "https://adventfriends.app/group-advent-calendar",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "friends@adventfriends.app",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Advent Friends",
+        "person_title": "Owner",
+        "source_url": "https://adventfriends.app/group-advent-calendar",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "t.five@adventfriends.app",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "The Tuesday Five",
+        "person_title": "Owner",
+        "source_url": "https://adventfriends.app/group-advent-calendar",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "the.five@adventfriends.app",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "The Tuesday Five",
+        "person_title": "Owner",
+        "source_url": "https://adventfriends.app/group-advent-calendar",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "the@adventfriends.app",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "The Tuesday Five",
+        "person_title": "Owner",
+        "source_url": "https://adventfriends.app/group-advent-calendar",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "the_five@adventfriends.app",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "The Tuesday Five",
+        "person_title": "Owner",
+        "source_url": "https://adventfriends.app/group-advent-calendar",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "thef@adventfriends.app",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "The Tuesday Five",
+        "person_title": "Owner",
+        "source_url": "https://adventfriends.app/group-advent-calendar",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_pages": [
+      {
+        "url": "https://adventfriends.app/",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://adventfriends.app/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://adventfriends.app/code",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://adventfriends.app/note-ideas",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://adventfriends.app/code#mine",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://adventfriends.app/pricing",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://adventfriends.app/advent-calendar-with-friends",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://adventfriends.app/group-advent-calendar",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://adventfriends.app/privacy",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://adventfriends.app/terms",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://adventfriends.app/refund-policy",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Free shared advent calendar with friends: send one link, friends leave secret messages behind 24 doors, and you open one a day in December. No app, no sign-up.",
+    "source_urls": [
+      "https://adventfriends.app/contact"
+    ],
+    "reason": "no_named_contacts",
+    "pages_fetched": 37,
+    "keenable_credits_used": 0,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "convo.earth",
+    "company_name": "Convo",
+    "website": "https://convo.earth",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [
+      {
+        "address": "michael@convo.earth",
+        "confidence": "highest",
+        "source_url": "https://convo.earth/privacy",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "runs the service and is responsible for your data. Contact michael@convo.earth 1 . Introduction, Purpose and Scope 1.1. This Privacy Poli"
+      }
+    ],
+    "role_emails": [
+      "michael@convo.earth"
+    ],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://convo.earth",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://convo.earth/",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://convo.earth/login",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://convo.earth/signup",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://convo.earth/forgot",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://convo.earth/modes",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://convo.earth/privacy",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://convo.earth/terms",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://convo.earth/guidelines",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://convo.earth/child-safety",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://convo.earth/delete-account",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Tell Convo who you are and what you are looking for, and we introduce you to real people who want the same: friends, mentors, language partners, or a different point of view. One-to-one conversations, your own daily news, and calls once you are friends. Free and private.",
+    "source_urls": [
+      "https://convo.earth",
+      "https://convo.earth/",
+      "https://convo.earth/privacy",
+      "https://convo.earth/terms",
+      "https://convo.earth/guidelines",
+      "https://convo.earth/child-safety",
+      "https://convo.earth/delete-account"
+    ],
+    "reason": "no_named_contacts",
+    "pages_fetched": 38,
+    "keenable_credits_used": 0,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "propellertwin.com",
+    "company_name": "PROPELLERTWIN",
+    "website": "https://propellertwin.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://propellertwin.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://propellertwin.com/",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Sign up for our email list for updates, promotions, and more.",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 30,
+    "keenable_credits_used": 2,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "provsight.com",
+    "company_name": "PROVSIGHT",
+    "website": "https://provsight.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://provsight.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://provsight.com/provgauge/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://provsight.com/provbound/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://provsight.com/provmed/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://provsight.com/provskill/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://provsight.com/privacy/",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://provsight.com/security/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [
+      {
+        "page_url": "https://provsight.com",
+        "action": "",
+        "method": "GET",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      }
+    ],
+    "company_summary": "ProvSight makes provenance tools for LLM systems: ProvGauge (evaluation validation), ProvBound (an action gate for LLM agents) and ProvMed (healthcare AI claims), and builds audited LLM and multi-agent systems for healthcare, financial services, and law.",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 35,
+    "keenable_credits_used": 2,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "secondseating.co",
+    "company_name": "SECOND SEATING",
+    "website": "https://secondseating.co",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://secondseating.co",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://secondseating.co/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://secondseating.co/support",
+        "page_type": "support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://secondseating.co/about",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://secondseating.co/team",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://secondseating.co/contact-us",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://secondseating.co/contactus",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://secondseating.co/about-us",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://secondseating.co/our-team",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://secondseating.co/meet-the-team",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://secondseating.co/leadership",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://secondseating.co/founders",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://secondseating.co/people",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://secondseating.co/staff",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://secondseating.co/press",
+        "page_type": "press",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://secondseating.co/media",
+        "page_type": "press",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://secondseating.co/help",
+        "page_type": "support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://secondseating.co/company",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://secondseating.co/who-we-are",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://secondseating.co/our-story",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://secondseating.co/our-mission",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://secondseating.co/get-in-touch",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://secondseating.co/reach-us",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://secondseating.co/enquiries",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://secondseating.co/impressum",
+        "page_type": "press",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://secondseating.co/pages/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://secondseating.co/pages/contact-us",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://secondseating.co/support/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Meet Second Seating. Shop cozy robes, silk pillowcases, sleep masks, slippers, candles and blankets made for making the most of your hours off.",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 31,
+    "keenable_credits_used": 3,
+    "keenable_pages_checked": 1
+  },
+  {
+    "company_domain": "speakeasycollective.co",
+    "company_name": "SPEAKEASY COLLECTIVE",
+    "website": "https://speakeasycollective.co",
+    "status": "error",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "robots_disallowed",
+    "pages_fetched": 0
+  },
+  {
+    "company_domain": "spoofdefense.com",
+    "company_name": "SPOOF DEFENSE",
+    "website": "https://spoofdefense.com",
+    "status": "error",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "challenge_page",
+    "pages_fetched": 2
+  },
+  {
+    "company_domain": "stampcats.com",
+    "company_name": "STAMPCATS",
+    "website": "https://stampcats.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://stampcats.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://stampcats.com/about",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://stampcats.com/about/",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://stampcats.com/#cats",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://stampcats.com/#passport",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://stampcats.com/#places",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://stampcats.com/#the-app",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://stampcats.com/guide/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://stampcats.com/",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://stampcats.com/zh/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://stampcats.com/ru/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://stampcats.com/es/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://stampcats.com/fr/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://stampcats.com/ko/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://stampcats.com/pt/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://stampcats.com/ja/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://stampcats.com/faq/",
+        "page_type": "support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://stampcats.com/licenses/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Collect location verified virtual passport stamps wherever you go in the world with StampCats. The cryptographically secure collectibles powered by The NFC Mint.",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 46,
+    "keenable_credits_used": 4,
+    "keenable_pages_checked": 2
+  },
+  {
+    "company_domain": "stellaxia.com",
+    "company_name": "Shiho Sadamizu",
+    "website": "https://www.stellaxia.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "identity_domain_mismatch",
+    "pages_fetched": 1
+  },
+  {
+    "company_domain": "timberlinefarms.co",
+    "company_name": "TIMBERLINE FARMS",
+    "website": "https://timberlinefarms.co",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://timberlinefarms.co",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://timberlinefarms.co/",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Sign up for our email list for updates, promotions, and more.",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 30,
+    "keenable_credits_used": 3,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "triviawithfriends.co",
+    "company_name": "TRIVIA WITH FRIENDS",
+    "website": "https://triviawithfriends.co",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://triviawithfriends.co",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [
+      {
+        "page_url": "https://triviawithfriends.co",
+        "action": "",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      }
+    ],
+    "company_summary": "Generative AI Trivia App",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 30,
+    "keenable_credits_used": 3,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "zisk.com",
+    "company_name": "ZISK",
+    "website": "https://zisk.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://zisk.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://zisk.com/",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "We are a consortium of accomplished partners offering a complete spectrum of visual communication services. From simple design projects to fully integrated marketing strategy, see what we deliver, including:",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 37,
+    "keenable_credits_used": 3,
+    "keenable_pages_checked": 1
+  }
+]
