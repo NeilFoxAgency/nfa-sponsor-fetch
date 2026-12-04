@@ -1,0 +1,4577 @@
+[
+  {
+    "company_domain": "felt.com",
+    "company_name": "FELT",
+    "website": "https://felt.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [
+      {
+        "address": "hello@felt.com",
+        "confidence": "highest",
+        "source_url": "https://felt.com/demo",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "get a personalized demo This form needs JavaScript. Email hello@felt.com and we\u2019ll get back to you. The up front investment to buil"
+      },
+      {
+        "address": "security@felt.com",
+        "confidence": "highest",
+        "source_url": "https://felt.com/security",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "ers are encouraged to reach out to Felt\u2019s security team at security@felt.com via a working proof of concept. Felt does not have a bug b"
+      },
+      {
+        "address": "support@felt.com",
+        "confidence": "highest",
+        "source_url": "https://felt.com/security",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "ations 01 SOC 2 Type 2 Interested parties can reach out to support@felt.com to request a copy of our SOC 2 Type 2 report. 02 Data Priv"
+      }
+    ],
+    "role_emails": [
+      "hello@felt.com",
+      "security@felt.com",
+      "support@felt.com"
+    ],
+    "email_candidates": [
+      {
+        "address": "a.rhodes@felt.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Andy Rhodes",
+        "person_title": "Founder",
+        "source_url": "https://felt.com/platform/site-selection",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "andy.rhodes@felt.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Andy Rhodes",
+        "person_title": "Founder",
+        "source_url": "https://felt.com/platform/site-selection",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "andy@felt.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Andy Rhodes",
+        "person_title": "Founder",
+        "source_url": "https://felt.com/platform/site-selection",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "andy_rhodes@felt.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Andy Rhodes",
+        "person_title": "Founder",
+        "source_url": "https://felt.com/platform/site-selection",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "andyr@felt.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Andy Rhodes",
+        "person_title": "Founder",
+        "source_url": "https://felt.com/platform/site-selection",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "areas@felt.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Opportunity Areas",
+        "person_title": "Business Development",
+        "source_url": "https://felt.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "d.gorin@felt.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Dylan Gorin",
+        "person_title": "Co-Founder",
+        "source_url": "https://felt.com/customers",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "dawes@felt.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "John Dawes",
+        "person_title": "Co-Founder",
+        "source_url": "https://felt.com/platform/felt-ai",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "dylan.gorin@felt.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Dylan Gorin",
+        "person_title": "Co-Founder",
+        "source_url": "https://felt.com/customers",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "dylan@felt.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Dylan Gorin",
+        "person_title": "Co-Founder",
+        "source_url": "https://felt.com/customers",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "dylan_gorin@felt.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Dylan Gorin",
+        "person_title": "Co-Founder",
+        "source_url": "https://felt.com/customers",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "dylang@felt.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Dylan Gorin",
+        "person_title": "Co-Founder",
+        "source_url": "https://felt.com/customers",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "g.plan@felt.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "General Plan",
+        "person_title": "Business Development",
+        "source_url": "https://felt.com/gallery/business-development-opportunity-areas",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "general.plan@felt.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "General Plan",
+        "person_title": "Business Development",
+        "source_url": "https://felt.com/gallery/business-development-opportunity-areas",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "general@felt.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "General Plan",
+        "person_title": "Business Development",
+        "source_url": "https://felt.com/gallery/business-development-opportunity-areas",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "general_plan@felt.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "General Plan",
+        "person_title": "Business Development",
+        "source_url": "https://felt.com/gallery/business-development-opportunity-areas",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "generalp@felt.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "General Plan",
+        "person_title": "Business Development",
+        "source_url": "https://felt.com/gallery/business-development-opportunity-areas",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "gorin@felt.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Dylan Gorin",
+        "person_title": "Co-Founder",
+        "source_url": "https://felt.com/customers",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "j.dawes@felt.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "John Dawes",
+        "person_title": "Co-Founder",
+        "source_url": "https://felt.com/platform/felt-ai",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "john.dawes@felt.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "John Dawes",
+        "person_title": "Co-Founder",
+        "source_url": "https://felt.com/platform/felt-ai",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "john@felt.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "John Dawes",
+        "person_title": "Co-Founder",
+        "source_url": "https://felt.com/platform/felt-ai",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "john_dawes@felt.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "John Dawes",
+        "person_title": "Co-Founder",
+        "source_url": "https://felt.com/platform/felt-ai",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "johnd@felt.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "John Dawes",
+        "person_title": "Co-Founder",
+        "source_url": "https://felt.com/platform/felt-ai",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "o.areas@felt.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Opportunity Areas",
+        "person_title": "Business Development",
+        "source_url": "https://felt.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "opportunity.areas@felt.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Opportunity Areas",
+        "person_title": "Business Development",
+        "source_url": "https://felt.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "opportunity@felt.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Opportunity Areas",
+        "person_title": "Business Development",
+        "source_url": "https://felt.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "opportunity_areas@felt.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Opportunity Areas",
+        "person_title": "Business Development",
+        "source_url": "https://felt.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "opportunitya@felt.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Opportunity Areas",
+        "person_title": "Business Development",
+        "source_url": "https://felt.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "plan@felt.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "General Plan",
+        "person_title": "Business Development",
+        "source_url": "https://felt.com/gallery/business-development-opportunity-areas",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "product@felt.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Senior Product",
+        "person_title": "Marketing Manager",
+        "source_url": "https://felt.com/careers",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "rhodes@felt.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Andy Rhodes",
+        "person_title": "Founder",
+        "source_url": "https://felt.com/platform/site-selection",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "s.product@felt.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Senior Product",
+        "person_title": "Marketing Manager",
+        "source_url": "https://felt.com/careers",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "senior.product@felt.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Senior Product",
+        "person_title": "Marketing Manager",
+        "source_url": "https://felt.com/careers",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "senior@felt.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Senior Product",
+        "person_title": "Marketing Manager",
+        "source_url": "https://felt.com/careers",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "senior_product@felt.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Senior Product",
+        "person_title": "Marketing Manager",
+        "source_url": "https://felt.com/careers",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "seniorp@felt.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Senior Product",
+        "person_title": "Marketing Manager",
+        "source_url": "https://felt.com/careers",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_pages": [
+      {
+        "url": "https://felt.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://felt.com/about",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://felt.com/",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://felt.com/platform",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://felt.com/platform/site-selection",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://felt.com/platform/field-operations",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://felt.com/platform/web-gis",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://felt.com/platform/felt-ai",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://felt.com/platform/cloud-sources",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://felt.com/platform/dashboards",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://felt.com/platform/raster",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://felt.com/platform/field-app",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://felt.com/platform/app-development",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://felt.com/industries",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://felt.com/industries/agriculture",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://felt.com/industries/cities-and-government",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://felt.com/industries/climate-and-natural-resources",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://felt.com/education",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://felt.com/industries/energy-and-utilities",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://felt.com/industries/engineering-and-infrastructure",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://felt.com/industries/spatial-intelligence",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://felt.com/industries/insurance",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://felt.com/industries/real-estate",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://felt.com/industries/retail",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://felt.com/industries/telecom",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://felt.com/industries/transportation",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://felt.com/resources",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://felt.com/customers",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://felt.com/blog",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://felt.com/webinars",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://felt.com/gallery",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://felt.com/pricing",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://felt.com/demo",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://felt.com/login",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://felt.com/signup",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://felt.com/customers/fastned",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://felt.com/customers/leaf-agriculture",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://felt.com/customers/toole-design-group",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://felt.com/security",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://felt.com/gallery/business-development-opportunity-areas",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://felt.com/gallery/damaged-building-detection",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://felt.com/gallery/citi-bike-mobility-patterns",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://felt.com/gallery/wildfire-infrastructure-risk-assessment",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://felt.com/gallery/solar-site-suitability",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://felt.com/gallery/deforestation-monitoring",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://felt.com/compare/arcgis-online",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://felt.com/explore",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://felt.com/compare",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://felt.com/careers",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://felt.com/open-source",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Put your sites, assets, and field operations on one live map. Connect your data, ask Felt AI in plain language, and run full GIS analysis in the browser.",
+    "source_urls": [
+      "https://felt.com/demo",
+      "https://felt.com/security",
+      "https://felt.com/careers"
+    ],
+    "reason": "no_named_contacts",
+    "pages_fetched": 76,
+    "keenable_credits_used": 0,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "fencepost.co",
+    "company_name": "FENCEPOST",
+    "website": "https://fencepost.co",
+    "status": "error",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "challenge_page",
+    "pages_fetched": 2
+  },
+  {
+    "company_domain": "funhouserecords.com",
+    "company_name": "FUNHOUSE RECORDS",
+    "website": "https://funhouserecords.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [
+      {
+        "address": "info@funhouserecords.com",
+        "confidence": "highest",
+        "source_url": "https://funhouserecords.com",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "ng list,digital releases and vinyl back catalogue,contact: info@funhouserecords.com or visit twitter.com/FUNHOUSERECORDS DOWNLOADS an"
+      }
+    ],
+    "role_emails": [
+      "info@funhouserecords.com"
+    ],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://funhouserecords.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Record Company,Independent Record Label,Producing House Music,Fun House Digital Music,DJ TRICKS,English House,Brian X,funhouse records London,funhouse records,fun house records ibiza Spain,",
+    "source_urls": [
+      "https://funhouserecords.com"
+    ],
+    "reason": "no_named_contacts",
+    "pages_fetched": 28,
+    "keenable_credits_used": 0,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "gabrielnoir.com",
+    "company_name": "GABRIEL NOIR",
+    "website": "https://gabrielnoir.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [
+      {
+        "address": "contact@gabrielnoir.com",
+        "confidence": "highest",
+        "source_url": "https://gabrielnoir.com",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": ""
+      }
+    ],
+    "role_emails": [
+      "contact@gabrielnoir.com"
+    ],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://gabrielnoir.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://gabrielnoir.com/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://gabrielnoir.com/pages/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://gabrielnoir.com/support/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://gabrielnoir.com/contact-gabriel-noir/",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://gabrielnoir.com/",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://gabrielnoir.com/gabriel-noir-auteur/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://gabrielnoir.com/achat-romans-de-gabriel-noir/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [
+      {
+        "page_url": "https://gabrielnoir.com/contact",
+        "action": "",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://gabrielnoir.com/pages/contact",
+        "action": "",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://gabrielnoir.com/support/contact",
+        "action": "",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://gabrielnoir.com/contact-gabriel-noir/",
+        "action": "",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message"
+        ],
+        "captcha_protected": false
+      }
+    ],
+    "company_summary": "D\u00e9couvrez Noir \u00e0 Bali, thriller d\u2019espionnage haletant de Gabriel Noir. Un univers de myst\u00e8re, de tension et de secrets vous attend.",
+    "source_urls": [
+      "https://gabrielnoir.com",
+      "https://gabrielnoir.com/contact",
+      "https://gabrielnoir.com/pages/contact",
+      "https://gabrielnoir.com/support/contact",
+      "https://gabrielnoir.com/contact-gabriel-noir/",
+      "https://gabrielnoir.com/",
+      "https://gabrielnoir.com/gabriel-noir-auteur/",
+      "https://gabrielnoir.com/achat-romans-de-gabriel-noir/"
+    ],
+    "reason": "no_named_contacts",
+    "pages_fetched": 35,
+    "keenable_credits_used": 0,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "goodstate.com",
+    "company_name": "GOODSTATE",
+    "website": "https://goodstate.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [
+      {
+        "address": "support@goodstate.com",
+        "confidence": "highest",
+        "source_url": "https://goodstate.com/contact-us",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "State P.O. Box 448 Flourtown, PA 19031 USA By Email: support@goodstate.com By Phone: 1-866-227-6097 1-215-366-2030 Hours of Ope"
+      }
+    ],
+    "role_emails": [
+      "support@goodstate.com"
+    ],
+    "email_candidates": [
+      {
+        "address": "g.state@goodstate.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Good State",
+        "person_title": "Ceo",
+        "source_url": "https://goodstate.com/about-us",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "good.state@goodstate.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Good State",
+        "person_title": "Ceo",
+        "source_url": "https://goodstate.com/about-us",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "good@goodstate.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Good State",
+        "person_title": "Ceo",
+        "source_url": "https://goodstate.com/about-us",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "good_state@goodstate.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Good State",
+        "person_title": "Ceo",
+        "source_url": "https://goodstate.com/about-us",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "goods@goodstate.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Good State",
+        "person_title": "Ceo",
+        "source_url": "https://goodstate.com/about-us",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "jablokov@goodstate.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Nicholai Jablokov",
+        "person_title": "Co-Founder",
+        "source_url": "https://goodstate.com/about-us",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "n.jablokov@goodstate.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Nicholai Jablokov",
+        "person_title": "Co-Founder",
+        "source_url": "https://goodstate.com/about-us",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "nicholai.jablokov@goodstate.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Nicholai Jablokov",
+        "person_title": "Co-Founder",
+        "source_url": "https://goodstate.com/about-us",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "nicholai@goodstate.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Nicholai Jablokov",
+        "person_title": "Co-Founder",
+        "source_url": "https://goodstate.com/about-us",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "nicholai_jablokov@goodstate.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Nicholai Jablokov",
+        "person_title": "Co-Founder",
+        "source_url": "https://goodstate.com/about-us",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "nicholaij@goodstate.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Nicholai Jablokov",
+        "person_title": "Co-Founder",
+        "source_url": "https://goodstate.com/about-us",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "state@goodstate.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Good State",
+        "person_title": "Ceo",
+        "source_url": "https://goodstate.com/about-us",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "t.you@goodstate.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Thank You",
+        "person_title": "Ceo",
+        "source_url": "https://goodstate.com/about-us",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "thank.you@goodstate.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Thank You",
+        "person_title": "Ceo",
+        "source_url": "https://goodstate.com/about-us",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "thank@goodstate.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Thank You",
+        "person_title": "Ceo",
+        "source_url": "https://goodstate.com/about-us",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "thank_you@goodstate.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Thank You",
+        "person_title": "Ceo",
+        "source_url": "https://goodstate.com/about-us",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "thanky@goodstate.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Thank You",
+        "person_title": "Ceo",
+        "source_url": "https://goodstate.com/about-us",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "you@goodstate.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Thank You",
+        "person_title": "Ceo",
+        "source_url": "https://goodstate.com/about-us",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_pages": [
+      {
+        "url": "https://goodstate.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://goodstate.com/contact",
+        "page_type": "contact",
+        "source_type": "archived",
+        "snapshot_date": "2014-07-29"
+      },
+      {
+        "url": "https://goodstate.com/contact-us",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://goodstate.com/about-us",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://goodstate.com/pages/contact-us",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://goodstate.com/pages/about-us",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://goodstate.com/pages/about-our-products",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://goodstate.com/collections/blood-sugar-support",
+        "page_type": "support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://goodstate.com/products/salmon-oil-natural-1000-mg-cold-pressed-30p",
+        "page_type": "press",
+        "source_type": "archived",
+        "snapshot_date": "2023-03-23"
+      },
+      {
+        "url": "https://goodstate.com/products/turmeric-curcumin-with-black-pepper-extract-1500mg-natural-joint-support-with-95-standardized-curcuminoids-black-pepper-extract-for-ultra-high-absorption-potency-non-gmo-gluten-free-90-capsules",
+        "page_type": "support",
+        "source_type": "archived",
+        "snapshot_date": "2025-11-03"
+      },
+      {
+        "url": "https://goodstate.com/collections/weight-management",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://goodstate.com/collections/immune-support",
+        "page_type": "support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://goodstate.com/collections/sleep-support",
+        "page_type": "support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://goodstate.com/collections/ionic-minerals",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://goodstate.com/collections/ionic-boron",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://goodstate.com/collections/ionic-calcium",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://goodstate.com/collections/ionic-chromium",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://goodstate.com/collections/ionic-copper",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://goodstate.com/collections/ionic-iodine",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://goodstate.com/collections/ionic-iron",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://goodstate.com/collections/ionic-lithium",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://goodstate.com/collections/ionic-magnesium",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://goodstate.com/collections/ionic-manganese",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://goodstate.com/collections/ionic-molybdenum",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://goodstate.com/collections/ionic-phosphorus",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://goodstate.com/collections/ionic-potassium",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://goodstate.com/collections/ionic-rubidium",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://goodstate.com/collections/ionic-selenium",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://goodstate.com/collections/ionic-silver",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://goodstate.com/collections/ionic-sodium",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://goodstate.com/collections/ionic-strontium",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://goodstate.com/collections/ionic-sulphur",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://goodstate.com/products/liquid-ionic-vanadium-concentrate-100-mcg-per-10-drops-118-servings-per-bottle-glass-bottle",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://goodstate.com/collections/ionic-zinc",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://goodstate.com/collections/man",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://goodstate.com/products/ionic-woman-womens-liquid-ionic-multi-mineral",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://goodstate.com/collections/ionic-trace-minerals",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://goodstate.com/products/good-state-liquid-ionic-calcium-and-magnesium-8-fl-oz",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://goodstate.com/collections/digital-liquid-the-next-generation-of-supplementation",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://goodstate.com/collections/cold-plasma",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://goodstate.com/collections/all",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://goodstate.com/collections/digestion",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://goodstate.com/collections/diet",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://goodstate.com/products/good-state-betaine-hcl-650mg-120-veggie-capsules",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://goodstate.com/products/good-state-milk-thistle-extract-500-mg-80-silymarin-120-veggie-capsules",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://goodstate.com/products/psyllium-seed-husk-vegetarian-capsules",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://goodstate.com/collections/personal-care",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://goodstate.com/products/plasma-face-cream-hydrogel-moisturizer-hyaluronic-acid",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://goodstate.com/collections/health-solutions",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://goodstate.com/products/good-state-personalized-health-program-with-hair-analysis",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [
+      {
+        "page_url": "https://goodstate.com/contact",
+        "action": "/navigationManager.aspx?404;http://www.goodstate.com:80/Contact",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://goodstate.com/products/salmon-oil-natural-1000-mg-cold-pressed-30p",
+        "action": "/contact#contact-contact",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": true
+      },
+      {
+        "page_url": "https://goodstate.com/products/turmeric-curcumin-with-black-pepper-extract-1500mg-natural-joint-support-with-95-standardized-curcuminoids-black-pepper-extract-for-ultra-high-absorption-potency-non-gmo-gluten-free-90-capsules",
+        "action": "/contact#contact-contact",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": true
+      },
+      {
+        "page_url": "https://goodstate.com/products/liquid-ionic-vanadium-concentrate-100-mcg-per-10-drops-118-servings-per-bottle-glass-bottle",
+        "action": "/contact#contact-contact",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": true
+      },
+      {
+        "page_url": "https://goodstate.com/products/ionic-woman-womens-liquid-ionic-multi-mineral",
+        "action": "/contact#contact-contact",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": true
+      },
+      {
+        "page_url": "https://goodstate.com/products/good-state-liquid-ionic-calcium-and-magnesium-8-fl-oz",
+        "action": "/contact#contact-contact",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": true
+      },
+      {
+        "page_url": "https://goodstate.com/products/good-state-betaine-hcl-650mg-120-veggie-capsules",
+        "action": "/contact#contact-contact",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": true
+      },
+      {
+        "page_url": "https://goodstate.com/products/good-state-milk-thistle-extract-500-mg-80-silymarin-120-veggie-capsules",
+        "action": "/contact#contact-contact",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": true
+      },
+      {
+        "page_url": "https://goodstate.com/products/psyllium-seed-husk-vegetarian-capsules",
+        "action": "/contact#contact-contact",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": true
+      },
+      {
+        "page_url": "https://goodstate.com/products/plasma-face-cream-hydrogel-moisturizer-hyaluronic-acid",
+        "action": "/contact#contact-contact",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": true
+      },
+      {
+        "page_url": "https://goodstate.com/products/good-state-personalized-health-program-with-hair-analysis",
+        "action": "/contact#contact-contact",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": true
+      }
+    ],
+    "company_summary": "Get the best professional grade natural ionic mineral supplements in the USA from Good State. All our products are manufactured in an FDA inspected, GMPc facility.",
+    "source_urls": [
+      "https://goodstate.com/contact-us",
+      "https://goodstate.com/about-us",
+      "https://goodstate.com/pages/contact-us",
+      "https://goodstate.com/pages/about-us"
+    ],
+    "reason": "no_named_contacts",
+    "pages_fetched": 73,
+    "keenable_credits_used": 0,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "heptagram.co",
+    "company_name": "HEPTAGRAM",
+    "website": "https://heptagram.co",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [
+      {
+        "address": "contact@heptagram.co",
+        "confidence": "highest",
+        "source_url": "https://heptagram.co/contact",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "or things of a more serious manner, feel free to email at contact@heptagram.co"
+      }
+    ],
+    "role_emails": [
+      "contact@heptagram.co"
+    ],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://heptagram.co",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://heptagram.co/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://heptagram.co/post/654162219167268865/r-i-p-h-e-p-t-a-g-r-a-m-ive-been-putting-this",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://heptagram.co/post/170095139889/90377-verzauberte-weide-by-olli-henze-facebook",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://heptagram.co/post/170057424857",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://heptagram.co/post/170051778877/contemporary-art-blog-nolan-simon-hand-2017-47",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://heptagram.co/post/164537635737",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://heptagram.co/post/162063622407/eccellenze-italiane-basilica-di-san-pietro",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://heptagram.co/post/161908379499",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://heptagram.co/post/161870483772/gdbot-photo-httpifttt2rmvwra",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://heptagram.co/post/161791832647",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://heptagram.co/post/161791599582/thewomb-kit-bukoros",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://heptagram.co/post/160280812873/usvakorpi-usvakorpi",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://heptagram.co/post/160211527822/rob-art-via-sc-33jpg-jpeg-%E7%94%BB%E5%83%8F-600x385-px",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://heptagram.co/page/2",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Inter & Inter Mono, two bespoke typefaces for the book Inter, a collection of interviews about creative concepts, chickens, grocery-products & creativity that appears when taking a dump.",
+    "source_urls": [
+      "https://heptagram.co/contact"
+    ],
+    "reason": "no_named_contacts",
+    "pages_fetched": 41,
+    "keenable_credits_used": 0,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "kodie.com",
+    "company_name": "KODIE",
+    "website": "https://kodie.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [
+      {
+        "address": "support@kodie.com",
+        "confidence": "highest",
+        "source_url": "https://kodie.com",
+        "source_type": "archived",
+        "snapshot_date": "2026-06-16",
+        "context_snippet": "3Rd Pl Kirkland, Washington 98033-5228 +1-866-556-1566 support@kodie.com Follow Us Facebook LinkedIn Twitter You"
+      }
+    ],
+    "role_emails": [
+      "support@kodie.com"
+    ],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://kodie.com",
+        "page_type": "home",
+        "source_type": "archived",
+        "snapshot_date": "2026-06-16"
+      }
+    ],
+    "contact_forms": [
+      {
+        "page_url": "https://kodie.com",
+        "action": "/#wpcf7-f97-p186-o1",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": true
+      }
+    ],
+    "company_summary": "With Kodie, send automated text, photo and video gift messages to the intended recipient's. Re-engage customers with customizable brand pages.",
+    "source_urls": [
+      "https://kodie.com"
+    ],
+    "reason": "domain_time_budget",
+    "pages_fetched": 3
+  },
+  {
+    "company_domain": "puttsim.com",
+    "company_name": "PUTTSIM",
+    "website": "https://puttsim.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [
+      {
+        "address": "hello@puttsim.com",
+        "confidence": "highest",
+        "source_url": "https://puttsim.com/support",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "anything else, such as press or business questions, email hello@puttsim.com . Before you write Frequently asked questions , includi"
+      },
+      {
+        "address": "support@puttsim.com",
+        "confidence": "highest",
+        "source_url": "https://puttsim.com",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "e European Union yet. If you live in the EU, contact us at support@puttsim.com and we will let you know when we do. See all questio"
+      }
+    ],
+    "role_emails": [
+      "hello@puttsim.com",
+      "support@puttsim.com"
+    ],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://puttsim.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://puttsim.com/support",
+        "page_type": "support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://puttsim.com/support.html",
+        "page_type": "support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://puttsim.com/#how",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://puttsim.com/#drills",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://puttsim.com/#games",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://puttsim.com/#groups",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://puttsim.com/faq.html",
+        "page_type": "support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://puttsim.com/guide",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://puttsim.com/mat",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://puttsim.com/start",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://puttsim.com/#get-the-app",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://puttsim.com/faq.html#how-accurate",
+        "page_type": "support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://puttsim.com/start#holding",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://puttsim.com/privacy.html",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://puttsim.com/terms.html",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://puttsim.com/delete-account.html",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://puttsim.com/faq.html#shipping",
+        "page_type": "support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://puttsim.com/faq.html#languages",
+        "page_type": "support",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "PuttSim is a home putting simulator for indoor golf putting practice. Roll real putts on a putting mat and your phone camera plays them out on a virtual green. Available on iPhone and Android.",
+    "source_urls": [
+      "https://puttsim.com",
+      "https://puttsim.com/support",
+      "https://puttsim.com/support.html",
+      "https://puttsim.com/#how",
+      "https://puttsim.com/#drills",
+      "https://puttsim.com/#games",
+      "https://puttsim.com/#groups",
+      "https://puttsim.com/faq.html",
+      "https://puttsim.com/guide",
+      "https://puttsim.com/mat",
+      "https://puttsim.com/start",
+      "https://puttsim.com/#get-the-app",
+      "https://puttsim.com/faq.html#how-accurate",
+      "https://puttsim.com/start#holding",
+      "https://puttsim.com/privacy.html",
+      "https://puttsim.com/terms.html",
+      "https://puttsim.com/delete-account.html",
+      "https://puttsim.com/faq.html#shipping",
+      "https://puttsim.com/faq.html#languages"
+    ],
+    "reason": "no_named_contacts",
+    "pages_fetched": 45,
+    "keenable_credits_used": 0,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "qualls.co",
+    "company_name": "QUALLS",
+    "website": "https://qualls.co",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [
+      {
+        "address": "hello@qualls.co",
+        "confidence": "high",
+        "source_url": "https://qualls.co",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": ""
+      }
+    ],
+    "role_emails": [
+      "hello@qualls.co"
+    ],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://qualls.co",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://qualls.co/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://qualls.co/support",
+        "page_type": "support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://qualls.co/about",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://qualls.co/team",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://qualls.co/contact-us",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://qualls.co/contactus",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://qualls.co/about-us",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://qualls.co/our-team",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://qualls.co/meet-the-team",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://qualls.co/leadership",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://qualls.co/founders",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://qualls.co/people",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://qualls.co/staff",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://qualls.co/press",
+        "page_type": "press",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://qualls.co/media",
+        "page_type": "press",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://qualls.co/help",
+        "page_type": "support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://qualls.co/company",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://qualls.co/who-we-are",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://qualls.co/our-story",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://qualls.co/our-mission",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://qualls.co/get-in-touch",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://qualls.co/reach-us",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://qualls.co/enquiries",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://qualls.co/impressum",
+        "page_type": "press",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://qualls.co/pages/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://qualls.co/pages/contact-us",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://qualls.co/support/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Qualls",
+    "source_urls": [
+      "https://qualls.co",
+      "https://qualls.co/contact",
+      "https://qualls.co/support",
+      "https://qualls.co/about",
+      "https://qualls.co/team",
+      "https://qualls.co/contact-us",
+      "https://qualls.co/contactus",
+      "https://qualls.co/about-us",
+      "https://qualls.co/our-team",
+      "https://qualls.co/meet-the-team",
+      "https://qualls.co/leadership",
+      "https://qualls.co/founders",
+      "https://qualls.co/people",
+      "https://qualls.co/staff",
+      "https://qualls.co/press",
+      "https://qualls.co/media",
+      "https://qualls.co/help",
+      "https://qualls.co/company",
+      "https://qualls.co/who-we-are",
+      "https://qualls.co/our-story",
+      "https://qualls.co/our-mission",
+      "https://qualls.co/get-in-touch",
+      "https://qualls.co/reach-us",
+      "https://qualls.co/enquiries",
+      "https://qualls.co/impressum",
+      "https://qualls.co/pages/contact",
+      "https://qualls.co/pages/contact-us",
+      "https://qualls.co/support/contact"
+    ],
+    "reason": "no_named_contacts",
+    "pages_fetched": 28,
+    "keenable_credits_used": 0,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "roman.com",
+    "company_name": "ROMAN\u00cd",
+    "website": "https://roman.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [
+      {
+        "address": "support@roman.com",
+        "confidence": "highest",
+        "source_url": "https://roman.com",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "SALE Need help? Chat with us support@roman.com Follow Us Facebook Instagram"
+      }
+    ],
+    "role_emails": [
+      "support@roman.com"
+    ],
+    "email_candidates": [
+      {
+        "address": "e.fontanini@roman.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Emanuele Fontanini",
+        "person_title": "Founder",
+        "source_url": "https://roman.com/our-story",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "emanuele.fontanini@roman.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Emanuele Fontanini",
+        "person_title": "Founder",
+        "source_url": "https://roman.com/our-story",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "emanuele@roman.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Emanuele Fontanini",
+        "person_title": "Founder",
+        "source_url": "https://roman.com/our-story",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "emanuele_fontanini@roman.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Emanuele Fontanini",
+        "person_title": "Founder",
+        "source_url": "https://roman.com/our-story",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "emanuelef@roman.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Emanuele Fontanini",
+        "person_title": "Founder",
+        "source_url": "https://roman.com/our-story",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "fontanini@roman.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Emanuele Fontanini",
+        "person_title": "Founder",
+        "source_url": "https://roman.com/our-story",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_pages": [
+      {
+        "url": "https://roman.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://roman.com/contact-us",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://roman.com/our-story",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://roman.com/pages/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.roman.com/pages/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://roman.com/collections/sale",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://roman.com/collections/alexas-angels",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://roman.com/collections/amusements",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://roman.com/collections/caroline-collection",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://roman.com/collections/charming-tails",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://roman.com/collections/confetti-lites",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://roman.com/collections/fontanini",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://roman.com/collections/glitterdomes",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://roman.com/collections/josephs-studio",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://roman.com/collections/karen-hahn",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://roman.com/collections/kneeling-santa",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://roman.com/collections/peanuts",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://roman.com/collections/pudgy-pals",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://roman.com/collections/roman-lights",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://roman.com/collections/rudolph",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://roman.com/pages/christmas",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://roman.com/collections/acrylic",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://roman.com/collections/advent",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://roman.com/collections/christmas-amusements",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://roman.com/collections/books",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://roman.com/collections/christmas-confetti-lites",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://roman.com/collections/gingerbread",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://roman.com/collections/christmas-glitterdomes%C2%AE",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://roman.com/collections/christmas-jewelry",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://roman.com/collections/musicals",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://roman.com/collections/nativities",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://roman.com/collections/night-lights",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://roman.com/collections/ornaments",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://roman.com/collections/nav-christmas-peanuts",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://roman.com/collections/pets",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://roman.com/collections/santas-angels-figures",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://roman.com/collections/shimmering-merry-lites%E2%84%A2",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://roman.com/collections/specialty-lighting",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://roman.com/collections/trees",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://roman.com/collections/treetoppers",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.roman.com/products/roman-gift-card-1?_pos=1&_sid=b203dbfc2&_ss=r",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://roman.com/collections/valentines-day",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://roman.com/collections/st-patricks-day",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://roman.com/collections/easter",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://roman.com/collections/mothers-day",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://roman.com/collections/fathers-day",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://roman.com/collections/patriotic-holidays",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://roman.com/pages/halloween-and-harvest",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://roman.com/collections/anniversary",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://roman.com/collections/baptism",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [
+      {
+        "page_url": "https://roman.com/contact-us",
+        "action": "/contact#contact_form",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://roman.com/pages/contact",
+        "action": "/contact#contact_form",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://www.roman.com/pages/contact",
+        "action": "/contact#contact_form",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://www.roman.com/products/roman-gift-card-1?_pos=1&_sid=b203dbfc2&_ss=r",
+        "action": "/cart/add",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      }
+    ],
+    "company_summary": "Roman is an exclusive distributor of inspirational gifts and decorative accessories for Christmas and special occasion. Roman is known for its award-winning brands that include Fontanini\u00ae Nativities, Joseph\u2019s Studio\u2122, Alexa&#039;s Angels\u00ae, Glitterdomes\u00ae, and Confetti Lites...",
+    "source_urls": [
+      "https://roman.com",
+      "https://roman.com/contact-us",
+      "https://roman.com/our-story",
+      "https://roman.com/pages/contact",
+      "https://www.roman.com/pages/contact",
+      "https://roman.com/collections/sale",
+      "https://roman.com/collections/alexas-angels",
+      "https://roman.com/collections/amusements",
+      "https://roman.com/collections/caroline-collection",
+      "https://roman.com/collections/charming-tails",
+      "https://roman.com/collections/confetti-lites",
+      "https://roman.com/collections/fontanini",
+      "https://roman.com/collections/glitterdomes",
+      "https://roman.com/collections/josephs-studio",
+      "https://roman.com/collections/karen-hahn",
+      "https://roman.com/collections/kneeling-santa",
+      "https://roman.com/collections/peanuts",
+      "https://roman.com/collections/pudgy-pals",
+      "https://roman.com/collections/roman-lights",
+      "https://roman.com/collections/rudolph",
+      "https://roman.com/pages/christmas",
+      "https://roman.com/collections/acrylic",
+      "https://roman.com/collections/advent",
+      "https://roman.com/collections/christmas-amusements",
+      "https://roman.com/collections/books",
+      "https://roman.com/collections/christmas-confetti-lites",
+      "https://roman.com/collections/gingerbread",
+      "https://roman.com/collections/christmas-glitterdomes%C2%AE",
+      "https://roman.com/collections/christmas-jewelry",
+      "https://roman.com/collections/musicals",
+      "https://roman.com/collections/nativities",
+      "https://roman.com/collections/night-lights",
+      "https://roman.com/collections/ornaments",
+      "https://roman.com/collections/nav-christmas-peanuts",
+      "https://roman.com/collections/pets",
+      "https://roman.com/collections/santas-angels-figures",
+      "https://roman.com/collections/shimmering-merry-lites%E2%84%A2",
+      "https://roman.com/collections/specialty-lighting",
+      "https://roman.com/collections/trees",
+      "https://roman.com/collections/treetoppers",
+      "https://www.roman.com/products/roman-gift-card-1?_pos=1&_sid=b203dbfc2&_ss=r",
+      "https://roman.com/collections/valentines-day",
+      "https://roman.com/collections/st-patricks-day",
+      "https://roman.com/collections/easter",
+      "https://roman.com/collections/mothers-day",
+      "https://roman.com/collections/fathers-day",
+      "https://roman.com/collections/patriotic-holidays",
+      "https://roman.com/pages/halloween-and-harvest",
+      "https://roman.com/collections/anniversary",
+      "https://roman.com/collections/baptism"
+    ],
+    "reason": "no_named_contacts",
+    "pages_fetched": 74,
+    "keenable_credits_used": 0,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "torchtide.com",
+    "company_name": "TORCHTIDE",
+    "website": "https://torchtide.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [
+      {
+        "address": "hello@torchtide.com",
+        "confidence": "highest",
+        "source_url": "https://torchtide.com",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "ky Instagram Twitch Press and questions: hello@torchtide.com \u00a9 2026 Torchtide\u2122"
+      }
+    ],
+    "role_emails": [
+      "hello@torchtide.com"
+    ],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://torchtide.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Arcade powerboat racing on your phone. Tilt to steer, hold to boost, find the secret passages. Coming soon to Google Play.",
+    "source_urls": [
+      "https://torchtide.com"
+    ],
+    "reason": "no_named_contacts",
+    "pages_fetched": 28,
+    "keenable_credits_used": 0,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "upaymybills.com",
+    "company_name": "UPAYMYBILLS",
+    "website": "https://upaymybills.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [
+      {
+        "address": "support@upaymybills.com",
+        "confidence": "highest",
+        "source_url": "https://upaymybills.com",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "count UPayMyBills never calls or texts; we only email from support@upaymybills.com . How we keep you safe Before you post: four quick answers"
+      }
+    ],
+    "role_emails": [
+      "support@upaymybills.com"
+    ],
+    "email_candidates": [
+      {
+        "address": "b.gifts@upaymybills.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Bank Gifts",
+        "person_title": "Owner",
+        "source_url": "https://upaymybills.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "b.owners@upaymybills.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Bill Owners",
+        "person_title": "Owner",
+        "source_url": "https://upaymybills.com/terms",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "b.page@upaymybills.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Bill Page",
+        "person_title": "Owner",
+        "source_url": "https://upaymybills.com/help",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "b.pages@upaymybills.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Bill Pages",
+        "person_title": "Owner",
+        "source_url": "https://upaymybills.com/terms",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "bank.gifts@upaymybills.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Bank Gifts",
+        "person_title": "Owner",
+        "source_url": "https://upaymybills.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "bank@upaymybills.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Bank Gifts",
+        "person_title": "Owner",
+        "source_url": "https://upaymybills.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "bank_gifts@upaymybills.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Bank Gifts",
+        "person_title": "Owner",
+        "source_url": "https://upaymybills.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "bankg@upaymybills.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Bank Gifts",
+        "person_title": "Owner",
+        "source_url": "https://upaymybills.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "bill.owners@upaymybills.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Bill Owners",
+        "person_title": "Owner",
+        "source_url": "https://upaymybills.com/terms",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "bill.page@upaymybills.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Bill Page",
+        "person_title": "Owner",
+        "source_url": "https://upaymybills.com/help",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "bill.pages@upaymybills.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Bill Pages",
+        "person_title": "Owner",
+        "source_url": "https://upaymybills.com/terms",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "bill@upaymybills.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Bill Page",
+        "person_title": "Owner",
+        "source_url": "https://upaymybills.com/help",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "bill_owners@upaymybills.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Bill Owners",
+        "person_title": "Owner",
+        "source_url": "https://upaymybills.com/terms",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "bill_page@upaymybills.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Bill Page",
+        "person_title": "Owner",
+        "source_url": "https://upaymybills.com/help",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "bill_pages@upaymybills.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Bill Pages",
+        "person_title": "Owner",
+        "source_url": "https://upaymybills.com/terms",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "billo@upaymybills.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Bill Owners",
+        "person_title": "Owner",
+        "source_url": "https://upaymybills.com/terms",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "billp@upaymybills.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Bill Page",
+        "person_title": "Owner",
+        "source_url": "https://upaymybills.com/help",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "connect@upaymybills.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Stripe Connect",
+        "person_title": "Owner",
+        "source_url": "https://upaymybills.com/security",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "e.ossei@upaymybills.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Esther Akua Ossei",
+        "person_title": "Chief Marketing Officer",
+        "source_url": "https://upaymybills.com/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "e.page@upaymybills.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Each Bill Page",
+        "person_title": "Owner",
+        "source_url": "https://upaymybills.com/terms",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "e.sarpong@upaymybills.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Edmond Sarpong",
+        "person_title": "Founder",
+        "source_url": "https://upaymybills.com/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "each.page@upaymybills.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Each Bill Page",
+        "person_title": "Owner",
+        "source_url": "https://upaymybills.com/terms",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "each@upaymybills.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Each Bill Page",
+        "person_title": "Owner",
+        "source_url": "https://upaymybills.com/terms",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "each_page@upaymybills.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Each Bill Page",
+        "person_title": "Owner",
+        "source_url": "https://upaymybills.com/terms",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "eachp@upaymybills.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Each Bill Page",
+        "person_title": "Owner",
+        "source_url": "https://upaymybills.com/terms",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "edmond.sarpong@upaymybills.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Edmond Sarpong",
+        "person_title": "Founder",
+        "source_url": "https://upaymybills.com/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "edmond@upaymybills.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Edmond Sarpong",
+        "person_title": "Founder",
+        "source_url": "https://upaymybills.com/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "edmond_sarpong@upaymybills.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Edmond Sarpong",
+        "person_title": "Founder",
+        "source_url": "https://upaymybills.com/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "edmonds@upaymybills.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Edmond Sarpong",
+        "person_title": "Founder",
+        "source_url": "https://upaymybills.com/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "esther.ossei@upaymybills.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Esther Akua Ossei",
+        "person_title": "Chief Marketing Officer",
+        "source_url": "https://upaymybills.com/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "esther@upaymybills.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Esther Akua Ossei",
+        "person_title": "Chief Marketing Officer",
+        "source_url": "https://upaymybills.com/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "esther_ossei@upaymybills.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Esther Akua Ossei",
+        "person_title": "Chief Marketing Officer",
+        "source_url": "https://upaymybills.com/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "esthero@upaymybills.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Esther Akua Ossei",
+        "person_title": "Chief Marketing Officer",
+        "source_url": "https://upaymybills.com/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "fee@upaymybills.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "The Platform Fee",
+        "person_title": "Owner",
+        "source_url": "https://upaymybills.com/terms",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "forward@upaymybills.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Pay It Forward",
+        "person_title": "Owner",
+        "source_url": "https://upaymybills.com/help",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "g.protection@upaymybills.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Gifter Protection",
+        "person_title": "Owner",
+        "source_url": "https://upaymybills.com/terms",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "gift@upaymybills.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "The Gift",
+        "person_title": "Owner",
+        "source_url": "https://upaymybills.com/help",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "gifter.protection@upaymybills.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Gifter Protection",
+        "person_title": "Owner",
+        "source_url": "https://upaymybills.com/terms",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "gifter@upaymybills.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "The Gifter",
+        "person_title": "Owner",
+        "source_url": "https://upaymybills.com/help",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "gifter_protection@upaymybills.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Gifter Protection",
+        "person_title": "Owner",
+        "source_url": "https://upaymybills.com/terms",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "gifterp@upaymybills.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Gifter Protection",
+        "person_title": "Owner",
+        "source_url": "https://upaymybills.com/terms",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "gifts@upaymybills.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Bank Gifts",
+        "person_title": "Owner",
+        "source_url": "https://upaymybills.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "kept@upaymybills.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Promise Kept",
+        "person_title": "Owner",
+        "source_url": "https://upaymybills.com/help",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "m.torres@upaymybills.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Maria Torres",
+        "person_title": "Owner",
+        "source_url": "https://upaymybills.com/tally",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "maria.torres@upaymybills.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Maria Torres",
+        "person_title": "Owner",
+        "source_url": "https://upaymybills.com/tally",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "maria@upaymybills.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Maria Torres",
+        "person_title": "Owner",
+        "source_url": "https://upaymybills.com/tally",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "maria_torres@upaymybills.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Maria Torres",
+        "person_title": "Owner",
+        "source_url": "https://upaymybills.com/tally",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "mariat@upaymybills.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Maria Torres",
+        "person_title": "Owner",
+        "source_url": "https://upaymybills.com/tally",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "notice@upaymybills.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Privacy Notice",
+        "person_title": "Owner",
+        "source_url": "https://upaymybills.com/terms",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "o.processor@upaymybills.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Our Payment Processor",
+        "person_title": "Owner",
+        "source_url": "https://upaymybills.com/terms",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "ossei@upaymybills.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Esther Akua Ossei",
+        "person_title": "Chief Marketing Officer",
+        "source_url": "https://upaymybills.com/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "our.processor@upaymybills.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Our Payment Processor",
+        "person_title": "Owner",
+        "source_url": "https://upaymybills.com/terms",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "our@upaymybills.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Our Payment Processor",
+        "person_title": "Owner",
+        "source_url": "https://upaymybills.com/terms",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "our_processor@upaymybills.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Our Payment Processor",
+        "person_title": "Owner",
+        "source_url": "https://upaymybills.com/terms",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "ourp@upaymybills.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Our Payment Processor",
+        "person_title": "Owner",
+        "source_url": "https://upaymybills.com/terms",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "owners@upaymybills.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Bill Owners",
+        "person_title": "Owner",
+        "source_url": "https://upaymybills.com/terms",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "p.fee@upaymybills.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Platform Fee",
+        "person_title": "Owner",
+        "source_url": "https://upaymybills.com/terms",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "p.forward@upaymybills.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Pay It Forward",
+        "person_title": "Owner",
+        "source_url": "https://upaymybills.com/help",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "p.kept@upaymybills.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Promise Kept",
+        "person_title": "Owner",
+        "source_url": "https://upaymybills.com/help",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "p.notice@upaymybills.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Privacy Notice",
+        "person_title": "Owner",
+        "source_url": "https://upaymybills.com/terms",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "p.processor@upaymybills.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Payment Processor",
+        "person_title": "Owner",
+        "source_url": "https://upaymybills.com/terms",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "page@upaymybills.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Bill Page",
+        "person_title": "Owner",
+        "source_url": "https://upaymybills.com/help",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "pages@upaymybills.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Bill Pages",
+        "person_title": "Owner",
+        "source_url": "https://upaymybills.com/terms",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "pay.forward@upaymybills.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Pay It Forward",
+        "person_title": "Owner",
+        "source_url": "https://upaymybills.com/help",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "pay@upaymybills.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Pay It Forward",
+        "person_title": "Owner",
+        "source_url": "https://upaymybills.com/help",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "pay_forward@upaymybills.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Pay It Forward",
+        "person_title": "Owner",
+        "source_url": "https://upaymybills.com/help",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "payf@upaymybills.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Pay It Forward",
+        "person_title": "Owner",
+        "source_url": "https://upaymybills.com/help",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "payment.processor@upaymybills.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Payment Processor",
+        "person_title": "Owner",
+        "source_url": "https://upaymybills.com/terms",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "payment@upaymybills.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Payment Processor",
+        "person_title": "Owner",
+        "source_url": "https://upaymybills.com/terms",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "payment_processor@upaymybills.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Payment Processor",
+        "person_title": "Owner",
+        "source_url": "https://upaymybills.com/terms",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "paymentp@upaymybills.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Payment Processor",
+        "person_title": "Owner",
+        "source_url": "https://upaymybills.com/terms",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "platform.fee@upaymybills.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Platform Fee",
+        "person_title": "Owner",
+        "source_url": "https://upaymybills.com/terms",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "platform@upaymybills.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Platform Fee",
+        "person_title": "Owner",
+        "source_url": "https://upaymybills.com/terms",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "platform_fee@upaymybills.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Platform Fee",
+        "person_title": "Owner",
+        "source_url": "https://upaymybills.com/terms",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "platformf@upaymybills.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Platform Fee",
+        "person_title": "Owner",
+        "source_url": "https://upaymybills.com/terms",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "policy@upaymybills.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Refund Policy",
+        "person_title": "Owner",
+        "source_url": "https://upaymybills.com/help",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "privacy.notice@upaymybills.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Privacy Notice",
+        "person_title": "Owner",
+        "source_url": "https://upaymybills.com/terms",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "privacy@upaymybills.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Privacy Notice",
+        "person_title": "Owner",
+        "source_url": "https://upaymybills.com/terms",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "privacy_notice@upaymybills.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Privacy Notice",
+        "person_title": "Owner",
+        "source_url": "https://upaymybills.com/terms",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "privacyn@upaymybills.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Privacy Notice",
+        "person_title": "Owner",
+        "source_url": "https://upaymybills.com/terms",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "processor@upaymybills.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Payment Processor",
+        "person_title": "Owner",
+        "source_url": "https://upaymybills.com/terms",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "promise.kept@upaymybills.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Promise Kept",
+        "person_title": "Owner",
+        "source_url": "https://upaymybills.com/help",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "promise@upaymybills.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Promise Kept",
+        "person_title": "Owner",
+        "source_url": "https://upaymybills.com/help",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "promise_kept@upaymybills.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Promise Kept",
+        "person_title": "Owner",
+        "source_url": "https://upaymybills.com/help",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "promisek@upaymybills.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Promise Kept",
+        "person_title": "Owner",
+        "source_url": "https://upaymybills.com/help",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "protection@upaymybills.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Gifter Protection",
+        "person_title": "Owner",
+        "source_url": "https://upaymybills.com/terms",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "r.policy@upaymybills.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Refund Policy",
+        "person_title": "Owner",
+        "source_url": "https://upaymybills.com/help",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "refund.policy@upaymybills.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Refund Policy",
+        "person_title": "Owner",
+        "source_url": "https://upaymybills.com/help",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "refund@upaymybills.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Refund Policy",
+        "person_title": "Owner",
+        "source_url": "https://upaymybills.com/help",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "refund_policy@upaymybills.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Refund Policy",
+        "person_title": "Owner",
+        "source_url": "https://upaymybills.com/help",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "refundp@upaymybills.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Refund Policy",
+        "person_title": "Owner",
+        "source_url": "https://upaymybills.com/help",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "s.connect@upaymybills.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Stripe Connect",
+        "person_title": "Owner",
+        "source_url": "https://upaymybills.com/security",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "s.security@upaymybills.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Social Security",
+        "person_title": "Owner",
+        "source_url": "https://upaymybills.com/terms",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "s.taxes@upaymybills.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "See Taxes",
+        "person_title": "Owner",
+        "source_url": "https://upaymybills.com/help",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "sarpong@upaymybills.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Edmond Sarpong",
+        "person_title": "Founder",
+        "source_url": "https://upaymybills.com/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "security@upaymybills.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Social Security",
+        "person_title": "Owner",
+        "source_url": "https://upaymybills.com/terms",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "see.taxes@upaymybills.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "See Taxes",
+        "person_title": "Owner",
+        "source_url": "https://upaymybills.com/help",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "see@upaymybills.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "See Taxes",
+        "person_title": "Owner",
+        "source_url": "https://upaymybills.com/help",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "see_taxes@upaymybills.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "See Taxes",
+        "person_title": "Owner",
+        "source_url": "https://upaymybills.com/help",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "seet@upaymybills.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "See Taxes",
+        "person_title": "Owner",
+        "source_url": "https://upaymybills.com/help",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "social.security@upaymybills.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Social Security",
+        "person_title": "Owner",
+        "source_url": "https://upaymybills.com/terms",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "social@upaymybills.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Social Security",
+        "person_title": "Owner",
+        "source_url": "https://upaymybills.com/terms",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "social_security@upaymybills.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Social Security",
+        "person_title": "Owner",
+        "source_url": "https://upaymybills.com/terms",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "socials@upaymybills.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Social Security",
+        "person_title": "Owner",
+        "source_url": "https://upaymybills.com/terms",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "states@upaymybills.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "United States",
+        "person_title": "Owner",
+        "source_url": "https://upaymybills.com/terms",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "stripe.connect@upaymybills.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Stripe Connect",
+        "person_title": "Owner",
+        "source_url": "https://upaymybills.com/security",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "stripe@upaymybills.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Stripe Connect",
+        "person_title": "Owner",
+        "source_url": "https://upaymybills.com/security",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "stripe_connect@upaymybills.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Stripe Connect",
+        "person_title": "Owner",
+        "source_url": "https://upaymybills.com/security",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "stripec@upaymybills.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Stripe Connect",
+        "person_title": "Owner",
+        "source_url": "https://upaymybills.com/security",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "t.fee@upaymybills.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "The Platform Fee",
+        "person_title": "Owner",
+        "source_url": "https://upaymybills.com/terms",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "t.gift@upaymybills.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "The Gift",
+        "person_title": "Owner",
+        "source_url": "https://upaymybills.com/help",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "t.gifter@upaymybills.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "The Gifter",
+        "person_title": "Owner",
+        "source_url": "https://upaymybills.com/help",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "t.page@upaymybills.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "The Bill Page",
+        "person_title": "Owner",
+        "source_url": "https://upaymybills.com/terms",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "t.policy@upaymybills.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "This Policy",
+        "person_title": "Owner",
+        "source_url": "https://upaymybills.com/refund-policy",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "taxes@upaymybills.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "See Taxes",
+        "person_title": "Owner",
+        "source_url": "https://upaymybills.com/help",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "the.fee@upaymybills.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "The Platform Fee",
+        "person_title": "Owner",
+        "source_url": "https://upaymybills.com/terms",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "the.gift@upaymybills.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "The Gift",
+        "person_title": "Owner",
+        "source_url": "https://upaymybills.com/help",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "the.gifter@upaymybills.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "The Gifter",
+        "person_title": "Owner",
+        "source_url": "https://upaymybills.com/help",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "the.page@upaymybills.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "The Bill Page",
+        "person_title": "Owner",
+        "source_url": "https://upaymybills.com/terms",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "the@upaymybills.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "The Gifter",
+        "person_title": "Owner",
+        "source_url": "https://upaymybills.com/help",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "the_fee@upaymybills.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "The Platform Fee",
+        "person_title": "Owner",
+        "source_url": "https://upaymybills.com/terms",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "the_gift@upaymybills.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "The Gift",
+        "person_title": "Owner",
+        "source_url": "https://upaymybills.com/help",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "the_gifter@upaymybills.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "The Gifter",
+        "person_title": "Owner",
+        "source_url": "https://upaymybills.com/help",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "the_page@upaymybills.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "The Bill Page",
+        "person_title": "Owner",
+        "source_url": "https://upaymybills.com/terms",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "thef@upaymybills.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "The Platform Fee",
+        "person_title": "Owner",
+        "source_url": "https://upaymybills.com/terms",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "theg@upaymybills.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "The Gifter",
+        "person_title": "Owner",
+        "source_url": "https://upaymybills.com/help",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "thep@upaymybills.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "The Bill Page",
+        "person_title": "Owner",
+        "source_url": "https://upaymybills.com/terms",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "this.policy@upaymybills.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "This Policy",
+        "person_title": "Owner",
+        "source_url": "https://upaymybills.com/refund-policy",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "this@upaymybills.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "This Policy",
+        "person_title": "Owner",
+        "source_url": "https://upaymybills.com/refund-policy",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "this_policy@upaymybills.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "This Policy",
+        "person_title": "Owner",
+        "source_url": "https://upaymybills.com/refund-policy",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "thisp@upaymybills.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "This Policy",
+        "person_title": "Owner",
+        "source_url": "https://upaymybills.com/refund-policy",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "torres@upaymybills.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Maria Torres",
+        "person_title": "Owner",
+        "source_url": "https://upaymybills.com/tally",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "transaction.fee@upaymybills.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Transaction Fee",
+        "person_title": "Owner",
+        "source_url": "https://upaymybills.com/terms",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "transaction@upaymybills.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Transaction Fee",
+        "person_title": "Owner",
+        "source_url": "https://upaymybills.com/terms",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "transaction_fee@upaymybills.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Transaction Fee",
+        "person_title": "Owner",
+        "source_url": "https://upaymybills.com/terms",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "transactionf@upaymybills.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Transaction Fee",
+        "person_title": "Owner",
+        "source_url": "https://upaymybills.com/terms",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "u.states@upaymybills.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "United States",
+        "person_title": "Owner",
+        "source_url": "https://upaymybills.com/terms",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "united.states@upaymybills.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "United States",
+        "person_title": "Owner",
+        "source_url": "https://upaymybills.com/terms",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "united@upaymybills.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "United States",
+        "person_title": "Owner",
+        "source_url": "https://upaymybills.com/terms",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "united_states@upaymybills.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "United States",
+        "person_title": "Owner",
+        "source_url": "https://upaymybills.com/terms",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "uniteds@upaymybills.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "United States",
+        "person_title": "Owner",
+        "source_url": "https://upaymybills.com/terms",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "w.gifts@upaymybills.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "When Gifts",
+        "person_title": "Owner",
+        "source_url": "https://upaymybills.com/help",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "when.gifts@upaymybills.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "When Gifts",
+        "person_title": "Owner",
+        "source_url": "https://upaymybills.com/help",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "when@upaymybills.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "When Gifts",
+        "person_title": "Owner",
+        "source_url": "https://upaymybills.com/help",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "when_gifts@upaymybills.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "When Gifts",
+        "person_title": "Owner",
+        "source_url": "https://upaymybills.com/help",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "wheng@upaymybills.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "When Gifts",
+        "person_title": "Owner",
+        "source_url": "https://upaymybills.com/help",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "where.gifts@upaymybills.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Where Gifts",
+        "person_title": "Owner",
+        "source_url": "https://upaymybills.com/c/4e870638-4798-5779-ab96-a3c0f9584480",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "where@upaymybills.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Where Gifts",
+        "person_title": "Owner",
+        "source_url": "https://upaymybills.com/c/4e870638-4798-5779-ab96-a3c0f9584480",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "where_gifts@upaymybills.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Where Gifts",
+        "person_title": "Owner",
+        "source_url": "https://upaymybills.com/c/4e870638-4798-5779-ab96-a3c0f9584480",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "whereg@upaymybills.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Where Gifts",
+        "person_title": "Owner",
+        "source_url": "https://upaymybills.com/c/4e870638-4798-5779-ab96-a3c0f9584480",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "y.gift@upaymybills.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Your Gift",
+        "person_title": "Owner",
+        "source_url": "https://upaymybills.com/trust-safety",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "your.gift@upaymybills.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Your Gift",
+        "person_title": "Owner",
+        "source_url": "https://upaymybills.com/trust-safety",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "your@upaymybills.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Your Gift",
+        "person_title": "Owner",
+        "source_url": "https://upaymybills.com/trust-safety",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "your_gift@upaymybills.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Your Gift",
+        "person_title": "Owner",
+        "source_url": "https://upaymybills.com/trust-safety",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "yourg@upaymybills.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Your Gift",
+        "person_title": "Owner",
+        "source_url": "https://upaymybills.com/trust-safety",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_pages": [
+      {
+        "url": "https://upaymybills.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://upaymybills.com/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://upaymybills.com/about",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://upaymybills.com/help",
+        "page_type": "support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://upaymybills.com/",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://upaymybills.com/start",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://upaymybills.com/browse",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://upaymybills.com/stories",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://upaymybills.com/how-it-works",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://upaymybills.com/signin?next=%2F",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://upaymybills.com/c/46e8236d-ec59-40f3-b107-8e713d7bb5d4",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://upaymybills.com/c/4e870638-4798-5779-ab96-a3c0f9584480",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://upaymybills.com/c/7979c105-c257-546d-a27d-f6322f2fd28a",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://upaymybills.com/c/33fa83e0-ba30-51fb-ba39-a3af57d5fccc",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://upaymybills.com/c/b53854c8-ae13-5f0e-a836-17e465130334",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://upaymybills.com/trust-safety",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://upaymybills.com/c/98f08baa-f4fc-55b8-8a23-b50612897a5d",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://upaymybills.com/c/769d3ce4-6fe4-55ea-9fa6-a85c018a0d83",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://upaymybills.com/history",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://upaymybills.com/browse?category=medical",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://upaymybills.com/browse?category=housing",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://upaymybills.com/browse?category=utilities",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://upaymybills.com/browse?category=legal",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://upaymybills.com/browse?category=car",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://upaymybills.com/browse?category=life_events",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://upaymybills.com/browse?category=other",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://upaymybills.com/help/rent",
+        "page_type": "support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://upaymybills.com/help/medical-bills",
+        "page_type": "support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://upaymybills.com/help/utilities",
+        "page_type": "support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://upaymybills.com/help/car-payment",
+        "page_type": "support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://upaymybills.com/help/ask-for-help-paying-bills",
+        "page_type": "support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://upaymybills.com/fees",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://upaymybills.com/dashboard",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://upaymybills.com/tally",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://upaymybills.com/security",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://upaymybills.com/terms",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://upaymybills.com/privacy",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://upaymybills.com/us-state-privacy",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://upaymybills.com/cookies",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://upaymybills.com/us-state-privacy#privacy-choices",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://upaymybills.com/community-guidelines",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://upaymybills.com/dignity",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://upaymybills.com/refund-policy",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://upaymybills.com/copyright",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://upaymybills.com/accessibility",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://upaymybills.com/delete-account",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://upaymybills.com/legal",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://upaymybills.com/signin?next=%2Fdashboard",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://upaymybills.com/signin?next=%2Faccount",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [
+      {
+        "page_url": "https://upaymybills.com/contact",
+        "action": "",
+        "method": "GET",
+        "fields": [
+          "email",
+          "message"
+        ],
+        "captcha_protected": true
+      }
+    ],
+    "company_summary": "Post a Bill and share it with your people. Gifters pitch in, Gift by Gift, until it is Cleared! No platform fee to Post a Bill.",
+    "source_urls": [
+      "https://upaymybills.com",
+      "https://upaymybills.com/contact",
+      "https://upaymybills.com/about",
+      "https://upaymybills.com/help",
+      "https://upaymybills.com/",
+      "https://upaymybills.com/start",
+      "https://upaymybills.com/browse",
+      "https://upaymybills.com/stories",
+      "https://upaymybills.com/how-it-works",
+      "https://upaymybills.com/signin?next=%2F",
+      "https://upaymybills.com/c/46e8236d-ec59-40f3-b107-8e713d7bb5d4",
+      "https://upaymybills.com/c/4e870638-4798-5779-ab96-a3c0f9584480",
+      "https://upaymybills.com/c/7979c105-c257-546d-a27d-f6322f2fd28a",
+      "https://upaymybills.com/c/33fa83e0-ba30-51fb-ba39-a3af57d5fccc",
+      "https://upaymybills.com/c/b53854c8-ae13-5f0e-a836-17e465130334",
+      "https://upaymybills.com/trust-safety",
+      "https://upaymybills.com/c/98f08baa-f4fc-55b8-8a23-b50612897a5d",
+      "https://upaymybills.com/c/769d3ce4-6fe4-55ea-9fa6-a85c018a0d83",
+      "https://upaymybills.com/history",
+      "https://upaymybills.com/browse?category=medical",
+      "https://upaymybills.com/browse?category=housing",
+      "https://upaymybills.com/browse?category=utilities",
+      "https://upaymybills.com/browse?category=legal",
+      "https://upaymybills.com/browse?category=car",
+      "https://upaymybills.com/browse?category=life_events",
+      "https://upaymybills.com/browse?category=other",
+      "https://upaymybills.com/help/rent",
+      "https://upaymybills.com/help/medical-bills",
+      "https://upaymybills.com/help/utilities",
+      "https://upaymybills.com/help/car-payment",
+      "https://upaymybills.com/help/ask-for-help-paying-bills",
+      "https://upaymybills.com/fees",
+      "https://upaymybills.com/dashboard",
+      "https://upaymybills.com/tally",
+      "https://upaymybills.com/security",
+      "https://upaymybills.com/terms",
+      "https://upaymybills.com/privacy",
+      "https://upaymybills.com/us-state-privacy",
+      "https://upaymybills.com/cookies",
+      "https://upaymybills.com/us-state-privacy#privacy-choices",
+      "https://upaymybills.com/community-guidelines",
+      "https://upaymybills.com/dignity",
+      "https://upaymybills.com/refund-policy",
+      "https://upaymybills.com/copyright",
+      "https://upaymybills.com/accessibility",
+      "https://upaymybills.com/delete-account",
+      "https://upaymybills.com/legal",
+      "https://upaymybills.com/signin?next=%2Fdashboard",
+      "https://upaymybills.com/signin?next=%2Faccount"
+    ],
+    "reason": "no_named_contacts",
+    "pages_fetched": 73,
+    "keenable_credits_used": 0,
+    "keenable_pages_checked": 0
+  }
+]
