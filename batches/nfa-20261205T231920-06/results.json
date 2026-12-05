@@ -1,0 +1,239 @@
+[
+  {
+    "company_domain": "fox.com",
+    "company_name": "fox.com",
+    "website": "https://fox.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [
+      {
+        "address": "fnldepartment@fox.com",
+        "confidence": "high",
+        "source_url": "https://fox.com/article/privacy-policy-60dcbd409c071e0021ddf853",
+        "source_type": "keenable",
+        "snapshot_date": null,
+        "context_snippet": ""
+      },
+      {
+        "address": "fox.business.privacy@fox.com",
+        "confidence": "high",
+        "source_url": "https://fox.com/article/privacy-policy-60dcbd409c071e0021ddf853",
+        "source_type": "keenable",
+        "snapshot_date": null,
+        "context_snippet": ""
+      },
+      {
+        "address": "fox.news.privacy@fox.com",
+        "confidence": "high",
+        "source_url": "https://fox.com/article/privacy-policy-60dcbd409c071e0021ddf853",
+        "source_type": "keenable",
+        "snapshot_date": null,
+        "context_snippet": ""
+      },
+      {
+        "address": "natgeocs@fox.com",
+        "confidence": "high",
+        "source_url": "https://ask.fox.com/hc/en-us/articles/205613424-What-can-I-watch-if-I-don-t-have-a-TV-provider-",
+        "source_type": "keenable",
+        "snapshot_date": null,
+        "context_snippet": ""
+      },
+      {
+        "address": "privacy@fox.com",
+        "confidence": "high",
+        "source_url": "https://fox.com/privacy-policy",
+        "source_type": "keenable",
+        "snapshot_date": null,
+        "context_snippet": ""
+      },
+      {
+        "address": "privacycmdw@fox.com",
+        "confidence": "high",
+        "source_url": "https://fox.com/privacy-policy",
+        "source_type": "keenable",
+        "snapshot_date": null,
+        "context_snippet": ""
+      },
+      {
+        "address": "shinethelight@fox.com",
+        "confidence": "high",
+        "source_url": "https://fox.com/privacy-policy",
+        "source_type": "keenable",
+        "snapshot_date": null,
+        "context_snippet": ""
+      },
+      {
+        "address": "support@fox.com",
+        "confidence": "high",
+        "source_url": "https://ask.fox.com/hc/en-us/articles/205613424-What-can-I-watch-if-I-don-t-have-a-TV-provider-",
+        "source_type": "keenable",
+        "snapshot_date": null,
+        "context_snippet": ""
+      }
+    ],
+    "role_emails": [
+      "fnldepartment@fox.com",
+      "fox.business.privacy@fox.com",
+      "fox.news.privacy@fox.com",
+      "natgeocs@fox.com",
+      "privacy@fox.com",
+      "privacycmdw@fox.com",
+      "shinethelight@fox.com",
+      "support@fox.com"
+    ],
+    "email_candidates": [
+      {
+        "address": "f.pestello@fox.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Fred Pestello",
+        "person_title": "President",
+        "source_url": "https://fox.com/sports/basketball/mens-college-basketball",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "fred.pestello@fox.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Fred Pestello",
+        "person_title": "President",
+        "source_url": "https://fox.com/sports/basketball/mens-college-basketball",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "fred@fox.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Fred Pestello",
+        "person_title": "President",
+        "source_url": "https://fox.com/sports/basketball/mens-college-basketball",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "fred_pestello@fox.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Fred Pestello",
+        "person_title": "President",
+        "source_url": "https://fox.com/sports/basketball/mens-college-basketball",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "fredp@fox.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Fred Pestello",
+        "person_title": "President",
+        "source_url": "https://fox.com/sports/basketball/mens-college-basketball",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "pestello@fox.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Fred Pestello",
+        "person_title": "President",
+        "source_url": "https://fox.com/sports/basketball/mens-college-basketball",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_pages": [
+      {
+        "url": "https://fox.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://fox.com/",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://fox.com/nfl",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.fox.com/sports/football/college-football/watch-indiana-vs-ucla-big-ten-championship-game-dec-05-2026",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://fox.com/sports/football/nfl",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://fox.com/sports/football/college-football",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://fox.com/sports/basketball/mens-college-basketball",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://fox.com/sports/basketball/womens-college-basketball",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://fox.com/sports/baseball/mlb",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://fox.com/sports/soccer/mls",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://fox.com/privacy-policy",
+        "page_type": "legal",
+        "source_type": "keenable",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://ask.fox.com/hc/en-us/articles/205613424-What-can-I-watch-if-I-don-t-have-a-TV-provider-",
+        "page_type": "other",
+        "source_type": "keenable",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://fox.com/article/privacy-policy-60dcbd409c071e0021ddf853",
+        "page_type": "legal",
+        "source_type": "keenable",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Live TV streaming service for sports, news and entertainment. Watch FOX live, stream TV shows on demand, and more. Start your 3-day free trial.",
+    "source_urls": [
+      "https://fox.com/privacy-policy",
+      "https://ask.fox.com/hc/en-us/articles/205613424-What-can-I-watch-if-I-don-t-have-a-TV-provider-",
+      "https://fox.com/article/privacy-policy-60dcbd409c071e0021ddf853"
+    ],
+    "reason": "no_named_contacts",
+    "pages_fetched": 50,
+    "keenable_credits_used": 5,
+    "keenable_pages_checked": 3
+  }
+]
