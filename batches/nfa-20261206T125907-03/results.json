@@ -1,0 +1,1446 @@
+[
+  {
+    "company_domain": "dovetail.com",
+    "company_name": "DOVETAIL",
+    "website": "https://dovetail.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [
+      {
+        "address": "billing@dovetail.com",
+        "confidence": "high",
+        "source_url": "https://docs.dovetail.com/help/procurement-information",
+        "source_type": "keenable",
+        "snapshot_date": null,
+        "context_snippet": ""
+      },
+      {
+        "address": "info@dovetail.com",
+        "confidence": "high",
+        "source_url": "https://dovetail.com/contact.html",
+        "source_type": "keenable",
+        "snapshot_date": null,
+        "context_snippet": ""
+      }
+    ],
+    "role_emails": [
+      "billing@dovetail.com",
+      "info@dovetail.com"
+    ],
+    "email_candidates": [
+      {
+        "address": "a.atlassian@dovetail.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "At Atlassian",
+        "person_title": "Ceo",
+        "source_url": "https://dovetail.com/customers/atlassian-design/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "alferness@dovetail.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Jon Alferness",
+        "person_title": "Cpo",
+        "source_url": "https://dovetail.com/events/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "at.atlassian@dovetail.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "At Atlassian",
+        "person_title": "Ceo",
+        "source_url": "https://dovetail.com/customers/atlassian-design/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "at@dovetail.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "At Atlassian",
+        "person_title": "Ceo",
+        "source_url": "https://dovetail.com/customers/atlassian-design/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "at_atlassian@dovetail.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "At Atlassian",
+        "person_title": "Ceo",
+        "source_url": "https://dovetail.com/customers/atlassian-design/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "ata@dovetail.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "At Atlassian",
+        "person_title": "Ceo",
+        "source_url": "https://dovetail.com/customers/atlassian-design/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "atlassian@dovetail.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "At Atlassian",
+        "person_title": "Ceo",
+        "source_url": "https://dovetail.com/customers/atlassian-design/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "b.jackson@dovetail.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Benjamin Jackson",
+        "person_title": "Founder",
+        "source_url": "https://dovetail.com/customers/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "benjamin.jackson@dovetail.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Benjamin Jackson",
+        "person_title": "Founder",
+        "source_url": "https://dovetail.com/customers/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "benjamin@dovetail.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Benjamin Jackson",
+        "person_title": "Founder",
+        "source_url": "https://dovetail.com/customers/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "benjamin_jackson@dovetail.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Benjamin Jackson",
+        "person_title": "Founder",
+        "source_url": "https://dovetail.com/customers/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "benjaminj@dovetail.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Benjamin Jackson",
+        "person_title": "Founder",
+        "source_url": "https://dovetail.com/customers/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "c.hexton@dovetail.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Chris Hexton",
+        "person_title": "Co-Founder",
+        "source_url": "https://dovetail.com/customers/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "chris.hexton@dovetail.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Chris Hexton",
+        "person_title": "Co-Founder",
+        "source_url": "https://dovetail.com/customers/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "chris@dovetail.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Chris Hexton",
+        "person_title": "Co-Founder",
+        "source_url": "https://dovetail.com/customers/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "chris_hexton@dovetail.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Chris Hexton",
+        "person_title": "Co-Founder",
+        "source_url": "https://dovetail.com/customers/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "chrish@dovetail.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Chris Hexton",
+        "person_title": "Co-Founder",
+        "source_url": "https://dovetail.com/customers/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "hexton@dovetail.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Chris Hexton",
+        "person_title": "Co-Founder",
+        "source_url": "https://dovetail.com/customers/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "j.alferness@dovetail.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Jon Alferness",
+        "person_title": "Cpo",
+        "source_url": "https://dovetail.com/events/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "jackson@dovetail.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Benjamin Jackson",
+        "person_title": "Founder",
+        "source_url": "https://dovetail.com/customers/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "jon.alferness@dovetail.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Jon Alferness",
+        "person_title": "Cpo",
+        "source_url": "https://dovetail.com/events/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "jon@dovetail.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Jon Alferness",
+        "person_title": "Cpo",
+        "source_url": "https://dovetail.com/events/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "jon_alferness@dovetail.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Jon Alferness",
+        "person_title": "Cpo",
+        "source_url": "https://dovetail.com/events/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "jona@dovetail.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Jon Alferness",
+        "person_title": "Cpo",
+        "source_url": "https://dovetail.com/events/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "product@dovetail.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Senior Product",
+        "person_title": "Marketing Manager",
+        "source_url": "https://dovetail.com/customers/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "r.sorley@dovetail.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Ryan Sorley",
+        "person_title": "Founder",
+        "source_url": "https://dovetail.com/customers/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "r.vianen@dovetail.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Rody Van Vianen",
+        "person_title": "Marketing Manager",
+        "source_url": "https://dovetail.com/customers/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "rody.vianen@dovetail.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Rody Van Vianen",
+        "person_title": "Marketing Manager",
+        "source_url": "https://dovetail.com/customers/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "rody@dovetail.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Rody Van Vianen",
+        "person_title": "Marketing Manager",
+        "source_url": "https://dovetail.com/customers/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "rody_vianen@dovetail.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Rody Van Vianen",
+        "person_title": "Marketing Manager",
+        "source_url": "https://dovetail.com/customers/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "rodyv@dovetail.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Rody Van Vianen",
+        "person_title": "Marketing Manager",
+        "source_url": "https://dovetail.com/customers/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "ryan.sorley@dovetail.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Ryan Sorley",
+        "person_title": "Founder",
+        "source_url": "https://dovetail.com/customers/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "ryan@dovetail.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Ryan Sorley",
+        "person_title": "Founder",
+        "source_url": "https://dovetail.com/customers/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "ryan_sorley@dovetail.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Ryan Sorley",
+        "person_title": "Founder",
+        "source_url": "https://dovetail.com/customers/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "ryans@dovetail.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Ryan Sorley",
+        "person_title": "Founder",
+        "source_url": "https://dovetail.com/customers/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "s.product@dovetail.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Senior Product",
+        "person_title": "Marketing Manager",
+        "source_url": "https://dovetail.com/customers/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "senior.product@dovetail.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Senior Product",
+        "person_title": "Marketing Manager",
+        "source_url": "https://dovetail.com/customers/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "senior@dovetail.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Senior Product",
+        "person_title": "Marketing Manager",
+        "source_url": "https://dovetail.com/customers/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "senior_product@dovetail.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Senior Product",
+        "person_title": "Marketing Manager",
+        "source_url": "https://dovetail.com/customers/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "seniorp@dovetail.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Senior Product",
+        "person_title": "Marketing Manager",
+        "source_url": "https://dovetail.com/customers/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "sorley@dovetail.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Ryan Sorley",
+        "person_title": "Founder",
+        "source_url": "https://dovetail.com/customers/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "vianen@dovetail.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Rody Van Vianen",
+        "person_title": "Marketing Manager",
+        "source_url": "https://dovetail.com/customers/",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_pages": [
+      {
+        "url": "https://dovetail.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://dovetail.com/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://dovetail.com/people",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://dovetail.com/press",
+        "page_type": "press",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://dovetail.com/help",
+        "page_type": "support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://dovetail.com/company",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://dovetail.com/roles/product-management/",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://dovetail.com/contact-sales/",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://dovetail.com/product/digital-twins/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://dovetail.com/",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://dovetail.com/product/ai-agents/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://dovetail.com/product/ai-channels/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://dovetail.com/product/ai-docs/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://dovetail.com/product/ai-chat/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://dovetail.com/product/ai-projects/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://dovetail.com/product/ai-dashboards/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://dovetail.com/roles/design/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://dovetail.com/roles/research/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://dovetail.com/roles/customer-experience/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://dovetail.com/roles/sales-and-cs/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://dovetail.com/roles/marketing/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://dovetail.com/solutions/voice-of-customer/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://dovetail.com/solutions/product-research/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://dovetail.com/solutions/research-repository/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://dovetail.com/blog/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://dovetail.com/live-demos/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://dovetail.com/changelog/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://dovetail.com/events/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://dovetail.com/careers/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://dovetail.com/enterprise/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://dovetail.com/customers/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://dovetail.com/pricing/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://dovetail.com/start/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://dovetail.com/request-a-demo/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://dovetail.com/menu/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://dovetail.com/auth/signup/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://dovetail.com/customers/itau-unibanco/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://dovetail.com/resources/industry-reports/2025-forrester-TEI-of-Dovetail/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://dovetail.com/customers/okta/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://dovetail.com/customers/atlassian-design/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://dovetail.com/customers/canva-ai/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://dovetail.com/customers/breville/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://dovetail.com/customers/cnh/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://dovetail.com/customers/smartrecruiters/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://dovetail.com/deploy/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://dovetail.com/dovetail-vs-marvin/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://dovetail.com/dovetail-vs-condens/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://dovetail.com/dovetail-vs-maze/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://dovetail.com/dovetail-vs-usertesting/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://dovetail.com/dovetail-vs-lookback/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://dovetail.com/contact.html",
+        "page_type": "contact",
+        "source_type": "keenable",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://docs.dovetail.com/help/procurement-information",
+        "page_type": "support",
+        "source_type": "keenable",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [
+      {
+        "page_url": "https://dovetail.com/contact",
+        "action": "",
+        "method": "GET",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://dovetail.com/contact-sales/",
+        "action": "",
+        "method": "GET",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://dovetail.com/request-a-demo/",
+        "action": "",
+        "method": "GET",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://dovetail.com/deploy/",
+        "action": "",
+        "method": "GET",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      }
+    ],
+    "company_summary": "Dovetail One is the customer context layer for every team and AI agent. It ingests, organizes, and analyzes customer feedback, then serves cited context.",
+    "source_urls": [
+      "https://dovetail.com/contact.html",
+      "https://docs.dovetail.com/help/procurement-information"
+    ],
+    "reason": "no_named_contacts",
+    "pages_fetched": 72,
+    "keenable_credits_used": 5,
+    "keenable_pages_checked": 3
+  },
+  {
+    "company_domain": "evorn.com",
+    "company_name": "EVORN",
+    "website": "https://evorn.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://evorn.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://evorn.com/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://evorn.com/support",
+        "page_type": "support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://evorn.com/about",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://evorn.com/team",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://evorn.com/contact-us",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://evorn.com/contactus",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://evorn.com/about-us",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://evorn.com/our-team",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://evorn.com/meet-the-team",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://evorn.com/leadership",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://evorn.com/founders",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://evorn.com/people",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://evorn.com/staff",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://evorn.com/press",
+        "page_type": "press",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://evorn.com/media",
+        "page_type": "press",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://evorn.com/help",
+        "page_type": "support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://evorn.com/company",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://evorn.com/who-we-are",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://evorn.com/our-story",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://evorn.com/our-mission",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://evorn.com/get-in-touch",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://evorn.com/reach-us",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://evorn.com/enquiries",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://evorn.com/impressum",
+        "page_type": "press",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://evorn.com/pages/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://evorn.com/pages/contact-us",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://evorn.com/support/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Evorn.com is a powerful and evocative name for a company brand, blending sophistication with a futuristic edge that instantly captures attention. Its. Plus more ideas at Domain Hero.",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 30,
+    "keenable_credits_used": 2,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "loopteam.app",
+    "company_name": "[Hiring] Looking for Tech Content Creators/Ongoing Paid Collaborations",
+    "website": "https://loopteam.app",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "identity_domain_mismatch",
+    "pages_fetched": 1
+  },
+  {
+    "company_domain": "maisonsnuggle.com",
+    "company_name": "MAISON SNUGGLE",
+    "website": "https://maisonsnuggle.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://maisonsnuggle.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://maisonsnuggle.com/",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Telif Hakk\u0131 \u00a9 2025 maisonsnuggle.com - T\u00fcm Haklar\u0131 Sakl\u0131d\u0131r.",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 30,
+    "keenable_credits_used": 3,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "ngrok-free.dev",
+    "company_name": "Looking for brutally honest feedback on a creator tool I\u2019m building",
+    "website": "https://ngrok-free.dev",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "identity_domain_mismatch",
+    "pages_fetched": 1
+  },
+  {
+    "company_domain": "perfectexecutiongames.com",
+    "company_name": "Invitation to Master of Chaos: Beat or Break the Game. Giveaways included.",
+    "website": "https://perfectexecutiongames.com",
+    "status": "error",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "tls_error",
+    "pages_fetched": 2
+  },
+  {
+    "company_domain": "qrkeeps.app",
+    "company_name": "I built a dynamic QR code generator \u2014 codes stay the same, destinations change",
+    "website": "https://qrkeeps.app",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "identity_domain_mismatch",
+    "pages_fetched": 1
+  },
+  {
+    "company_domain": "redcup.in",
+    "company_name": "We built an influencer platform where brands pay fixed money + bonus for verified reel views, not fo",
+    "website": "https://redcup.in",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "identity_domain_mismatch",
+    "pages_fetched": 1
+  },
+  {
+    "company_domain": "silah.shop",
+    "company_name": "I built Sila: A social network for the AI age",
+    "website": "https://silah.shop",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [
+      {
+        "address": "c.issuer@silah.shop",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Certificate Issuer",
+        "person_title": "Owner",
+        "source_url": "https://silah.shop/download",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "call@silah.shop",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Hold Instruction Call",
+        "person_title": "Owner",
+        "source_url": "https://silah.shop/download",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "certificate.issuer@silah.shop",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Certificate Issuer",
+        "person_title": "Owner",
+        "source_url": "https://silah.shop/download",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "certificate@silah.shop",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Certificate Issuer",
+        "person_title": "Owner",
+        "source_url": "https://silah.shop/download",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "certificate_issuer@silah.shop",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Certificate Issuer",
+        "person_title": "Owner",
+        "source_url": "https://silah.shop/download",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "certificatei@silah.shop",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Certificate Issuer",
+        "person_title": "Owner",
+        "source_url": "https://silah.shop/download",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "h.call@silah.shop",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Hold Instruction Call",
+        "person_title": "Owner",
+        "source_url": "https://silah.shop/download",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "hold.call@silah.shop",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Hold Instruction Call",
+        "person_title": "Owner",
+        "source_url": "https://silah.shop/download",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "hold@silah.shop",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Hold Instruction Call",
+        "person_title": "Owner",
+        "source_url": "https://silah.shop/download",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "hold_call@silah.shop",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Hold Instruction Call",
+        "person_title": "Owner",
+        "source_url": "https://silah.shop/download",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "holdc@silah.shop",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Hold Instruction Call",
+        "person_title": "Owner",
+        "source_url": "https://silah.shop/download",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "info@silah.shop",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "No Heartbeat Info",
+        "person_title": "Owner",
+        "source_url": "https://silah.shop/download",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "issuer@silah.shop",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Certificate Issuer",
+        "person_title": "Owner",
+        "source_url": "https://silah.shop/download",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "locator@silah.shop",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Service Locator",
+        "person_title": "Owner",
+        "source_url": "https://silah.shop/download",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "n.info@silah.shop",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "No Heartbeat Info",
+        "person_title": "Owner",
+        "source_url": "https://silah.shop/download",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "no.info@silah.shop",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "No Heartbeat Info",
+        "person_title": "Owner",
+        "source_url": "https://silah.shop/download",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "no@silah.shop",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "No Heartbeat Info",
+        "person_title": "Owner",
+        "source_url": "https://silah.shop/download",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "no_info@silah.shop",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "No Heartbeat Info",
+        "person_title": "Owner",
+        "source_url": "https://silah.shop/download",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "noi@silah.shop",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "No Heartbeat Info",
+        "person_title": "Owner",
+        "source_url": "https://silah.shop/download",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "s.locator@silah.shop",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Service Locator",
+        "person_title": "Owner",
+        "source_url": "https://silah.shop/download",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "service.locator@silah.shop",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Service Locator",
+        "person_title": "Owner",
+        "source_url": "https://silah.shop/download",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "service@silah.shop",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Service Locator",
+        "person_title": "Owner",
+        "source_url": "https://silah.shop/download",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "service_locator@silah.shop",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Service Locator",
+        "person_title": "Owner",
+        "source_url": "https://silah.shop/download",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "servicel@silah.shop",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Service Locator",
+        "person_title": "Owner",
+        "source_url": "https://silah.shop/download",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_pages": [
+      {
+        "url": "https://silah.shop/download",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "\u0627\u0646\u0636\u0645 \u0625\u0644\u0649 \u0645\u0646\u0635\u0629 \u0635\u0644\u0629: \u0634\u0628\u0643\u0629 \u062a\u0648\u0627\u0635\u0644 \u0627\u062c\u062a\u0645\u0627\u0639\u064a \u0622\u0645\u0646\u0629 \u0644\u0646\u0634\u0631 \u0627\u0644\u064a\u0648\u0645\u064a\u0627\u062a \u0648\u0627\u0644\u0635\u0648\u0631 \u0648\u0627\u0644\u0641\u064a\u062f\u064a\u0648\u0647\u0627\u062a\u060c \u0648\u0627\u0644\u062f\u0631\u062f\u0634\u0629 \u0648\u0627\u0644\u0645\u0643\u0627\u0644\u0645\u0627\u062a \u0627\u0644\u0641\u0648\u0631\u064a\u0629 \u0645\u0639 \u0627\u0644\u0623\u0635\u062f\u0642\u0627\u0621.",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 30,
+    "keenable_credits_used": 3,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "studiotaku.app",
+    "company_name": "Feedback wanted! A NO AI Tool to help making YouTube Videos!",
+    "website": "https://studiotaku.app",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "identity_domain_mismatch",
+    "pages_fetched": 1
+  },
+  {
+    "company_domain": "techdecrypted.com",
+    "company_name": "I built a \"shelf\" for every AI you already pay for",
+    "website": "https://techdecrypted.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "identity_domain_mismatch",
+    "pages_fetched": 1
+  },
+  {
+    "company_domain": "yaxh.tech",
+    "company_name": "caeser: a self-hosted home for my AI coding agents",
+    "website": "https://yaxh.tech",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "identity_domain_mismatch",
+    "pages_fetched": 1
+  }
+]
