@@ -1,0 +1,797 @@
+[
+  {
+    "company_domain": "balletlingo.app",
+    "company_name": "Tallahootie Ltd",
+    "website": "https://www.balletlingo.app",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "identity_domain_mismatch",
+    "pages_fetched": 1
+  },
+  {
+    "company_domain": "bonsaialbum.com",
+    "company_name": "Andrew Nicolle",
+    "website": "http://bonsaialbum.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "identity_domain_mismatch",
+    "pages_fetched": 1
+  },
+  {
+    "company_domain": "ckbk.com",
+    "company_name": "1000 Cookbooks Limited",
+    "website": "https://join.ckbk.com/ckbk",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "identity_domain_mismatch",
+    "pages_fetched": 1
+  },
+  {
+    "company_domain": "cstonaz.ch",
+    "company_name": "Moritz Knapp",
+    "website": "https://web01.cstonaz.ch/",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "identity_domain_mismatch",
+    "pages_fetched": 1
+  },
+  {
+    "company_domain": "david.coffee",
+    "company_name": "David Mohl",
+    "website": "https://david.coffee/projects/advancedaiactions/",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [
+      {
+        "address": "contact@davidmohl.com",
+        "confidence": "highest",
+        "source_url": "https://david.coffee/projects/",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": ""
+      },
+      {
+        "address": "david@d.sh",
+        "confidence": "high",
+        "source_url": "https://david.coffee/index.xml",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "3> <ul> <li> <p>Migrated <a href=\"https://gts.d.sh/@david\">@david@d.sh from mastodon to GoToSocial</a>. Maintaining a single-user"
+      }
+    ],
+    "role_emails": [
+      "contact@davidmohl.com",
+      "david@d.sh"
+    ],
+    "email_candidates": [
+      {
+        "address": "bloat@david.coffee",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Context Bloat",
+        "person_title": "Owner",
+        "source_url": "https://david.coffee/index.xml",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "c.bloat@david.coffee",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Context Bloat",
+        "person_title": "Owner",
+        "source_url": "https://david.coffee/index.xml",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "context.bloat@david.coffee",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Context Bloat",
+        "person_title": "Owner",
+        "source_url": "https://david.coffee/index.xml",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "context@david.coffee",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Context Bloat",
+        "person_title": "Owner",
+        "source_url": "https://david.coffee/index.xml",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "context_bloat@david.coffee",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Context Bloat",
+        "person_title": "Owner",
+        "source_url": "https://david.coffee/index.xml",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "contextb@david.coffee",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Context Bloat",
+        "person_title": "Owner",
+        "source_url": "https://david.coffee/index.xml",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "d.kwon@david.coffee",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Do Kwon",
+        "person_title": "Ceo",
+        "source_url": "https://david.coffee/index.xml",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "d.mohl@david.coffee",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "David Mohl",
+        "person_title": null,
+        "source_url": "https://david.coffee/about/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "david.mohl@david.coffee",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "David Mohl",
+        "person_title": null,
+        "source_url": "https://david.coffee/about/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "david@david.coffee",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "David Mohl",
+        "person_title": null,
+        "source_url": "https://david.coffee/about/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "david_mohl@david.coffee",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "David Mohl",
+        "person_title": null,
+        "source_url": "https://david.coffee/about/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "davidm@david.coffee",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "David Mohl",
+        "person_title": null,
+        "source_url": "https://david.coffee/about/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "do.kwon@david.coffee",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Do Kwon",
+        "person_title": "Ceo",
+        "source_url": "https://david.coffee/index.xml",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "do@david.coffee",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Do Kwon",
+        "person_title": "Ceo",
+        "source_url": "https://david.coffee/index.xml",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "do_kwon@david.coffee",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Do Kwon",
+        "person_title": "Ceo",
+        "source_url": "https://david.coffee/index.xml",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "dok@david.coffee",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Do Kwon",
+        "person_title": "Ceo",
+        "source_url": "https://david.coffee/index.xml",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "ecosystems@david.coffee",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Fragmented Ecosystems",
+        "person_title": "Owner",
+        "source_url": "https://david.coffee/index.xml",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "f.ecosystems@david.coffee",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Fragmented Ecosystems",
+        "person_title": "Owner",
+        "source_url": "https://david.coffee/index.xml",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "fragmented.ecosystems@david.coffee",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Fragmented Ecosystems",
+        "person_title": "Owner",
+        "source_url": "https://david.coffee/index.xml",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "fragmented@david.coffee",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Fragmented Ecosystems",
+        "person_title": "Owner",
+        "source_url": "https://david.coffee/index.xml",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "fragmented_ecosystems@david.coffee",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Fragmented Ecosystems",
+        "person_title": "Owner",
+        "source_url": "https://david.coffee/index.xml",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "fragmentede@david.coffee",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Fragmented Ecosystems",
+        "person_title": "Owner",
+        "source_url": "https://david.coffee/index.xml",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "kwon@david.coffee",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Do Kwon",
+        "person_title": "Ceo",
+        "source_url": "https://david.coffee/index.xml",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "mohl@david.coffee",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "David Mohl",
+        "person_title": null,
+        "source_url": "https://david.coffee/about/",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_pages": [
+      {
+        "url": "https://david.coffee/projects/advancedaiactions/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://david.coffee/about/",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://david.coffee/",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://david.coffee/projects/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://david.coffee/index.xml",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://david.coffee/projects/terms/",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://david.coffee/projects/advancedaiactions/privacy/",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Adds Gemini, Anthropic, OpenAI, OpenRouter and GitHub Copilot actions to Siri Shortcuts, plus any provider compatible with the OpenAI API.",
+    "source_urls": [
+      "https://david.coffee/projects/",
+      "https://david.coffee/index.xml",
+      "https://david.coffee/projects/advancedaiactions/privacy/"
+    ],
+    "reason": "no_named_contacts",
+    "pages_fetched": 34,
+    "keenable_credits_used": 0,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "drewwilson.com",
+    "company_name": "Daeo Corp. Software",
+    "website": "http://drewwilson.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "identity_domain_mismatch",
+    "pages_fetched": 1
+  },
+  {
+    "company_domain": "fandao.dev",
+    "company_name": "\u4f73\u6587 \u77f3",
+    "website": "https://fanear.fandao.dev/",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "identity_domain_mismatch",
+    "pages_fetched": 1
+  },
+  {
+    "company_domain": "feastthailand.com",
+    "company_name": "FOOD DISCOVERY (THAILAND) COMPANY LIMITED",
+    "website": "https://feastthailand.com/product/find-a-feast-app/",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [
+      {
+        "address": "info@feastthailand.com",
+        "confidence": "medium",
+        "source_url": "https://feastthailand.com/",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": ""
+      }
+    ],
+    "role_emails": [
+      "info@feastthailand.com"
+    ],
+    "email_candidates": [
+      {
+        "address": "company@feastthailand.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "The Company",
+        "person_title": "Owner",
+        "source_url": "https://feastthailand.com/waiver-release-liability/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "t.company@feastthailand.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "The Company",
+        "person_title": "Owner",
+        "source_url": "https://feastthailand.com/waiver-release-liability/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "the.company@feastthailand.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "The Company",
+        "person_title": "Owner",
+        "source_url": "https://feastthailand.com/waiver-release-liability/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "the@feastthailand.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "The Company",
+        "person_title": "Owner",
+        "source_url": "https://feastthailand.com/waiver-release-liability/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "the_company@feastthailand.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "The Company",
+        "person_title": "Owner",
+        "source_url": "https://feastthailand.com/waiver-release-liability/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "thec@feastthailand.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "The Company",
+        "person_title": "Owner",
+        "source_url": "https://feastthailand.com/waiver-release-liability/",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_pages": [
+      {
+        "url": "https://feastthailand.com/product/find-a-feast-app/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://feastthailand.com/product/find-a-feast-app/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://feastthailand.com/product/find-a-feast-app/about",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://feastthailand.com/product/find-a-feast-app/about-us",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://feastthailand.com/product/find-a-feast-app/press",
+        "page_type": "press",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://feastthailand.com/product/find-a-feast-app/pages/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://feastthailand.com/product/find-a-feast-app/support/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://feastthailand.com/",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://feastthailand.com/shop/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://feastthailand.com/food-tours/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://feastthailand.com/sightseeing-tours/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://feastthailand.com/experiences/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://feastthailand.com/getting-here/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://feastthailand.com/getting-away/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://feastthailand.com/blog/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://feastthailand.com/#touch",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://feastthailand.com/bookings/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://feastthailand.com/bookings",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://feastthailand.com/product/find-a-feast-app/?add-to-cart=17466",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://feastthailand.com/tours/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://feastthailand.com/terms-conditions/",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://feastthailand.com/privacy-policy/",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://feastthailand.com/waiver-release-liability/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://feastthailand.com/faqs/",
+        "page_type": "support",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [
+      {
+        "page_url": "https://feastthailand.com/",
+        "action": "",
+        "method": "GET",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": true
+      },
+      {
+        "page_url": "https://feastthailand.com/food-tours/",
+        "action": "/food-tours/",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": true
+      },
+      {
+        "page_url": "https://feastthailand.com/sightseeing-tours/",
+        "action": "/sightseeing-tours/",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": true
+      },
+      {
+        "page_url": "https://feastthailand.com/experiences/",
+        "action": "/experiences/",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": true
+      },
+      {
+        "page_url": "https://feastthailand.com/#touch",
+        "action": "",
+        "method": "GET",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": true
+      }
+    ],
+    "company_summary": "We Know Hua Hin",
+    "source_urls": [
+      "https://feastthailand.com/",
+      "https://feastthailand.com/food-tours/",
+      "https://feastthailand.com/sightseeing-tours/",
+      "https://feastthailand.com/experiences/",
+      "https://feastthailand.com/#touch"
+    ],
+    "reason": "no_named_contacts",
+    "pages_fetched": 45,
+    "keenable_credits_used": 0,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "flowmusic.app",
+    "company_name": "Google LLC",
+    "website": "https://www.flowmusic.app",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "identity_domain_mismatch",
+    "pages_fetched": 1
+  },
+  {
+    "company_domain": "garageclothing.com",
+    "company_name": "Groupe Dynamite Inc.",
+    "website": "http://www.garageclothing.com/us/",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "identity_domain_mismatch",
+    "pages_fetched": 1
+  },
+  {
+    "company_domain": "henryjamesco.com",
+    "company_name": "Henry James Company",
+    "website": "https://www.henryjamesco.com/sendday",
+    "status": "error",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "robots_disallowed",
+    "pages_fetched": 0
+  },
+  {
+    "company_domain": "heraldapp.dev",
+    "company_name": "Libiny Solutions LLC",
+    "website": "https://heraldapp.dev",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "identity_domain_mismatch",
+    "pages_fetched": 1
+  }
+]
