@@ -1,0 +1,2662 @@
+[
+  {
+    "company_domain": "actons.com",
+    "company_name": "ACTONS",
+    "website": "https://actons.com",
+    "status": "error",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "robots_disallowed",
+    "pages_fetched": 0
+  },
+  {
+    "company_domain": "algebra.com",
+    "company_name": "ALGEBRA",
+    "website": "https://algebra.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [
+      {
+        "address": "ichudov@algebra.com",
+        "confidence": "medium",
+        "source_url": "https://algebra.com/tutors/",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": ""
+      }
+    ],
+    "role_emails": [
+      "ichudov@algebra.com"
+    ],
+    "email_candidates": [
+      {
+        "address": "a.site@algebra.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "About This Site",
+        "person_title": "Owner",
+        "source_url": "http://www.algebra.com/misc/about/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "about.site@algebra.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "About This Site",
+        "person_title": "Owner",
+        "source_url": "http://www.algebra.com/misc/about/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "about@algebra.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "About This Site",
+        "person_title": "Owner",
+        "source_url": "http://www.algebra.com/misc/about/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "about_site@algebra.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "About This Site",
+        "person_title": "Owner",
+        "source_url": "http://www.algebra.com/misc/about/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "abouts@algebra.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "About This Site",
+        "person_title": "Owner",
+        "source_url": "http://www.algebra.com/misc/about/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "site@algebra.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "About This Site",
+        "person_title": "Owner",
+        "source_url": "http://www.algebra.com/misc/about/",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_pages": [
+      {
+        "url": "https://algebra.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://algebra.com/algebra/homework/expressions",
+        "page_type": "press",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://algebra.com/algebra/homework/Expressions-with-variables",
+        "page_type": "press",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://algebra.com/algebra/homework/Polynomials-and-rational-expressions",
+        "page_type": "press",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://algebra.com/misc/about/stats/",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://algebra.com/misc/about/promote.mpl",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "http://www.algebra.com/misc/about/",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://algebra.com/misc/about/",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://algebra.com/tutors/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://algebra.com/",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://algebra.com/fun/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://algebra.com/my/login.mpl?destination_url=/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://algebra.com/all-sections.mpl",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://algebra.com/pre-algebra.mpl",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://algebra.com/algebra-1.mpl",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://algebra.com/algebra-2.mpl",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://algebra.com/geometry.mpl",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://algebra.com/word-problems.mpl",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://algebra.com/services/rendering/simplifier.mpl",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://algebra.com/algebra/homework/NumericFractions",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://algebra.com/algebra/homework/decimal-numbers",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://algebra.com/algebra/homework/Signed-numbers",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://algebra.com/algebra/homework/Exponents",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://algebra.com/algebra/homework/divisibility",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://algebra.com/algebra/homework/Roman-numerals",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://algebra.com/algebra/homework/Inverses",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://algebra.com/algebra/homework/Distributive-associative-commutative-properties",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://algebra.com/algebra/homework/equations",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://algebra.com/algebra/homework/Inequalities",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://algebra.com/algebra/homework/Linear-equations",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://algebra.com/algebra/homework/proportions",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://algebra.com/algebra/homework/percentage",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://algebra.com/algebra/homework/Number-Line",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://algebra.com/algebra/homework/Average",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://algebra.com/algebra/homework/Finance",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://algebra.com/algebra/homework/Functions",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://algebra.com/algebra/homework/Coordinate-system",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://algebra.com/algebra/homework/Graphs",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://algebra.com/algebra/homework/real-numbers",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://algebra.com/algebra/homework/absolute-value",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://algebra.com/algebra/homework/logarithm",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://algebra.com/algebra/homework/coordinate",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://algebra.com/algebra/homework/Square-cubic-other-roots",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://algebra.com/algebra/homework/Exponents-negative-and-fractional",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://algebra.com/algebra/homework/Radicals",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://algebra.com/algebra/homework/quadratic",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://algebra.com/algebra/homework/Systems-of-equations",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://algebra.com/algebra/homework/complex",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://algebra.com/algebra/college/linear",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://algebra.com/algebra/homework/Vectors",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [
+      "https://algebra.com/tutors/"
+    ],
+    "reason": "no_named_contacts",
+    "pages_fetched": 77,
+    "keenable_credits_used": 0,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "bachreserve.com",
+    "company_name": "BACH RESERVE",
+    "website": "https://bachreserve.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [
+      {
+        "address": "team@bachreserve.com",
+        "confidence": "highest",
+        "source_url": "https://bachreserve.com/policies/privacy-policy",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "estions about this policy or your information? Email us at team@bachreserve.com More More"
+      }
+    ],
+    "role_emails": [
+      "team@bachreserve.com"
+    ],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://bachreserve.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://bachreserve.com/pages/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://bachreserve.com/",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://bachreserve.com/products/single-barrel-batch-001",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://bachreserve.com/products/crystal-river",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://bachreserve.com/search",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://bachreserve.com/policies/privacy-policy",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://bachreserve.com/policies/terms-of-service",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://bachreserve.com/policies/refund-policy",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://bachreserve.com/policies/shipping-policy",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://bachreserve.com/customer_authentication/redirect?locale=en\u00aeion_country=US",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://bachreserve.com/collections/all",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Bach Reserve",
+    "source_urls": [
+      "https://bachreserve.com",
+      "https://bachreserve.com/pages/contact",
+      "https://bachreserve.com/",
+      "https://bachreserve.com/products/single-barrel-batch-001",
+      "https://bachreserve.com/products/crystal-river",
+      "https://bachreserve.com/search",
+      "https://bachreserve.com/policies/privacy-policy",
+      "https://bachreserve.com/policies/terms-of-service",
+      "https://bachreserve.com/policies/refund-policy",
+      "https://bachreserve.com/policies/shipping-policy",
+      "https://bachreserve.com/collections/all"
+    ],
+    "reason": "no_named_contacts",
+    "pages_fetched": 38,
+    "keenable_credits_used": 0,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "butterup.co",
+    "company_name": "BUTTER UP",
+    "website": "https://butterup.co",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [
+      {
+        "address": "info@butterup.co",
+        "confidence": "high",
+        "source_url": "https://butterup.co",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "rsales Privacy Policy Need More Help? Email us: Info@butterup.co Please reach out on Facebook messenger or Instagram for a f"
+      }
+    ],
+    "role_emails": [
+      "info@butterup.co"
+    ],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://butterup.co",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://butterup.co/pages/contact-us",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://butterup.co/pages/about-us",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://butterup.co/",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://butterup.co/blogs/news",
+        "page_type": "press",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://butterup.co/collections/frontpage",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://butterup.co/collections/untitled-range-161596",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://butterup.co/pages/faq",
+        "page_type": "support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://butterup.co/account/login",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://butterup.co/cart",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://butterup.co/products/butterup-tattoo-care-100ml",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://butterup.co/collections/frontpage/products/butterup-tattoo-care-100ml",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://butterup.co/collections/frontpage/products/butterup-tattoo-care-15ml",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://butterup.co/blogs/news/our-first-out-of-home-billboard-campaign",
+        "page_type": "press",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://butterup.co/blogs/news/what-is-tattoo-aftercare",
+        "page_type": "press",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://butterup.co/blogs/news/overview-review-of-butter-up-tattoo-aftercare-products",
+        "page_type": "press",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://butterup.co/pages/shipping-details",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://butterup.co/pages/wholesale",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://butterup.co/pages/ingredients",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://butterup.co/pages/quirumed-aftersales",
+        "page_type": "other",
+        "source_type": "archived",
+        "snapshot_date": "2023-09-22"
+      },
+      {
+        "url": "https://butterup.co/policies/privacy-policy",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [
+      {
+        "page_url": "https://butterup.co/blogs/news/our-first-out-of-home-billboard-campaign",
+        "action": "/blogs/news/our-first-out-of-home-billboard-campaign/comments#comment_form",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://butterup.co/blogs/news/what-is-tattoo-aftercare",
+        "action": "/blogs/news/what-is-tattoo-aftercare/comments#comment_form",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://butterup.co/blogs/news/overview-review-of-butter-up-tattoo-aftercare-products",
+        "action": "/blogs/news/overview-review-of-butter-up-tattoo-aftercare-products/comments#comment_form",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message"
+        ],
+        "captcha_protected": false
+      }
+    ],
+    "company_summary": "Give your tattoos the love they deserve with our rich, creamy tattoo butter. Use on fresh ink to aid the healing process, and forever after for vibrant colour and sharp definition. Organic, Natural and 100% Vegan with no Toxins Allergens or Irritants",
+    "source_urls": [
+      "https://butterup.co",
+      "https://butterup.co/pages/contact-us",
+      "https://butterup.co/pages/about-us",
+      "https://butterup.co/",
+      "https://butterup.co/blogs/news",
+      "https://butterup.co/collections/frontpage",
+      "https://butterup.co/collections/untitled-range-161596",
+      "https://butterup.co/pages/faq",
+      "https://butterup.co/cart",
+      "https://butterup.co/products/butterup-tattoo-care-100ml",
+      "https://butterup.co/collections/frontpage/products/butterup-tattoo-care-100ml",
+      "https://butterup.co/collections/frontpage/products/butterup-tattoo-care-15ml",
+      "https://butterup.co/blogs/news/our-first-out-of-home-billboard-campaign",
+      "https://butterup.co/blogs/news/what-is-tattoo-aftercare",
+      "https://butterup.co/blogs/news/overview-review-of-butter-up-tattoo-aftercare-products",
+      "https://butterup.co/pages/shipping-details",
+      "https://butterup.co/pages/wholesale",
+      "https://butterup.co/pages/ingredients",
+      "https://butterup.co/pages/quirumed-aftersales",
+      "https://butterup.co/policies/privacy-policy"
+    ],
+    "reason": "no_named_contacts",
+    "pages_fetched": 47,
+    "keenable_credits_used": 0,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "certrev.com",
+    "company_name": "CERTREV",
+    "website": "https://certrev.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [
+      {
+        "address": "experts@certrev.com",
+        "confidence": "highest",
+        "source_url": "https://certrev.com/privacy",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "handled under your Expert Agreement, you can also contact: experts@certrev.com . Effective: December 4, 2025 \u00b7 Last updated"
+      },
+      {
+        "address": "privacy@certrev.com",
+        "confidence": "highest",
+        "source_url": "https://certrev.com/privacy",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "66 Sanford, NC 27330, USA Email: privacy@certrev.com If you are an expert reviewer, some of you"
+      },
+      {
+        "address": "security@certrev.com",
+        "confidence": "highest",
+        "source_url": "https://certrev.com/privacy",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "n credentials confidential, and promptly notifying us at security@certrev.com or privacy@certrev.com if you suspect unauthorized acces"
+      },
+      {
+        "address": "support@certrev.com",
+        "confidence": "highest",
+        "source_url": "https://certrev.com",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "uty and wellness brands. Real experts. Proof on every page. support@certrev.com (213) 304-9637 500 Westover Dr. #33166, Sanford, NC 27330 P"
+      },
+      {
+        "address": "u003eexperts@certrev.com",
+        "confidence": "high",
+        "source_url": "https://certrev.com/privacy",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": ""
+      },
+      {
+        "address": "u003eprivacy@certrev.com",
+        "confidence": "high",
+        "source_url": "https://certrev.com/privacy",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": ""
+      },
+      {
+        "address": "u003esecurity@certrev.com",
+        "confidence": "high",
+        "source_url": "https://certrev.com/privacy",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": ""
+      },
+      {
+        "address": "u003esupport@certrev.com",
+        "confidence": "high",
+        "source_url": "https://certrev.com/terms",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": ""
+      }
+    ],
+    "role_emails": [
+      "experts@certrev.com",
+      "privacy@certrev.com",
+      "security@certrev.com",
+      "support@certrev.com",
+      "u003eexperts@certrev.com",
+      "u003eprivacy@certrev.com",
+      "u003esecurity@certrev.com",
+      "u003esupport@certrev.com"
+    ],
+    "email_candidates": [
+      {
+        "address": "k.walls@certrev.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Kim Walls",
+        "person_title": null,
+        "source_url": "https://certrev.com/the-human-layer",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "kim.walls@certrev.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Kim Walls",
+        "person_title": null,
+        "source_url": "https://certrev.com/the-human-layer",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "kim@certrev.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Kim Walls",
+        "person_title": null,
+        "source_url": "https://certrev.com/the-human-layer",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "kim_walls@certrev.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Kim Walls",
+        "person_title": null,
+        "source_url": "https://certrev.com/the-human-layer",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "kimw@certrev.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Kim Walls",
+        "person_title": null,
+        "source_url": "https://certrev.com/the-human-layer",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "my@certrev.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Why Does My",
+        "person_title": "Founder",
+        "source_url": "https://certrev.com/the-human-layer",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "w.my@certrev.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Why Does My",
+        "person_title": "Founder",
+        "source_url": "https://certrev.com/the-human-layer",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "walls@certrev.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Kim Walls",
+        "person_title": null,
+        "source_url": "https://certrev.com/the-human-layer",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "why.my@certrev.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Why Does My",
+        "person_title": "Founder",
+        "source_url": "https://certrev.com/the-human-layer",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "why@certrev.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Why Does My",
+        "person_title": "Founder",
+        "source_url": "https://certrev.com/the-human-layer",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "why_my@certrev.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Why Does My",
+        "person_title": "Founder",
+        "source_url": "https://certrev.com/the-human-layer",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "whym@certrev.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Why Does My",
+        "person_title": "Founder",
+        "source_url": "https://certrev.com/the-human-layer",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_pages": [
+      {
+        "url": "https://certrev.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://certrev.com/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://certrev.com/about",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://certrev.com/",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://certrev.com/experts?expert=0",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://certrev.com/pricing",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://certrev.com/the-human-layer",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://certrev.com/join",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://certrev.com/book-demo",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://certrev.com/resources/design-guide",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://certrev.com/verify",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://certrev.com/request-analysis",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://certrev.com/privacy",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://certrev.com/terms",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://certrev.com/sms",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [
+      {
+        "page_url": "https://certrev.com/contact",
+        "action": "",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": true
+      },
+      {
+        "page_url": "https://certrev.com/request-analysis",
+        "action": "",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": true
+      }
+    ],
+    "company_summary": "Credentialed MDs, PharmDs, RDs and RNs review, revise and certify your drafts. Every certificate publishes as a card on your page and as schema.org JSON-LD that search engines can read.",
+    "source_urls": [
+      "https://certrev.com",
+      "https://certrev.com/contact",
+      "https://certrev.com/about",
+      "https://certrev.com/",
+      "https://certrev.com/experts?expert=0",
+      "https://certrev.com/pricing",
+      "https://certrev.com/the-human-layer",
+      "https://certrev.com/join",
+      "https://certrev.com/book-demo",
+      "https://certrev.com/request-analysis",
+      "https://certrev.com/privacy",
+      "https://certrev.com/terms",
+      "https://certrev.com/sms"
+    ],
+    "reason": "no_named_contacts",
+    "pages_fetched": 40,
+    "keenable_credits_used": 0,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "frontlineathletic.com",
+    "company_name": "FRONTLINE ATHLETIC",
+    "website": "https://frontlineathletic.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [
+      {
+        "address": "info@frontlineathletic.com",
+        "confidence": "high",
+        "source_url": "https://frontlineathletic.com",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "Send us a note! info@frontlineathletic.com Follow us! Instagram"
+      }
+    ],
+    "role_emails": [
+      "info@frontlineathletic.com"
+    ],
+    "email_candidates": [
+      {
+        "address": "c.parfitt@frontlineathletic.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Cary Parfitt",
+        "person_title": "Owner",
+        "source_url": "https://frontlineathletic.com/product/40-lb-sandbag/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "cary.parfitt@frontlineathletic.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Cary Parfitt",
+        "person_title": "Owner",
+        "source_url": "https://frontlineathletic.com/product/40-lb-sandbag/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "cary@frontlineathletic.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Cary Parfitt",
+        "person_title": "Owner",
+        "source_url": "https://frontlineathletic.com/product/40-lb-sandbag/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "cary_parfitt@frontlineathletic.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Cary Parfitt",
+        "person_title": "Owner",
+        "source_url": "https://frontlineathletic.com/product/40-lb-sandbag/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "caryp@frontlineathletic.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Cary Parfitt",
+        "person_title": "Owner",
+        "source_url": "https://frontlineathletic.com/product/40-lb-sandbag/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "d.smith@frontlineathletic.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Devon Smith",
+        "person_title": "Owner",
+        "source_url": "https://frontlineathletic.com/product/frontline-athletic-soft-plate/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "devon.smith@frontlineathletic.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Devon Smith",
+        "person_title": "Owner",
+        "source_url": "https://frontlineathletic.com/product/frontline-athletic-soft-plate/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "devon@frontlineathletic.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Devon Smith",
+        "person_title": "Owner",
+        "source_url": "https://frontlineathletic.com/product/frontline-athletic-soft-plate/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "devon_smith@frontlineathletic.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Devon Smith",
+        "person_title": "Owner",
+        "source_url": "https://frontlineathletic.com/product/frontline-athletic-soft-plate/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "devons@frontlineathletic.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Devon Smith",
+        "person_title": "Owner",
+        "source_url": "https://frontlineathletic.com/product/frontline-athletic-soft-plate/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "dini@frontlineathletic.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Rodrigo Dini",
+        "person_title": "Owner",
+        "source_url": "https://frontlineathletic.com/product/40-lb-sandbag/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "j.jesse@frontlineathletic.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "James Jesse",
+        "person_title": "Owner",
+        "source_url": "https://frontlineathletic.com/product/navigator-21l-rucking-backpack/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "james.jesse@frontlineathletic.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "James Jesse",
+        "person_title": "Owner",
+        "source_url": "https://frontlineathletic.com/product/navigator-21l-rucking-backpack/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "james@frontlineathletic.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "James Jesse",
+        "person_title": "Owner",
+        "source_url": "https://frontlineathletic.com/product/navigator-21l-rucking-backpack/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "james_jesse@frontlineathletic.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "James Jesse",
+        "person_title": "Owner",
+        "source_url": "https://frontlineathletic.com/product/navigator-21l-rucking-backpack/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "jamesj@frontlineathletic.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "James Jesse",
+        "person_title": "Owner",
+        "source_url": "https://frontlineathletic.com/product/navigator-21l-rucking-backpack/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "jesse@frontlineathletic.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "James Jesse",
+        "person_title": "Owner",
+        "source_url": "https://frontlineathletic.com/product/navigator-21l-rucking-backpack/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "m.otto@frontlineathletic.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Mark Otto",
+        "person_title": "Owner",
+        "source_url": "https://frontlineathletic.com/product/navigator-21l-rucking-backpack/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "m.parvin@frontlineathletic.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Matt Parvin",
+        "person_title": "Owner",
+        "source_url": "https://frontlineathletic.com/product/navigator-21l-rucking-backpack/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "m.sooter@frontlineathletic.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Mike Sooter",
+        "person_title": "Owner",
+        "source_url": "https://frontlineathletic.com/product/40-lb-sandbag/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "mark.otto@frontlineathletic.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Mark Otto",
+        "person_title": "Owner",
+        "source_url": "https://frontlineathletic.com/product/navigator-21l-rucking-backpack/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "mark@frontlineathletic.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Mark Otto",
+        "person_title": "Owner",
+        "source_url": "https://frontlineathletic.com/product/navigator-21l-rucking-backpack/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "mark_otto@frontlineathletic.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Mark Otto",
+        "person_title": "Owner",
+        "source_url": "https://frontlineathletic.com/product/navigator-21l-rucking-backpack/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "marko@frontlineathletic.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Mark Otto",
+        "person_title": "Owner",
+        "source_url": "https://frontlineathletic.com/product/navigator-21l-rucking-backpack/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "matt.parvin@frontlineathletic.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Matt Parvin",
+        "person_title": "Owner",
+        "source_url": "https://frontlineathletic.com/product/navigator-21l-rucking-backpack/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "matt@frontlineathletic.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Matt Parvin",
+        "person_title": "Owner",
+        "source_url": "https://frontlineathletic.com/product/navigator-21l-rucking-backpack/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "matt_parvin@frontlineathletic.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Matt Parvin",
+        "person_title": "Owner",
+        "source_url": "https://frontlineathletic.com/product/navigator-21l-rucking-backpack/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "mattp@frontlineathletic.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Matt Parvin",
+        "person_title": "Owner",
+        "source_url": "https://frontlineathletic.com/product/navigator-21l-rucking-backpack/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "mike.sooter@frontlineathletic.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Mike Sooter",
+        "person_title": "Owner",
+        "source_url": "https://frontlineathletic.com/product/40-lb-sandbag/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "mike@frontlineathletic.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Mike Sooter",
+        "person_title": "Owner",
+        "source_url": "https://frontlineathletic.com/product/40-lb-sandbag/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "mike_sooter@frontlineathletic.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Mike Sooter",
+        "person_title": "Owner",
+        "source_url": "https://frontlineathletic.com/product/40-lb-sandbag/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "mikes@frontlineathletic.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Mike Sooter",
+        "person_title": "Owner",
+        "source_url": "https://frontlineathletic.com/product/40-lb-sandbag/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "miller@frontlineathletic.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Robert Miller",
+        "person_title": "Owner",
+        "source_url": "https://frontlineathletic.com/product/40-lb-sandbag/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "otto@frontlineathletic.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Mark Otto",
+        "person_title": "Owner",
+        "source_url": "https://frontlineathletic.com/product/navigator-21l-rucking-backpack/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "parfitt@frontlineathletic.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Cary Parfitt",
+        "person_title": "Owner",
+        "source_url": "https://frontlineathletic.com/product/40-lb-sandbag/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "parvin@frontlineathletic.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Matt Parvin",
+        "person_title": "Owner",
+        "source_url": "https://frontlineathletic.com/product/navigator-21l-rucking-backpack/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "r.dini@frontlineathletic.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Rodrigo Dini",
+        "person_title": "Owner",
+        "source_url": "https://frontlineathletic.com/product/40-lb-sandbag/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "r.miller@frontlineathletic.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Robert Miller",
+        "person_title": "Owner",
+        "source_url": "https://frontlineathletic.com/product/40-lb-sandbag/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "robert.miller@frontlineathletic.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Robert Miller",
+        "person_title": "Owner",
+        "source_url": "https://frontlineathletic.com/product/40-lb-sandbag/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "robert@frontlineathletic.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Robert Miller",
+        "person_title": "Owner",
+        "source_url": "https://frontlineathletic.com/product/40-lb-sandbag/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "robert_miller@frontlineathletic.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Robert Miller",
+        "person_title": "Owner",
+        "source_url": "https://frontlineathletic.com/product/40-lb-sandbag/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "robertm@frontlineathletic.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Robert Miller",
+        "person_title": "Owner",
+        "source_url": "https://frontlineathletic.com/product/40-lb-sandbag/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "rodrigo.dini@frontlineathletic.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Rodrigo Dini",
+        "person_title": "Owner",
+        "source_url": "https://frontlineathletic.com/product/40-lb-sandbag/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "rodrigo@frontlineathletic.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Rodrigo Dini",
+        "person_title": "Owner",
+        "source_url": "https://frontlineathletic.com/product/40-lb-sandbag/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "rodrigo_dini@frontlineathletic.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Rodrigo Dini",
+        "person_title": "Owner",
+        "source_url": "https://frontlineathletic.com/product/40-lb-sandbag/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "rodrigod@frontlineathletic.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Rodrigo Dini",
+        "person_title": "Owner",
+        "source_url": "https://frontlineathletic.com/product/40-lb-sandbag/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "s.woods@frontlineathletic.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Sean Woods",
+        "person_title": "Owner",
+        "source_url": "https://frontlineathletic.com/product/40-lb-sandbag/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "sean.woods@frontlineathletic.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Sean Woods",
+        "person_title": "Owner",
+        "source_url": "https://frontlineathletic.com/product/40-lb-sandbag/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "sean@frontlineathletic.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Sean Woods",
+        "person_title": "Owner",
+        "source_url": "https://frontlineathletic.com/product/40-lb-sandbag/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "sean_woods@frontlineathletic.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Sean Woods",
+        "person_title": "Owner",
+        "source_url": "https://frontlineathletic.com/product/40-lb-sandbag/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "seanw@frontlineathletic.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Sean Woods",
+        "person_title": "Owner",
+        "source_url": "https://frontlineathletic.com/product/40-lb-sandbag/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "smith@frontlineathletic.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Devon Smith",
+        "person_title": "Owner",
+        "source_url": "https://frontlineathletic.com/product/frontline-athletic-soft-plate/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "sooter@frontlineathletic.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Mike Sooter",
+        "person_title": "Owner",
+        "source_url": "https://frontlineathletic.com/product/40-lb-sandbag/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "woods@frontlineathletic.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Sean Woods",
+        "person_title": "Owner",
+        "source_url": "https://frontlineathletic.com/product/40-lb-sandbag/",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_pages": [
+      {
+        "url": "https://frontlineathletic.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://frontlineathletic.com/about",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://frontlineathletic.com/about-us",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://frontlineathletic.com/about-us/",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://frontlineathletic.com/about-us/#faqs",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://frontlineathletic.com/product/frontline-athletic-14l-womens-rucking-backpack/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://frontlineathletic.com/product/navigator-21l-rucking-backpack/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://frontlineathletic.com/product/40-lb-sandbag/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://frontlineathletic.com/product/60lb-sandbag/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://frontlineathletic.com/product/frontline-athletic-soft-plate/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://frontlineathletic.com/product/deka-fit-archive-ruck/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://frontlineathletic.com/product/sternum-strap/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://frontlineathletic.com/product/hip-elt/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://frontlineathletic.com/product/ruck-loops/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://frontlineathletic.com/challenge-patches/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://frontlineathletic.com/apparel/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://frontlineathletic.com/community-events/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://frontlineathletic.com/academy/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://frontlineathletic.com/eow/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://frontlineathletic.com/my-account/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://frontlineathletic.com/ambassador-program/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://frontlineathletic.com/product/trailblazer-14l-womens-ruck-backpack/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://frontlineathletic.com/product/sandbag/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://frontlineathletic.com/product/navigator-21l-ruck-backpack/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://frontlineathletic.com/product/ruck-backpack/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://frontlineathletic.com/privacy-policy/",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://frontlineathletic.com/refund_returns/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://frontlineathletic.com/affiliates/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Elevate your strength, boost your performance & increase your endurance with our Ruck Backpacks & Sandbags!",
+    "source_urls": [
+      "https://frontlineathletic.com",
+      "https://frontlineathletic.com/about",
+      "https://frontlineathletic.com/about-us",
+      "https://frontlineathletic.com/about-us/",
+      "https://frontlineathletic.com/about-us/#faqs",
+      "https://frontlineathletic.com/product/frontline-athletic-14l-womens-rucking-backpack/",
+      "https://frontlineathletic.com/product/navigator-21l-rucking-backpack/",
+      "https://frontlineathletic.com/product/40-lb-sandbag/",
+      "https://frontlineathletic.com/product/60lb-sandbag/",
+      "https://frontlineathletic.com/product/frontline-athletic-soft-plate/",
+      "https://frontlineathletic.com/product/deka-fit-archive-ruck/",
+      "https://frontlineathletic.com/product/sternum-strap/",
+      "https://frontlineathletic.com/product/hip-elt/",
+      "https://frontlineathletic.com/product/ruck-loops/",
+      "https://frontlineathletic.com/challenge-patches/",
+      "https://frontlineathletic.com/apparel/",
+      "https://frontlineathletic.com/community-events/",
+      "https://frontlineathletic.com/academy/",
+      "https://frontlineathletic.com/eow/",
+      "https://frontlineathletic.com/my-account/",
+      "https://frontlineathletic.com/ambassador-program/",
+      "https://frontlineathletic.com/product/trailblazer-14l-womens-ruck-backpack/",
+      "https://frontlineathletic.com/product/sandbag/",
+      "https://frontlineathletic.com/product/navigator-21l-ruck-backpack/",
+      "https://frontlineathletic.com/product/ruck-backpack/",
+      "https://frontlineathletic.com/privacy-policy/",
+      "https://frontlineathletic.com/refund_returns/",
+      "https://frontlineathletic.com/affiliates/"
+    ],
+    "reason": "no_named_contacts",
+    "pages_fetched": 53,
+    "keenable_credits_used": 0,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "gamezi.com",
+    "company_name": "GAMEZI",
+    "website": "https://gamezi.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [
+      {
+        "address": "hello@gamezi.com",
+        "confidence": "highest",
+        "source_url": "https://gamezi.com/contact",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "amezi - Contact Us Get in touch Wed love to hear from you hello@gamezi.com Need help quick? Check out our FAQ Get in the game Explore"
+      }
+    ],
+    "role_emails": [
+      "hello@gamezi.com"
+    ],
+    "email_candidates": [
+      {
+        "address": "m.our@gamezi.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Meet Our",
+        "person_title": "Founder",
+        "source_url": "https://gamezi.com/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "meet.our@gamezi.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Meet Our",
+        "person_title": "Founder",
+        "source_url": "https://gamezi.com/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "meet@gamezi.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Meet Our",
+        "person_title": "Founder",
+        "source_url": "https://gamezi.com/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "meet_our@gamezi.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Meet Our",
+        "person_title": "Founder",
+        "source_url": "https://gamezi.com/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "meeto@gamezi.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Meet Our",
+        "person_title": "Founder",
+        "source_url": "https://gamezi.com/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "n.yadav@gamezi.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Naresh Yadav",
+        "person_title": "Founder",
+        "source_url": "https://gamezi.com/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "naresh.yadav@gamezi.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Naresh Yadav",
+        "person_title": "Founder",
+        "source_url": "https://gamezi.com/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "naresh@gamezi.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Naresh Yadav",
+        "person_title": "Founder",
+        "source_url": "https://gamezi.com/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "naresh_yadav@gamezi.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Naresh Yadav",
+        "person_title": "Founder",
+        "source_url": "https://gamezi.com/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "nareshy@gamezi.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Naresh Yadav",
+        "person_title": "Founder",
+        "source_url": "https://gamezi.com/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "our@gamezi.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Meet Our",
+        "person_title": "Founder",
+        "source_url": "https://gamezi.com/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "yadav@gamezi.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Naresh Yadav",
+        "person_title": "Founder",
+        "source_url": "https://gamezi.com/about",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_pages": [
+      {
+        "url": "https://gamezi.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://gamezi.com/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://gamezi.com/about",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://gamezi.com/en/games/sculpt-people",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://gamezi.com/en/about",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://gamezi.com/en/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://gamezi.com/en",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://gamezi.com/en/games/goalheads-io",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://gamezi.com/en/games/johnny-trigger-sniper-game",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://gamezi.com/en/games/fleeing-the-complex",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://gamezi.com/en/games/soccer-real",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://gamezi.com/en/games/snake-clash",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://gamezi.com/en/games/downhill-racer",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://gamezi.com/en/games/little-master-cricket",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://gamezi.com/en/games/combat-online-2",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://gamezi.com/en/games/racing-limits",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://gamezi.com/en/games/hide-n-seek",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://gamezi.com/en/games/makeup-stylist",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://gamezi.com/en/games/nsr-street-car-racing",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://gamezi.com/en/games/2-player-battle",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://gamezi.com/en/games/fear-response",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://gamezi.com/en/games/slice-master",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://gamezi.com/en/games/city-smash",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://gamezi.com/en/games/fragen",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://gamezi.com/en/games/pixwars-3",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://gamezi.com/en/games/magic-battleground",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://gamezi.com/en/games/one-line-draw",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://gamezi.com/en/games/hammer-2-reloaded",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://gamezi.com/en/games/epic-sword-battle",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://gamezi.com/en/games/evolution-simulator",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://gamezi.com/en/games/truck-slam",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://gamezi.com/en/games/mystery-squishy-dumpling-blind-box",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://gamezi.com/en/games/wheel-master",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://gamezi.com/en/games/man-runner-2048",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://gamezi.com/en/games/temple-run-2-spooky-summit",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://gamezi.com/en/games/become-a-super-stylist-girl-in-a-fashion-show",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://gamezi.com/en/games/pick-me-up-3d-taxi-game",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://gamezi.com/en/games/prison-manager-cage-break-tycoon",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://gamezi.com/en/games/minecraft-classic",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://gamezi.com/en/games/happy-glass",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://gamezi.com/en/games/count-control-legends",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://gamezi.com/en/games/prison-life",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://gamezi.com/en/games/bridge-race",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://gamezi.com/en/games/ragdoll-racing-extreme-downhill",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://gamezi.com/en/games/chess-classic",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://gamezi.com/en/games/thief-puzzle-new",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://gamezi.com/en/games/flow-legends",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://gamezi.com/en/games/stickman-hook",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://gamezi.com/en/games/army-run-3d",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://gamezi.com/en/games/hole-io",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Play free online games on Gamezi. Explore puzzle games, car games, shooting games and 2 player games in your browser on desktop or mobile.",
+    "source_urls": [
+      "https://gamezi.com",
+      "https://gamezi.com/contact",
+      "https://gamezi.com/about",
+      "https://gamezi.com/en/about",
+      "https://gamezi.com/en/contact",
+      "https://gamezi.com/en"
+    ],
+    "reason": "no_named_contacts",
+    "pages_fetched": 75,
+    "keenable_credits_used": 0,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "loventai.com",
+    "company_name": "LOVENTAI",
+    "website": "https://loventai.com",
+    "status": "error",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "http_404",
+    "pages_fetched": 2
+  },
+  {
+    "company_domain": "praycisely.com",
+    "company_name": "PRAYCISELY",
+    "website": "https://praycisely.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://praycisely.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://praycisely.com/",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Praycisely.com is launching soon! Stay informed with updates by signing up for our newsletter. Join us on this exciting journey of website development!",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 30,
+    "keenable_credits_used": 2,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "rewindrally.com",
+    "company_name": "REWIND RALLY",
+    "website": "https://rewindrally.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://rewindrally.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://rewindrally.com/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://rewindrally.com/support",
+        "page_type": "support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://rewindrally.com/about",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://rewindrally.com/team",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://rewindrally.com/contact-us",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://rewindrally.com/contactus",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://rewindrally.com/about-us",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://rewindrally.com/our-team",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://rewindrally.com/meet-the-team",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://rewindrally.com/leadership",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://rewindrally.com/founders",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://rewindrally.com/people",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://rewindrally.com/staff",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://rewindrally.com/press",
+        "page_type": "press",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://rewindrally.com/media",
+        "page_type": "press",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://rewindrally.com/help",
+        "page_type": "support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://rewindrally.com/company",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://rewindrally.com/who-we-are",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://rewindrally.com/our-story",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://rewindrally.com/our-mission",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://rewindrally.com/get-in-touch",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://rewindrally.com/reach-us",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://rewindrally.com/enquiries",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://rewindrally.com/impressum",
+        "page_type": "press",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://rewindrally.com/pages/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://rewindrally.com/pages/contact-us",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://rewindrally.com/support/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://rewindrally.com/",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://rewindrally.com/trivia-night/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://rewindrally.com/play",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://rewindrally.com/best-roku-trivia-games/#scorecard",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://rewindrally.com/christmas-movie-trivia/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://rewindrally.com/how-to-play-trivia-on-roku/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://rewindrally.com/roku?src=faq",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://rewindrally.com/best-roku-party-games/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://rewindrally.com/best-roku-trivia-games/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://rewindrally.com/trivia/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Play free TV show trivia on Roku. Pick the episode or movie you just watched, everyone answers on their phone, and the TV keeps score. Up to 12 players.",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 40,
+    "keenable_credits_used": 3,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "thrybevybes.com",
+    "company_name": "THRYBE VYBES",
+    "website": "https://thrybevybes.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://thrybevybes.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://thrybevybes.com/",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Discover Thrybe Vybes: a lifestyle platform to connect, engage, and enhance your life experiences. Sign up for email updates and join our community!",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 30,
+    "keenable_credits_used": 3,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "trycozu.com",
+    "company_name": "COZU",
+    "website": "https://trycozu.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://trycozu.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Cozu is a voice-first work journal that captures tacit knowledge and converts it into currency. Workers get immediate value. Companies get the knowledge capture they have never been able to mandate.",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 29,
+    "keenable_credits_used": 3,
+    "keenable_pages_checked": 1
+  }
+]
