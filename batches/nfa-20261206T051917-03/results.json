@@ -1,0 +1,693 @@
+[
+  {
+    "company_domain": "bauhaus.com",
+    "company_name": "BAUHAUS",
+    "website": "https://bauhaus.com",
+    "status": "error",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "challenge_page",
+    "pages_fetched": 2
+  },
+  {
+    "company_domain": "deploy.com",
+    "company_name": "DEPLOY",
+    "website": "https://deploy.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [
+      {
+        "address": "ccpa-requests@deploy.com",
+        "confidence": "highest",
+        "source_url": "https://deploy.com/privacy",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "or other US States rights, please contact us by email at ccpa-requests@deploy.com or data-requests@deploy.com , respectively. You may als"
+      },
+      {
+        "address": "data-requests@deploy.com",
+        "confidence": "highest",
+        "source_url": "https://deploy.com/privacy",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "se contact us by email at ccpa-requests@deploy.com or data-requests@deploy.com , respectively. You may also contact us via mail at Castle"
+      },
+      {
+        "address": "press@deploy.com",
+        "confidence": "highest",
+        "source_url": "https://deploy.com",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "ess Linkedin Contact Us support@deploy.com sales@deploy.com press@deploy.com Status Dashboard Terms of Use Privacy Policy Cookie Policy"
+      },
+      {
+        "address": "privacy@deploy.com",
+        "confidence": "highest",
+        "source_url": "https://deploy.com/privacy",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "about this Privacy Policy, please contact us by email at privacy@deploy.com . For questions related to your CCPA or other US States rig"
+      },
+      {
+        "address": "sales@deploy.com",
+        "confidence": "highest",
+        "source_url": "https://deploy.com",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "Careers Blog & Press Linkedin Contact Us support@deploy.com sales@deploy.com press@deploy.com Status Dashboard Terms of Use Privacy Poli"
+      },
+      {
+        "address": "support@deploy.com",
+        "confidence": "highest",
+        "source_url": "https://deploy.com",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "s Company About Us Careers Blog & Press Linkedin Contact Us support@deploy.com sales@deploy.com press@deploy.com Status Dashboard Terms of"
+      },
+      {
+        "address": "arbitration-opt-out@deploy.com",
+        "confidence": "high",
+        "source_url": "https://deploy.com/terms-of-use",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "by sending written notice of your decision to opt out to: arbitration-opt-out@deploy.com , within thirty (30) days after first becoming subject to t"
+      }
+    ],
+    "role_emails": [
+      "arbitration-opt-out@deploy.com",
+      "ccpa-requests@deploy.com",
+      "data-requests@deploy.com",
+      "press@deploy.com",
+      "privacy@deploy.com",
+      "sales@deploy.com",
+      "support@deploy.com"
+    ],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://deploy.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://deploy.com/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://deploy.com/support",
+        "page_type": "support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://deploy.com/about",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://deploy.com/team",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://deploy.com/contact-us",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://deploy.com/contactus",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://deploy.com/about-us",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://deploy.com/our-team",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://deploy.com/meet-the-team",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://deploy.com/leadership",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://deploy.com/founders",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://deploy.com/people",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://deploy.com/staff",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://deploy.com/press",
+        "page_type": "press",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://deploy.com/media",
+        "page_type": "press",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://deploy.com/help",
+        "page_type": "support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://deploy.com/company",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://deploy.com/who-we-are",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://deploy.com/our-story",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://deploy.com/our-mission",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://deploy.com/get-in-touch",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://deploy.com/reach-us",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://deploy.com/enquiries",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://deploy.com/impressum",
+        "page_type": "press",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://deploy.com/pages/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://deploy.com/pages/contact-us",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://deploy.com/support/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://deploy.com/",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://deploy.com/pricing",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://deploy.com/products/open-source-frontier-models",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://deploy.com/products/vision-language-model",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://deploy.com/products/ai-generated-content-detection",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://deploy.com/products/ip-publicity-detection",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://deploy.com/solutions/auto-ml",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://deploy.com/enterprise-commitments",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://deploy.com/careers",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://deploy.com/terms-of-use",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://deploy.com/privacy",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://deploy.com/cookie-policy",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://deploy.com/ethics",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [
+      {
+        "page_url": "https://deploy.com/contact-us",
+        "action": "",
+        "method": "GET",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      }
+    ],
+    "company_summary": "Deploy's APIs enable developers to integrate open source frontier LLMs and proprietary pre-trained AI models that address coding, reasoning, content understanding, AI detection, IP & publicity detection and more into their applications.",
+    "source_urls": [
+      "https://deploy.com",
+      "https://deploy.com/contact-us",
+      "https://deploy.com/about-us",
+      "https://deploy.com/",
+      "https://deploy.com/pricing",
+      "https://deploy.com/products/open-source-frontier-models",
+      "https://deploy.com/products/vision-language-model",
+      "https://deploy.com/products/ai-generated-content-detection",
+      "https://deploy.com/products/ip-publicity-detection",
+      "https://deploy.com/solutions/auto-ml",
+      "https://deploy.com/enterprise-commitments",
+      "https://deploy.com/careers",
+      "https://deploy.com/terms-of-use",
+      "https://deploy.com/privacy",
+      "https://deploy.com/cookie-policy",
+      "https://deploy.com/ethics"
+    ],
+    "reason": "no_named_contacts",
+    "pages_fetched": 41,
+    "keenable_credits_used": 0,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "materialminder.com",
+    "company_name": "MATERIAL MINDER",
+    "website": "https://materialminder.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [
+      {
+        "address": "support@materialminder.com",
+        "confidence": "highest",
+        "source_url": "https://materialminder.com/ios-app/www/",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": ""
+      }
+    ],
+    "role_emails": [
+      "support@materialminder.com"
+    ],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://materialminder.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://materialminder.com/",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://materialminder.com/ios-app/www/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://materialminder.com/privacy",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://materialminder.com/terms",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Material Minder tracks what's actually on your job site, builds prefab cut sheets, and hands your crew a pull list. Built by an electrical foreman.",
+    "source_urls": [
+      "https://materialminder.com/ios-app/www/",
+      "https://materialminder.com/privacy",
+      "https://materialminder.com/terms"
+    ],
+    "reason": "no_named_contacts",
+    "pages_fetched": 32,
+    "keenable_credits_used": 0,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "mobilebitesai.com",
+    "company_name": "MOBILE BITES AI",
+    "website": "https://mobilebitesai.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [
+      {
+        "address": "support@mobilebitesai.com",
+        "confidence": "highest",
+        "source_url": "https://mobilebitesai.com/help",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "Restaurant name What happened Send Or email us directly at support@mobilebitesai.com . Questions about your food or an order? Please contact the"
+      },
+      {
+        "address": "legal@mobilebitesai.com",
+        "confidence": "high",
+        "source_url": "https://mobilebitesai.com/terms",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "ge are still paid. 20. Contact Questions about these terms: legal@mobilebitesai.com, or through mobilebites.ai. Mobile Bites AI AI phone and on"
+      },
+      {
+        "address": "privacy@mobilebitesai.com",
+        "confidence": "high",
+        "source_url": "https://mobilebitesai.com/privacy",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "request access, correction or deletion of your data, email privacy@mobilebitesai.com from the address on the account, or reply to any message yo"
+      }
+    ],
+    "role_emails": [
+      "legal@mobilebitesai.com",
+      "privacy@mobilebitesai.com",
+      "support@mobilebitesai.com"
+    ],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://mobilebitesai.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mobilebitesai.com/help",
+        "page_type": "support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mobilebitesai.com/",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mobilebitesai.com/pricing",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mobilebitesai.com/guides",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mobilebitesai.com/login",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mobilebitesai.com/signup",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mobilebitesai.com/onboarding",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mobilebitesai.com/terms",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mobilebitesai.com/privacy",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "AI phone ordering for restaurants: answers every call, takes pickup and delivery orders, texts a secure payment link and sends paid orders to your kitchen or POS.",
+    "source_urls": [
+      "https://mobilebitesai.com/help",
+      "https://mobilebitesai.com/terms",
+      "https://mobilebitesai.com/privacy"
+    ],
+    "reason": "no_named_contacts",
+    "pages_fetched": 36,
+    "keenable_credits_used": 0,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "tripletack.com",
+    "company_name": "Aidan Quigley",
+    "website": "https://tripletack.com/",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "identity_domain_mismatch",
+    "pages_fetched": 1
+  },
+  {
+    "company_domain": "veescope.com",
+    "company_name": "Brad Wright",
+    "website": "http://www.veescope.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "identity_domain_mismatch",
+    "pages_fetched": 1
+  },
+  {
+    "company_domain": "veteransconnect.app",
+    "company_name": "Paragon Paragon",
+    "website": "https://www.veteransconnect.app",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "identity_domain_mismatch",
+    "pages_fetched": 1
+  },
+  {
+    "company_domain": "voltorachargediary.online",
+    "company_name": "Hoang Ngoc Van",
+    "website": "https://www.voltorachargediary.online",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "identity_domain_mismatch",
+    "pages_fetched": 1
+  },
+  {
+    "company_domain": "vyrld.com",
+    "company_name": "Jacob Boyles",
+    "website": "https://vyrld.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "identity_domain_mismatch",
+    "pages_fetched": 1
+  },
+  {
+    "company_domain": "watn.sa",
+    "company_name": "INFORMATION SYSTEM OF THINGS LLC",
+    "website": "https://www.watn.sa",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "identity_domain_mismatch",
+    "pages_fetched": 1
+  },
+  {
+    "company_domain": "wccbcharlotte.com",
+    "company_name": "Bahakel Communications Ltd",
+    "website": "http://www.wccbcharlotte.com/",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "identity_domain_mismatch",
+    "pages_fetched": 1
+  },
+  {
+    "company_domain": "wowtrk.com",
+    "company_name": "WOW Media UK Ltd",
+    "website": "https://www.wowtrk.com/affiliate-stats/",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "identity_domain_mismatch",
+    "pages_fetched": 1
+  }
+]
