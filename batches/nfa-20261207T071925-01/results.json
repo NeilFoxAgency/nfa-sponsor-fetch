@@ -1,0 +1,2518 @@
+[
+  {
+    "company_domain": "flarelog.dev",
+    "company_name": "Flarelog",
+    "website": "https://flarelog.dev/",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [
+      {
+        "address": "hello@flarelog.dev",
+        "confidence": "highest",
+        "source_url": "https://flarelog.dev/pricing",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": ""
+      }
+    ],
+    "role_emails": [
+      "hello@flarelog.dev"
+    ],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://flarelog.dev/",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://flarelog.dev/pricing",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://flarelog.dev/blog",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://flarelog.dev/#how-it-works",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://flarelog.dev/login",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://flarelog.dev/for/node",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://flarelog.dev/for/nextjs",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://flarelog.dev/for/vercel",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://flarelog.dev/for/lovable",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://flarelog.dev/for/tanstack-start",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://flarelog.dev/for/hono",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://flarelog.dev/for/cloudflare-workers",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://flarelog.dev/for/durable-objects",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://flarelog.dev/cloudflare-workers-logs-pricing",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://flarelog.dev/vibe-coding/ai-debugging",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://flarelog.dev/cost-calculator",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://flarelog.dev/cloudflare-pricing",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://flarelog.dev/privacy",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://flarelog.dev/terms",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://flarelog.dev/subprocessors",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://flarelog.dev/dpa",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [
+      {
+        "page_url": "https://flarelog.dev/",
+        "action": "",
+        "method": "GET",
+        "fields": [
+          "email",
+          "message"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://flarelog.dev/#how-it-works",
+        "action": "",
+        "method": "GET",
+        "fields": [
+          "email",
+          "message"
+        ],
+        "captcha_protected": false
+      }
+    ],
+    "company_summary": "See which customers cost you more in AI than they pay, from one npm install. No proxy in front of OpenAI or Anthropic, no access to your billing. Prompts stay in your app. Errors and MCP included, on Node.js, Next.js, Cloudflare Workers or the browser. Free plan included.",
+    "source_urls": [
+      "https://flarelog.dev/pricing",
+      "https://flarelog.dev/privacy",
+      "https://flarelog.dev/terms",
+      "https://flarelog.dev/subprocessors",
+      "https://flarelog.dev/dpa"
+    ],
+    "reason": "no_named_contacts",
+    "pages_fetched": 48,
+    "keenable_credits_used": 0,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "mailset.app",
+    "company_name": "Mailset",
+    "website": "https://mailset.app/",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [
+      {
+        "address": "mailset@mailset.app",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Then Mailset",
+        "person_title": "Owner",
+        "source_url": "https://mailset.app/privacy",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "s.silva@mailset.app",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Stewan Silva",
+        "person_title": "Founder",
+        "source_url": "https://mailset.app/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "silva@mailset.app",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Stewan Silva",
+        "person_title": "Founder",
+        "source_url": "https://mailset.app/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "stewan.silva@mailset.app",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Stewan Silva",
+        "person_title": "Founder",
+        "source_url": "https://mailset.app/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "stewan@mailset.app",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Stewan Silva",
+        "person_title": "Founder",
+        "source_url": "https://mailset.app/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "stewan_silva@mailset.app",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Stewan Silva",
+        "person_title": "Founder",
+        "source_url": "https://mailset.app/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "stewans@mailset.app",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Stewan Silva",
+        "person_title": "Founder",
+        "source_url": "https://mailset.app/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "t.mailset@mailset.app",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Then Mailset",
+        "person_title": "Owner",
+        "source_url": "https://mailset.app/privacy",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "then.mailset@mailset.app",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Then Mailset",
+        "person_title": "Owner",
+        "source_url": "https://mailset.app/privacy",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "then@mailset.app",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Then Mailset",
+        "person_title": "Owner",
+        "source_url": "https://mailset.app/privacy",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "then_mailset@mailset.app",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Then Mailset",
+        "person_title": "Owner",
+        "source_url": "https://mailset.app/privacy",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "thenm@mailset.app",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Then Mailset",
+        "person_title": "Owner",
+        "source_url": "https://mailset.app/privacy",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_pages": [
+      {
+        "url": "https://mailset.app/",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mailset.app/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mailset.app/support",
+        "page_type": "support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mailset.app/about",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mailset.app/team",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mailset.app/contact-us",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mailset.app/contactus",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mailset.app/about-us",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mailset.app/our-team",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mailset.app/meet-the-team",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mailset.app/leadership",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mailset.app/founders",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mailset.app/people",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mailset.app/staff",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mailset.app/press",
+        "page_type": "press",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mailset.app/media",
+        "page_type": "press",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mailset.app/help",
+        "page_type": "support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mailset.app/company",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mailset.app/who-we-are",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mailset.app/our-story",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mailset.app/our-mission",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mailset.app/get-in-touch",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mailset.app/reach-us",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mailset.app/enquiries",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mailset.app/impressum",
+        "page_type": "press",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mailset.app/pages/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mailset.app/pages/contact-us",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mailset.app/support/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mailset.app/pricing",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mailset.app/inbox",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mailset.app/signin",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mailset.app/start",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mailset.app/v1/auth/google",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mailset.app/terms",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mailset.app/privacy",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mailset.app/shared-inbox",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mailset.app/ai-email-assistant",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mailset.app/guide/assistants",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mailset.app/docs/sdk/typescript",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mailset.app/docs/sdk/python",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mailset.app/docs/sdk/go",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mailset.app/docs/sdk/ruby",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mailset.app/docs/sdk/php",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mailset.app/docs/sdk/java",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mailset.app/docs/sdk/rust",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mailset.app/docs/cli",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mailset.app/docs/cli/agents",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mailset.app/guide",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mailset.app/docs/mcp",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mailset.app/terms#offer",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Your team\u2019s email and your product\u2019s email in one inbox, on your own domain. Block noise, share support@, trace lost codes, and official SDKs in 7 languages.",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 52,
+    "keenable_credits_used": 5,
+    "keenable_pages_checked": 3
+  },
+  {
+    "company_domain": "myaulyo.com",
+    "company_name": "Myaulyo",
+    "website": "https://myaulyo.com/",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [
+      {
+        "address": "contact@myaulyo.com",
+        "confidence": "highest",
+        "source_url": "https://myaulyo.com/",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "nstaller. MYAULYO \u00a9 2026 MYAULYO \u00b7 Ton coach de r\u00e9vision contact@myaulyo.com \u00b7 support@myaulyo.com MYAULYO sur TikTok \u00b7 MYAULYO sur"
+      },
+      {
+        "address": "support@myaulyo.com",
+        "confidence": "highest",
+        "source_url": "https://myaulyo.com/",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "6 MYAULYO \u00b7 Ton coach de r\u00e9vision contact@myaulyo.com \u00b7 support@myaulyo.com MYAULYO sur TikTok \u00b7 MYAULYO sur Instagram Conseils de"
+      }
+    ],
+    "role_emails": [
+      "contact@myaulyo.com",
+      "support@myaulyo.com"
+    ],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://myaulyo.com/",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://myaulyo.com/subject-management",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://myaulyo.com/presse",
+        "page_type": "press",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://myaulyo.com/login",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://myaulyo.com/register",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://myaulyo.com/course/demo-geographie/cycle-eau",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://myaulyo.com/faq",
+        "page_type": "support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://myaulyo.com/legal/mentions-legales",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://myaulyo.com/legal/cgu",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://myaulyo.com/legal/cgv",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://myaulyo.com/legal/remboursement",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://myaulyo.com/legal/confidentialite",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://myaulyo.com/legal/cookies",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://myaulyo.com/en",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://myaulyo.com/es",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://myaulyo.com/pt",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://myaulyo.com/ar",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "D\u00e9pose ton cours (PDF, Word, PowerPoint) : MYAULYO cr\u00e9e ta fiche de r\u00e9vision, des QCM corrig\u00e9s, des flashcards et ton planning. Forfait D\u00e9couverte pour commencer.",
+    "source_urls": [
+      "https://myaulyo.com/",
+      "https://myaulyo.com/presse",
+      "https://myaulyo.com/legal/mentions-legales",
+      "https://myaulyo.com/legal/cgu",
+      "https://myaulyo.com/legal/cgv",
+      "https://myaulyo.com/legal/remboursement",
+      "https://myaulyo.com/legal/confidentialite",
+      "https://myaulyo.com/legal/cookies",
+      "https://myaulyo.com/en",
+      "https://myaulyo.com/es",
+      "https://myaulyo.com/pt",
+      "https://myaulyo.com/ar"
+    ],
+    "reason": "no_named_contacts",
+    "pages_fetched": 44,
+    "keenable_credits_used": 0,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "papermint.studio",
+    "company_name": "Mezzo",
+    "website": "https://papermint.studio/mezzo",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "identity_domain_mismatch",
+    "pages_fetched": 1
+  },
+  {
+    "company_domain": "porticoplanner.com",
+    "company_name": "Portico Planner",
+    "website": "https://porticoplanner.com/",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [
+      {
+        "address": "support@porticoplanner.com",
+        "confidence": "highest",
+        "source_url": "https://porticoplanner.com/",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": ""
+      }
+    ],
+    "role_emails": [
+      "support@porticoplanner.com"
+    ],
+    "email_candidates": [
+      {
+        "address": "a.store@porticoplanner.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "App Store",
+        "person_title": "Founder",
+        "source_url": "https://porticoplanner.com/terms",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "app.store@porticoplanner.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "App Store",
+        "person_title": "Founder",
+        "source_url": "https://porticoplanner.com/terms",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "app@porticoplanner.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "App Store",
+        "person_title": "Founder",
+        "source_url": "https://porticoplanner.com/terms",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "app_store@porticoplanner.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "App Store",
+        "person_title": "Founder",
+        "source_url": "https://porticoplanner.com/terms",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "apps@porticoplanner.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "App Store",
+        "person_title": "Founder",
+        "source_url": "https://porticoplanner.com/terms",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "store@porticoplanner.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "App Store",
+        "person_title": "Founder",
+        "source_url": "https://porticoplanner.com/terms",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_pages": [
+      {
+        "url": "https://porticoplanner.com/",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://porticoplanner.com/compare",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://porticoplanner.com/privacy",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://porticoplanner.com/terms",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Open Portico Planner in the morning and your whole day is on one page: Google, iCloud and Outlook calendars, what\u2019s due, a note ready for each event, and a daily log. Plain Markdown notes, no AI.",
+    "source_urls": [
+      "https://porticoplanner.com/",
+      "https://porticoplanner.com/compare",
+      "https://porticoplanner.com/privacy",
+      "https://porticoplanner.com/terms"
+    ],
+    "reason": "no_named_contacts",
+    "pages_fetched": 31,
+    "keenable_credits_used": 0,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "savedthat.app",
+    "company_name": "Savedthat",
+    "website": "https://savedthat.app/",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [
+      {
+        "address": "hello@savedthat.app",
+        "confidence": "highest",
+        "source_url": "https://savedthat.app/support",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "at website and the iOS and Android apps. Contact us Email hello@savedthat.app . A person reads every message, and we usually reply within"
+      },
+      {
+        "address": "support@savedthat.app",
+        "confidence": "highest",
+        "source_url": "https://savedthat.app/about",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "For general inquiries: hello@savedthat.app For support: support@savedthat.app SavedThat English Product Pricing Use cases Compare Channel"
+      }
+    ],
+    "role_emails": [
+      "hello@savedthat.app",
+      "support@savedthat.app"
+    ],
+    "email_candidates": [
+      {
+        "address": "a.polev@savedthat.app",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Alexey Polev",
+        "person_title": "Founder",
+        "source_url": "https://savedthat.app/faq",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "alexey.polev@savedthat.app",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Alexey Polev",
+        "person_title": "Founder",
+        "source_url": "https://savedthat.app/faq",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "alexey@savedthat.app",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Alexey Polev",
+        "person_title": "Founder",
+        "source_url": "https://savedthat.app/faq",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "alexey_polev@savedthat.app",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Alexey Polev",
+        "person_title": "Founder",
+        "source_url": "https://savedthat.app/faq",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "alexeyp@savedthat.app",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Alexey Polev",
+        "person_title": "Founder",
+        "source_url": "https://savedthat.app/faq",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "g.policy@savedthat.app",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Google Privacy Policy",
+        "person_title": "Owner",
+        "source_url": "https://savedthat.app/privacy",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "google.policy@savedthat.app",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Google Privacy Policy",
+        "person_title": "Owner",
+        "source_url": "https://savedthat.app/privacy",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "google@savedthat.app",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Google Privacy Policy",
+        "person_title": "Owner",
+        "source_url": "https://savedthat.app/privacy",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "google_policy@savedthat.app",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Google Privacy Policy",
+        "person_title": "Owner",
+        "source_url": "https://savedthat.app/privacy",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "googlep@savedthat.app",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Google Privacy Policy",
+        "person_title": "Owner",
+        "source_url": "https://savedthat.app/privacy",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "life@savedthat.app",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Your Life",
+        "person_title": "Ceo",
+        "source_url": "https://savedthat.app/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "polev@savedthat.app",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Alexey Polev",
+        "person_title": "Founder",
+        "source_url": "https://savedthat.app/faq",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "policy@savedthat.app",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Google Privacy Policy",
+        "person_title": "Owner",
+        "source_url": "https://savedthat.app/privacy",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "y.life@savedthat.app",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Your Life",
+        "person_title": "Ceo",
+        "source_url": "https://savedthat.app/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "your.life@savedthat.app",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Your Life",
+        "person_title": "Ceo",
+        "source_url": "https://savedthat.app/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "your@savedthat.app",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Your Life",
+        "person_title": "Ceo",
+        "source_url": "https://savedthat.app/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "your_life@savedthat.app",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Your Life",
+        "person_title": "Ceo",
+        "source_url": "https://savedthat.app/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "yourl@savedthat.app",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Your Life",
+        "person_title": "Ceo",
+        "source_url": "https://savedthat.app/",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_pages": [
+      {
+        "url": "https://savedthat.app/",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://savedthat.app/support",
+        "page_type": "support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://savedthat.app/about",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://savedthat.app/pricing",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://savedthat.app/login",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://savedthat.app/start?intent=save",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://savedthat.app/share/instagram/Ddz2B8PMRyn?t=37&q=U28gc2V0IHlvdXIgdHJpYWwgdG8gMTQgZGF5cy4",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://savedthat.app/connect/claude",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://savedthat.app/connect/chatgpt",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://savedthat.app/mcp#cursor",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://savedthat.app/mcp#connect",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://savedthat.app/share/instagram/DYGRu5wAblY?t=15&q=U28geW91ciBnb2FsIGFzIGFuIGFkdmVydGlzZXIgc2hvdWxkIGJlIHJlYWxseSBzaW1wbGUuIE1ha2UgYWRzIHRoYXQgZG9uJ3QgZmVlbCBsaWtlIGFkcy4",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://savedthat.app/share/instagram/DW7bnb9jYWE?q=SGVyZSBhcmUgdGhyZWUgdGhpbmdzIHRoYXQgZ290IHVzIHJlamVjdGVkIGluIG91ciBpbml0aWFsIHJldmlldyB3aGVuIHdlIHRyaWVkIHRvIHNlbmQgb3VyIGFwcCB0byB0aGUgQXBwIFN0b3JlLg",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://savedthat.app/faq",
+        "page_type": "support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://savedthat.app/faq#faq",
+        "page_type": "support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://savedthat.app/for",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://savedthat.app/compare",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://savedthat.app/creators",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://savedthat.app/mcp",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://savedthat.app/blog",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://savedthat.app/privacy",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://savedthat.app/terms",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://savedthat.app/refund",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://savedthat.app/refund#cancel-withdraw",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://savedthat.app/dmca",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "SavedThat keeps the videos you save from Instagram Reels, TikTok and YouTube in one library, lets you search them by what was said and jumps to that second.",
+    "source_urls": [
+      "https://savedthat.app/",
+      "https://savedthat.app/support",
+      "https://savedthat.app/about",
+      "https://savedthat.app/privacy",
+      "https://savedthat.app/terms",
+      "https://savedthat.app/refund",
+      "https://savedthat.app/refund#cancel-withdraw",
+      "https://savedthat.app/dmca"
+    ],
+    "reason": "no_named_contacts",
+    "pages_fetched": 50,
+    "keenable_credits_used": 0,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "taskevals.com",
+    "company_name": "Taskevals",
+    "website": "https://taskevals.com/",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [
+      {
+        "address": "hello@taskevals.com",
+        "confidence": "highest",
+        "source_url": "https://taskevals.com/help",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "p\" } } } Need a hand? Reach out anytime at hello@taskevals.com or browse the open-source codebase on GitHub ."
+      }
+    ],
+    "role_emails": [
+      "hello@taskevals.com"
+    ],
+    "email_candidates": [
+      {
+        "address": "baseline@taskevals.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Health Risk Baseline",
+        "person_title": "Ceo",
+        "source_url": "https://taskevals.com/share/090f99c4bb7ececbe19a507fb8ff23316ddb798d41e8f055729ccdbb23bf928e",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "c.development@taskevals.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Corporate Development",
+        "person_title": "Ceo",
+        "source_url": "https://taskevals.com/share/090f99c4bb7ececbe19a507fb8ff23316ddb798d41e8f055729ccdbb23bf928e",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "corporate.development@taskevals.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Corporate Development",
+        "person_title": "Ceo",
+        "source_url": "https://taskevals.com/share/090f99c4bb7ececbe19a507fb8ff23316ddb798d41e8f055729ccdbb23bf928e",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "corporate@taskevals.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Corporate Development",
+        "person_title": "Ceo",
+        "source_url": "https://taskevals.com/share/090f99c4bb7ececbe19a507fb8ff23316ddb798d41e8f055729ccdbb23bf928e",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "corporate_development@taskevals.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Corporate Development",
+        "person_title": "Ceo",
+        "source_url": "https://taskevals.com/share/090f99c4bb7ececbe19a507fb8ff23316ddb798d41e8f055729ccdbb23bf928e",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "corporated@taskevals.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Corporate Development",
+        "person_title": "Ceo",
+        "source_url": "https://taskevals.com/share/090f99c4bb7ececbe19a507fb8ff23316ddb798d41e8f055729ccdbb23bf928e",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "country@taskevals.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Saudi Country",
+        "person_title": "President",
+        "source_url": "https://taskevals.com/share/090f99c4bb7ececbe19a507fb8ff23316ddb798d41e8f055729ccdbb23bf928e",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "deputy@taskevals.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Saudi Deputy",
+        "person_title": "Ceo",
+        "source_url": "https://taskevals.com/share/090f99c4bb7ececbe19a507fb8ff23316ddb798d41e8f055729ccdbb23bf928e",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "development@taskevals.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Corporate Development",
+        "person_title": "Ceo",
+        "source_url": "https://taskevals.com/share/090f99c4bb7ececbe19a507fb8ff23316ddb798d41e8f055729ccdbb23bf928e",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "g.sheets@taskevals.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Google Sheets",
+        "person_title": "Owner",
+        "source_url": "https://taskevals.com/share/654a7bf84aa13b321bd59479aaf2a9d5376d7618d69f7e07a77bbab2bc34109e",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "google.sheets@taskevals.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Google Sheets",
+        "person_title": "Owner",
+        "source_url": "https://taskevals.com/share/654a7bf84aa13b321bd59479aaf2a9d5376d7618d69f7e07a77bbab2bc34109e",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "google@taskevals.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Google Sheets",
+        "person_title": "Owner",
+        "source_url": "https://taskevals.com/share/654a7bf84aa13b321bd59479aaf2a9d5376d7618d69f7e07a77bbab2bc34109e",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "google_sheets@taskevals.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Google Sheets",
+        "person_title": "Owner",
+        "source_url": "https://taskevals.com/share/654a7bf84aa13b321bd59479aaf2a9d5376d7618d69f7e07a77bbab2bc34109e",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "googles@taskevals.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Google Sheets",
+        "person_title": "Owner",
+        "source_url": "https://taskevals.com/share/654a7bf84aa13b321bd59479aaf2a9d5376d7618d69f7e07a77bbab2bc34109e",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "h.baseline@taskevals.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Health Risk Baseline",
+        "person_title": "Ceo",
+        "source_url": "https://taskevals.com/share/090f99c4bb7ececbe19a507fb8ff23316ddb798d41e8f055729ccdbb23bf928e",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "health.baseline@taskevals.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Health Risk Baseline",
+        "person_title": "Ceo",
+        "source_url": "https://taskevals.com/share/090f99c4bb7ececbe19a507fb8ff23316ddb798d41e8f055729ccdbb23bf928e",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "health@taskevals.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Health Risk Baseline",
+        "person_title": "Ceo",
+        "source_url": "https://taskevals.com/share/090f99c4bb7ececbe19a507fb8ff23316ddb798d41e8f055729ccdbb23bf928e",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "health_baseline@taskevals.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Health Risk Baseline",
+        "person_title": "Ceo",
+        "source_url": "https://taskevals.com/share/090f99c4bb7ececbe19a507fb8ff23316ddb798d41e8f055729ccdbb23bf928e",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "healthb@taskevals.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Health Risk Baseline",
+        "person_title": "Ceo",
+        "source_url": "https://taskevals.com/share/090f99c4bb7ececbe19a507fb8ff23316ddb798d41e8f055729ccdbb23bf928e",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "medical@taskevals.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Remote Site Medical",
+        "person_title": "Owner",
+        "source_url": "https://taskevals.com/share/090f99c4bb7ececbe19a507fb8ff23316ddb798d41e8f055729ccdbb23bf928e",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "n.saudi@taskevals.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Need Saudi",
+        "person_title": "Business Development",
+        "source_url": "https://taskevals.com/share/090f99c4bb7ececbe19a507fb8ff23316ddb798d41e8f055729ccdbb23bf928e",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "need.saudi@taskevals.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Need Saudi",
+        "person_title": "Business Development",
+        "source_url": "https://taskevals.com/share/090f99c4bb7ececbe19a507fb8ff23316ddb798d41e8f055729ccdbb23bf928e",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "need@taskevals.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Need Saudi",
+        "person_title": "Business Development",
+        "source_url": "https://taskevals.com/share/090f99c4bb7ececbe19a507fb8ff23316ddb798d41e8f055729ccdbb23bf928e",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "need_saudi@taskevals.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Need Saudi",
+        "person_title": "Business Development",
+        "source_url": "https://taskevals.com/share/090f99c4bb7ececbe19a507fb8ff23316ddb798d41e8f055729ccdbb23bf928e",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "needs@taskevals.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Need Saudi",
+        "person_title": "Business Development",
+        "source_url": "https://taskevals.com/share/090f99c4bb7ececbe19a507fb8ff23316ddb798d41e8f055729ccdbb23bf928e",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "p.saudi@taskevals.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Prominent Saudi",
+        "person_title": "Ceo",
+        "source_url": "https://taskevals.com/share/090f99c4bb7ececbe19a507fb8ff23316ddb798d41e8f055729ccdbb23bf928e",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "prominent.saudi@taskevals.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Prominent Saudi",
+        "person_title": "Ceo",
+        "source_url": "https://taskevals.com/share/090f99c4bb7ececbe19a507fb8ff23316ddb798d41e8f055729ccdbb23bf928e",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "prominent@taskevals.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Prominent Saudi",
+        "person_title": "Ceo",
+        "source_url": "https://taskevals.com/share/090f99c4bb7ececbe19a507fb8ff23316ddb798d41e8f055729ccdbb23bf928e",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "prominent_saudi@taskevals.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Prominent Saudi",
+        "person_title": "Ceo",
+        "source_url": "https://taskevals.com/share/090f99c4bb7ececbe19a507fb8ff23316ddb798d41e8f055729ccdbb23bf928e",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "prominents@taskevals.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Prominent Saudi",
+        "person_title": "Ceo",
+        "source_url": "https://taskevals.com/share/090f99c4bb7ececbe19a507fb8ff23316ddb798d41e8f055729ccdbb23bf928e",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "r.medical@taskevals.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Remote Site Medical",
+        "person_title": "Owner",
+        "source_url": "https://taskevals.com/share/090f99c4bb7ececbe19a507fb8ff23316ddb798d41e8f055729ccdbb23bf928e",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "r.saudi@taskevals.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Recruit Saudi",
+        "person_title": "Ceo",
+        "source_url": "https://taskevals.com/share/090f99c4bb7ececbe19a507fb8ff23316ddb798d41e8f055729ccdbb23bf928e",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "recruit.saudi@taskevals.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Recruit Saudi",
+        "person_title": "Ceo",
+        "source_url": "https://taskevals.com/share/090f99c4bb7ececbe19a507fb8ff23316ddb798d41e8f055729ccdbb23bf928e",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "recruit@taskevals.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Recruit Saudi",
+        "person_title": "Ceo",
+        "source_url": "https://taskevals.com/share/090f99c4bb7ececbe19a507fb8ff23316ddb798d41e8f055729ccdbb23bf928e",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "recruit_saudi@taskevals.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Recruit Saudi",
+        "person_title": "Ceo",
+        "source_url": "https://taskevals.com/share/090f99c4bb7ececbe19a507fb8ff23316ddb798d41e8f055729ccdbb23bf928e",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "recruits@taskevals.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Recruit Saudi",
+        "person_title": "Ceo",
+        "source_url": "https://taskevals.com/share/090f99c4bb7ececbe19a507fb8ff23316ddb798d41e8f055729ccdbb23bf928e",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "remote.medical@taskevals.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Remote Site Medical",
+        "person_title": "Owner",
+        "source_url": "https://taskevals.com/share/090f99c4bb7ececbe19a507fb8ff23316ddb798d41e8f055729ccdbb23bf928e",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "remote@taskevals.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Remote Site Medical",
+        "person_title": "Owner",
+        "source_url": "https://taskevals.com/share/090f99c4bb7ececbe19a507fb8ff23316ddb798d41e8f055729ccdbb23bf928e",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "remote_medical@taskevals.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Remote Site Medical",
+        "person_title": "Owner",
+        "source_url": "https://taskevals.com/share/090f99c4bb7ececbe19a507fb8ff23316ddb798d41e8f055729ccdbb23bf928e",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "remotem@taskevals.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Remote Site Medical",
+        "person_title": "Owner",
+        "source_url": "https://taskevals.com/share/090f99c4bb7ececbe19a507fb8ff23316ddb798d41e8f055729ccdbb23bf928e",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "s.country@taskevals.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Saudi Country",
+        "person_title": "President",
+        "source_url": "https://taskevals.com/share/090f99c4bb7ececbe19a507fb8ff23316ddb798d41e8f055729ccdbb23bf928e",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "s.deputy@taskevals.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Saudi Deputy",
+        "person_title": "Ceo",
+        "source_url": "https://taskevals.com/share/090f99c4bb7ececbe19a507fb8ff23316ddb798d41e8f055729ccdbb23bf928e",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "saudi.country@taskevals.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Saudi Country",
+        "person_title": "President",
+        "source_url": "https://taskevals.com/share/090f99c4bb7ececbe19a507fb8ff23316ddb798d41e8f055729ccdbb23bf928e",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "saudi.deputy@taskevals.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Saudi Deputy",
+        "person_title": "Ceo",
+        "source_url": "https://taskevals.com/share/090f99c4bb7ececbe19a507fb8ff23316ddb798d41e8f055729ccdbb23bf928e",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "saudi@taskevals.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Recruit Saudi",
+        "person_title": "Ceo",
+        "source_url": "https://taskevals.com/share/090f99c4bb7ececbe19a507fb8ff23316ddb798d41e8f055729ccdbb23bf928e",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "saudi_country@taskevals.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Saudi Country",
+        "person_title": "President",
+        "source_url": "https://taskevals.com/share/090f99c4bb7ececbe19a507fb8ff23316ddb798d41e8f055729ccdbb23bf928e",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "saudi_deputy@taskevals.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Saudi Deputy",
+        "person_title": "Ceo",
+        "source_url": "https://taskevals.com/share/090f99c4bb7ececbe19a507fb8ff23316ddb798d41e8f055729ccdbb23bf928e",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "saudic@taskevals.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Saudi Country",
+        "person_title": "President",
+        "source_url": "https://taskevals.com/share/090f99c4bb7ececbe19a507fb8ff23316ddb798d41e8f055729ccdbb23bf928e",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "saudid@taskevals.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Saudi Deputy",
+        "person_title": "Ceo",
+        "source_url": "https://taskevals.com/share/090f99c4bb7ececbe19a507fb8ff23316ddb798d41e8f055729ccdbb23bf928e",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "sheets@taskevals.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Google Sheets",
+        "person_title": "Owner",
+        "source_url": "https://taskevals.com/share/654a7bf84aa13b321bd59479aaf2a9d5376d7618d69f7e07a77bbab2bc34109e",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_pages": [
+      {
+        "url": "https://taskevals.com/",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://taskevals.com/help",
+        "page_type": "support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://taskevals.com/explore",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://taskevals.com/tasks/new",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://taskevals.com/login",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://taskevals.com/share/090f99c4bb7ececbe19a507fb8ff23316ddb798d41e8f055729ccdbb23bf928e",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://taskevals.com/share/b4de8559dbb64539a21ea2dff5ed8c1b56934567b124781badd5aa71460864f5",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://taskevals.com/share/fc6ced60a02fbe88c5dfeb921f26fd6558056fa2c468c7c6932383109f868ee0",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://taskevals.com/share/e07e3a558a021acca1ef1c313a43af33723f253e3703e25c2d0f03cf70411056",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://taskevals.com/share/c1f2874e8ed7994a9f9d862d9748df8a87c727c8af30a82a2e0eb91d7f795630",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://taskevals.com/share/12431090451d6c61dc8babcfdca644579d3573fef053af610c033c794dce3d07",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://taskevals.com/share/f5243ee3cafb6fff2c68b95151587a8c93b9e1d756e29d568eb5722091808ff7",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://taskevals.com/share/24b9efbda2aca0114e51b22cff9fe49d227615ee2e6893d195fe825168a84046",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://taskevals.com/share/2130613fe5fc2384a0578b10dc5b6a448b5771b96f7525fcafbb25a736f6ac03",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://taskevals.com/share/654a7bf84aa13b321bd59479aaf2a9d5376d7618d69f7e07a77bbab2bc34109e",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://taskevals.com/share/2e975f1cc9a3e69bc3cd52a3a8a1023166132cf5aa598dde1fefcda58f196f47",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://taskevals.com/share/2de77c5842b2636c238121f56c8b2bc8ad78dd87b609e3af0e3b904bc56493b5",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://taskevals.com/share/2af6d874f95a4dce56032495d920c0a4e6e4f4a66ba608645c2480c3315458c6",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://taskevals.com/share/de9c9dc467685c70062b1acb09cdfdf9ea32826da67bf9d4d55618ef7e789bb4",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://taskevals.com/share/6df079535a36fbf881c49d903d8eeee54e99a20dc379a3fc21b58ceb7d267eaa",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://taskevals.com/share/1577e575e1385e9750d4da9130371b20c1dcf8238e90e28749b2226da12e14ad",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://taskevals.com/share/73342bce9ba38f589764dd4c84a10f1181f8992938128b9e53b0ff477b05a00c",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://taskevals.com/share/813264b41a2ba3b7ff0310a93f8980365b59d5621ad3f9f12b53ad1ebfb80e01",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://taskevals.com/share/5eaa1c431238e2d09a2b5eb68f3ed3a5e65d0ef3467c3e063fab829e1eb6188f",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://taskevals.com/share/daacd378ca36909d92507cca7b45bfaa12ca2539fa77cd50599f45323d67620d",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://taskevals.com/share/d75df78e6fabae4682990dd3add94d8d1f7658e44c15fc1c2c69193e81286c5c",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://taskevals.com/share/4700dde99a96c8638509ff1ac842d8a0d36fc755422fa918edebbe1984d4c871",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://taskevals.com/share/1de20d27208a481f12493c8606395130dfd3a73a6f20517c2ed90ea4426d277a",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://taskevals.com/share/47d21f7b8d80a9566b051e31293250a5a06e31050fbca6f4f8de085e6347b57c",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://taskevals.com/terms",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://taskevals.com/privacy",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Compare AI models on real one-shot tasks side by side. Bring your own FreeRouter API key to test static HTML, Markdown reports, and live E2B sandbox apps.",
+    "source_urls": [
+      "https://taskevals.com/",
+      "https://taskevals.com/help",
+      "https://taskevals.com/terms",
+      "https://taskevals.com/privacy"
+    ],
+    "reason": "no_named_contacts",
+    "pages_fetched": 57,
+    "keenable_credits_used": 0,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "theabidingroom.com",
+    "company_name": "THE ABIDING ROOM",
+    "website": "https://theabidingroom.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://theabidingroom.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Helping Christians to glorify God by surrendering to His will, abiding in Jesus, thus being filled with and led by the Holy Spirit.",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 29,
+    "keenable_credits_used": 3,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "theaiagent.pro",
+    "company_name": "Theaiagent",
+    "website": "https://theaiagent.pro/",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [
+      {
+        "address": "hello@theaiagent.pro",
+        "confidence": "highest",
+        "source_url": "https://theaiagent.pro/",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "AI ROI calculator Membership Join the community Pro pricing hello@theaiagent.pro The information on this website is created in part with the"
+      }
+    ],
+    "role_emails": [
+      "hello@theaiagent.pro"
+    ],
+    "email_candidates": [
+      {
+        "address": "a.theaiagent@theaiagent.pro",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Arend from TheAiAgent",
+        "person_title": null,
+        "source_url": "https://theaiagent.pro/blog/build-an-ai-powered-insurance-newsletter",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "arend.theaiagent@theaiagent.pro",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Arend from TheAiAgent",
+        "person_title": null,
+        "source_url": "https://theaiagent.pro/blog/build-an-ai-powered-insurance-newsletter",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "arend@theaiagent.pro",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Arend from TheAiAgent",
+        "person_title": null,
+        "source_url": "https://theaiagent.pro/blog/build-an-ai-powered-insurance-newsletter",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "arend_theaiagent@theaiagent.pro",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Arend from TheAiAgent",
+        "person_title": null,
+        "source_url": "https://theaiagent.pro/blog/build-an-ai-powered-insurance-newsletter",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "arendt@theaiagent.pro",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Arend from TheAiAgent",
+        "person_title": null,
+        "source_url": "https://theaiagent.pro/blog/build-an-ai-powered-insurance-newsletter",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "theaiagent@theaiagent.pro",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Arend from TheAiAgent",
+        "person_title": null,
+        "source_url": "https://theaiagent.pro/blog/build-an-ai-powered-insurance-newsletter",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_pages": [
+      {
+        "url": "https://theaiagent.pro/",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://theaiagent.pro/about",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://theaiagent.pro/playbook",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://theaiagent.pro/roi-calculator",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://theaiagent.pro/blog",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://theaiagent.pro/auth",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://theaiagent.pro/join",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://theaiagent.pro/tools/carrier-finder",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://theaiagent.pro/blog/build-an-ai-powered-insurance-newsletter",
+        "page_type": "press",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://theaiagent.pro/blog/ai-for-small-commercial-insurance-sales-playbook",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://theaiagent.pro/blog/ai-client-communication-templates-insurance",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://theaiagent.pro/blog/reduce-e-o-exposure-with-ai-documentation",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://theaiagent.pro/checkout?plan=monthly",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://theaiagent.pro/privacy",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://theaiagent.pro/terms",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://theaiagent.pro/cookies",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "19 AI tools + 300+ prompts and workflows built for licensed insurance producers in P&C, life, commercial and E&O. Copy, paste, ship \u2014 no calls, no meetings.",
+    "source_urls": [
+      "https://theaiagent.pro/",
+      "https://theaiagent.pro/about",
+      "https://theaiagent.pro/playbook",
+      "https://theaiagent.pro/roi-calculator",
+      "https://theaiagent.pro/blog",
+      "https://theaiagent.pro/auth",
+      "https://theaiagent.pro/join",
+      "https://theaiagent.pro/tools/carrier-finder",
+      "https://theaiagent.pro/blog/build-an-ai-powered-insurance-newsletter",
+      "https://theaiagent.pro/blog/ai-for-small-commercial-insurance-sales-playbook",
+      "https://theaiagent.pro/blog/ai-client-communication-templates-insurance",
+      "https://theaiagent.pro/blog/reduce-e-o-exposure-with-ai-documentation",
+      "https://theaiagent.pro/checkout?plan=monthly",
+      "https://theaiagent.pro/privacy",
+      "https://theaiagent.pro/terms",
+      "https://theaiagent.pro/cookies"
+    ],
+    "reason": "no_named_contacts",
+    "pages_fetched": 42,
+    "keenable_credits_used": 0,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "thinkacademy.com",
+    "company_name": "THINK ACADEMY",
+    "website": "https://thinkacademy.com",
+    "status": "error",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "http_202",
+    "pages_fetched": 2
+  },
+  {
+    "company_domain": "wannawealth.com",
+    "company_name": "WANNAWEALTH?",
+    "website": "https://wannawealth.com",
+    "status": "error",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "challenge_page",
+    "pages_fetched": 2
+  },
+  {
+    "company_domain": "weekslice.com",
+    "company_name": "WEEKSLICE",
+    "website": "https://weekslice.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://weekslice.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://weekslice.com/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://weekslice.com/support",
+        "page_type": "support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://weekslice.com/about",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://weekslice.com/team",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://weekslice.com/contact-us",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://weekslice.com/contactus",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://weekslice.com/about-us",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://weekslice.com/our-team",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://weekslice.com/meet-the-team",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://weekslice.com/leadership",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://weekslice.com/founders",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://weekslice.com/people",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://weekslice.com/staff",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://weekslice.com/press",
+        "page_type": "press",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://weekslice.com/media",
+        "page_type": "press",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://weekslice.com/help",
+        "page_type": "support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://weekslice.com/company",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://weekslice.com/who-we-are",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://weekslice.com/our-story",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://weekslice.com/our-mission",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://weekslice.com/get-in-touch",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://weekslice.com/reach-us",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://weekslice.com/enquiries",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://weekslice.com/impressum",
+        "page_type": "press",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://weekslice.com/pages/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://weekslice.com/pages/contact-us",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://weekslice.com/support/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://weekslice.com/weekslice/support/",
+        "page_type": "support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://weekslice.com/#contact",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://weekslice.com/",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://weekslice.com/weekslice/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://weekslice.com/weekslice/privacy/",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://weekslice.com/weekslice/terms/",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://weekslice.com/privacy/",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "WeekSlice is a calm weekly planner for iPhone and iPad: tasks, meals, chores and reminders in one place. No account, no ads, no tracking. Coming soon.",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 37,
+    "keenable_credits_used": 2,
+    "keenable_pages_checked": 0
+  }
+]
