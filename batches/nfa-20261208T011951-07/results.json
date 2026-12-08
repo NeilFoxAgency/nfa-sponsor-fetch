@@ -1,0 +1,607 @@
+[
+  {
+    "company_domain": "epam.com",
+    "company_name": "epam.com",
+    "website": "https://epam.com",
+    "status": "error",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "http_403",
+    "pages_fetched": 2
+  },
+  {
+    "company_domain": "pureceylon.co",
+    "company_name": "PURE CEYLON",
+    "website": "https://pureceylon.co",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [
+      {
+        "address": "contact@pureceylon.co",
+        "confidence": "highest",
+        "source_url": "https://pureceylon.co/pages/politicas-de-privacidad",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": ""
+      },
+      {
+        "address": "soporte@pureceylon.co",
+        "confidence": "highest",
+        "source_url": "https://pureceylon.co/pages/politicas-de-privacidad",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": ". Para obtener ayuda: responde HELP, o cont\u00e1ctanos en soporte@pureceylon.co . No vendemos ni compartimos tu n\u00famero de tel\u00e9fono m\u00f3vi"
+      }
+    ],
+    "role_emails": [
+      "contact@pureceylon.co",
+      "soporte@pureceylon.co"
+    ],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://pureceylon.co",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://pureceylon.co/pages/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://pureceylon.co/",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://pureceylon.co/products/controla-tu-azucar-canela-de-ceilan-concentrada-12-1-con-aceite-mct",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://pureceylon.co/apps/parcelpanel",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://pureceylon.co/pages/blog-de-pureceylon",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://pureceylon.co/a/loop_subscriptions/get-subscription-link",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://pureceylon.co/cart",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://pureceylon.co/pages/politicas-de-privacidad",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://pureceylon.co/pages/terminos-y-condiciones-de-servicio",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://pureceylon.co/pages/politica-de-reembolsos-y-devoluciones",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://pureceylon.co/pages/politica-de-envios",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://pureceylon.co/products/controla-tu-azucar-canela-de-ceilan-concentrada-12-1-con-aceite-bundle",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [
+      {
+        "page_url": "https://pureceylon.co/pages/contact",
+        "action": "/contact#ContactForm-AU0tyWERvL2loQ0ZNN__contact_form_UwiCkQ",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      }
+    ],
+    "company_summary": "Pure Ceylon",
+    "source_urls": [
+      "https://pureceylon.co",
+      "https://pureceylon.co/pages/contact",
+      "https://pureceylon.co/",
+      "https://pureceylon.co/products/controla-tu-azucar-canela-de-ceilan-concentrada-12-1-con-aceite-mct",
+      "https://pureceylon.co/apps/parcelpanel",
+      "https://pureceylon.co/pages/blog-de-pureceylon",
+      "https://pureceylon.co/a/loop_subscriptions/get-subscription-link",
+      "https://pureceylon.co/cart",
+      "https://pureceylon.co/pages/politicas-de-privacidad",
+      "https://pureceylon.co/pages/terminos-y-condiciones-de-servicio",
+      "https://pureceylon.co/pages/politica-de-reembolsos-y-devoluciones",
+      "https://pureceylon.co/pages/politica-de-envios",
+      "https://pureceylon.co/products/controla-tu-azucar-canela-de-ceilan-concentrada-12-1-con-aceite-bundle"
+    ],
+    "reason": "no_named_contacts",
+    "pages_fetched": 39,
+    "keenable_credits_used": 0,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "text2feast.com",
+    "company_name": "TEXT2FEAST",
+    "website": "https://text2feast.com",
+    "status": "found",
+    "contacts": [
+      {
+        "name": "Dominic Easton",
+        "title": "Co-Founder",
+        "email": "dominic@text2feast.com",
+        "source_url": "https://text2feast.com"
+      },
+      {
+        "name": "Frankie Nordelus",
+        "title": "Co-Founder",
+        "email": "frankie@text2feast.com",
+        "source_url": "https://text2feast.com"
+      }
+    ],
+    "people": [
+      {
+        "name": "Dominic Easton",
+        "title": "Co-Founder",
+        "email": "dominic@text2feast.com",
+        "source_url": "https://text2feast.com"
+      },
+      {
+        "name": "Frankie Nordelus",
+        "title": "Co-Founder",
+        "email": "frankie@text2feast.com",
+        "source_url": "https://text2feast.com"
+      }
+    ],
+    "emails": [
+      {
+        "address": "dominic@text2feast.com",
+        "confidence": "high",
+        "source_url": "https://text2feast.com",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "uption. Dominic Easton Co-Founder e: Dominic@Text2Feast.com 561-541-7535 Fr"
+      },
+      {
+        "address": "frankie@text2feast.com",
+        "confidence": "high",
+        "source_url": "https://text2feast.com",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "5 Frankie Nordelus Co-Founder e: Frankie@Text2Feast.com 954-864-6595"
+      }
+    ],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://text2feast.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://text2feast.com/",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://text2feast.com/faq",
+        "page_type": "support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://text2feast.com/toast",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://text2feast.com/square",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://text2feast.com/clover",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Turn phone calls and text messages into paid kitchen orders. Zero-hardware 24/7 AI Voice & SMS Host that handles takeout, delivery, and reservation requests and integrates with Toast, Square, Clover, SpotOn, Aloha, and 40+ POS systems in 10 minutes.",
+    "source_urls": [
+      "https://text2feast.com",
+      "https://text2feast.com/"
+    ],
+    "reason": null,
+    "pages_fetched": 33,
+    "keenable_credits_used": 0,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "vigokombucha.com",
+    "company_name": "VIGO Kombucha \u2013 Prozdrowotne napoje herbaciane kombucha",
+    "website": "https://vigokombucha.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [
+      {
+        "address": "hello@vigokombucha.com",
+        "confidence": "high",
+        "source_url": "https://vigokombucha.com/privacy-policy/",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "Stawki Street, 00-193 Warsaw. Contact about personal data hello@vigokombucha.com WHAT EXACTLY IS THE ACQUISITION OF DATA LIKE ? The website"
+      }
+    ],
+    "role_emails": [
+      "hello@vigokombucha.com"
+    ],
+    "email_candidates": [
+      {
+        "address": "p.protection@vigokombucha.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Personal Data Protection",
+        "person_title": "President",
+        "source_url": "https://vigokombucha.com/privacy-policy/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "personal.protection@vigokombucha.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Personal Data Protection",
+        "person_title": "President",
+        "source_url": "https://vigokombucha.com/privacy-policy/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "personal@vigokombucha.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Personal Data Protection",
+        "person_title": "President",
+        "source_url": "https://vigokombucha.com/privacy-policy/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "personal_protection@vigokombucha.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Personal Data Protection",
+        "person_title": "President",
+        "source_url": "https://vigokombucha.com/privacy-policy/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "personalp@vigokombucha.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Personal Data Protection",
+        "person_title": "President",
+        "source_url": "https://vigokombucha.com/privacy-policy/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "protection@vigokombucha.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Personal Data Protection",
+        "person_title": "President",
+        "source_url": "https://vigokombucha.com/privacy-policy/",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_pages": [
+      {
+        "url": "https://vigokombucha.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://vigokombucha.com/media",
+        "page_type": "press",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://vigokombucha.com/#contact",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://vigokombucha.com/",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://vigokombucha.com/#whatisvigo",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://vigokombucha.com/#benefits",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://vigokombucha.com/#proces",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://vigokombucha.com/#community",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://vigokombucha.com/environment/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://vigokombucha.com/charity/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://vigokombucha.com/lookbook/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://vigokombucha.com/pl/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://vigokombucha.com/lightbrew/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://vigokombucha.com/longbrew/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://vigokombucha.com/shots/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://vigokombucha.com/home-kit/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://vigokombucha.com/spritz-en/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://vigokombucha.com/privacy-policy/",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://vigokombucha.com/#procesmobile",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [
+      {
+        "page_url": "https://vigokombucha.com",
+        "action": "",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": true
+      },
+      {
+        "page_url": "https://vigokombucha.com/#contact",
+        "action": "",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": true
+      },
+      {
+        "page_url": "https://vigokombucha.com/",
+        "action": "",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": true
+      },
+      {
+        "page_url": "https://vigokombucha.com/#whatisvigo",
+        "action": "",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": true
+      },
+      {
+        "page_url": "https://vigokombucha.com/#benefits",
+        "action": "",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": true
+      },
+      {
+        "page_url": "https://vigokombucha.com/#proces",
+        "action": "",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": true
+      },
+      {
+        "page_url": "https://vigokombucha.com/#community",
+        "action": "",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": true
+      },
+      {
+        "page_url": "https://vigokombucha.com/pl/",
+        "action": "",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": true
+      },
+      {
+        "page_url": "https://vigokombucha.com/#procesmobile",
+        "action": "",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": true
+      }
+    ],
+    "company_summary": "VIGO Kombucha is a natural antioxidant which regulates metabolism, supports the immune system, and has a detoxifying effect. VIGO is an excellent alternative to all artificial or highly sweetened carbonated beverages.",
+    "source_urls": [
+      "https://vigokombucha.com/privacy-policy/"
+    ],
+    "reason": "no_named_contacts",
+    "pages_fetched": 45,
+    "keenable_credits_used": 0,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "webtalkradio.net",
+    "company_name": "Henrietta Lovell and Rare Tea Company",
+    "website": "https://webtalkradio.net",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "identity_domain_mismatch",
+    "pages_fetched": 1
+  },
+  {
+    "company_domain": "worldoftea.org",
+    "company_name": "The Artisan Specialty Teas of Sri Lanka \u00b7 Tea Epicure",
+    "website": "https://worldoftea.org",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "identity_domain_mismatch",
+    "pages_fetched": 1
+  }
+]
