@@ -1,0 +1,641 @@
+[
+  {
+    "company_domain": "lagenio.com",
+    "company_name": "lagenio.com",
+    "website": "https://lagenio.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [
+      {
+        "address": "market@lagenio.com",
+        "confidence": "highest",
+        "source_url": "https://lagenio.com/pages/contact",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "ail: support@lagenio.com Marketing & Partnerships: Email: market@lagenio.com Address: RM1710 17/F THE CLOUD 111 TUNG CHAU STREET TAI KO"
+      },
+      {
+        "address": "sales@lagenio.com",
+        "confidence": "highest",
+        "source_url": "https://lagenio.com/pages/contact",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "Opening hours: Everyday 8:00am - 5:00pm Wholesale: Email: sales@lagenio.com After-sales Support: Email: support@lagenio.com Marketing"
+      },
+      {
+        "address": "support@lagenio.com",
+        "confidence": "highest",
+        "source_url": "https://lagenio.com/pages/contact",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "e: Email: sales@lagenio.com After-sales Support: Email: support@lagenio.com Marketing & Partnerships: Email: market@lagenio.com Addres"
+      },
+      {
+        "address": "watch@lagenio.com",
+        "confidence": "highest",
+        "source_url": "https://lagenio.com/pages/contact",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "ervice apply. Customer Support Enquiries: Email: watch@lagenio.com Opening hours: Everyday 8:00am - 5:00pm Wholesale: Email:"
+      }
+    ],
+    "role_emails": [
+      "market@lagenio.com",
+      "sales@lagenio.com",
+      "support@lagenio.com",
+      "watch@lagenio.com"
+    ],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://lagenio.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://lagenio.com/pages/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://lagenio.com/pages/about-us",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://lagenio.com/pages/support",
+        "page_type": "support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://lagenio.com/pages/support#Download",
+        "page_type": "support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://lagenio.com/policies/contact-information",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://lagenio.com/collections/kids-watch",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://lagenio.com/",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://lagenio.com/products/lagenio-k11-4g-kids-smart-watch",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://lagenio.com/products/lagenio-k10-4g-kids-smart-watch",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://lagenio.com/products/k9-4g-ai-kids-smart-watch",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://lagenio.com/products/lagenio-4g-kids-watch-k3",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://lagenio.com/collections/accessories",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://lagenio.com/blogs/blog",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://lagenio.com/blogs/news",
+        "page_type": "press",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://lagenio.com/pages/warranty-1",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://lagenio.com/pages/shipping-policy",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://lagenio.com/pages/return-policy",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://lagenio.com/pages/privacy-policy",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://lagenio.com/pages/terms-and-conditions",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://lagenio.com/pages/dealers",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://lagenio.com/pages/kids-smartwatch-oem-odm",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://lagenio.com/cart",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://lagenio.com/policies/shipping-policy",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://lagenio.com/policies/privacy-policy",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://lagenio.com/pages/christmas-sale",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://lagenio.com/products/lagenio-k11-4g-kids-smart-watch?variant=59938897297694",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://lagenio.com/products/lagenio-k11-4g-kids-smart-watch?variant=59938897330462",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://lagenio.com/products/lagenio-k11-4g-kids-smart-watch?variant=59938897363230",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://lagenio.com/products/lagenio-k10-4g-kids-smart-watch?variant=50702515667230",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://lagenio.com/products/lagenio-k10-4g-kids-smart-watch?variant=50702515634462",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://lagenio.com/products/lagenio-k10-4g-kids-smart-watch?variant=50702515601694",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://lagenio.com/products/k9-4g-ai-kids-smart-watch?variant=49488056615198",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://lagenio.com/products/k9-4g-ai-kids-smart-watch?variant=49488056582430",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://lagenio.com/products/k9-4g-ai-kids-smart-watch?variant=50107418083614",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://lagenio.com/products/lagenio-4g-kids-watch-k3?variant=49485616709918",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://lagenio.com/products/lagenio-4g-kids-watch-k3?variant=49485616742686",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://lagenio.com/blogs/news/kids-smartwatch-with-school-mode",
+        "page_type": "press",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://lagenio.com/blogs/blog/how-to-set-up-your-lagenio-kids-smart-watch-parent-setup-guide",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://lagenio.com/blogs/blog/how-to-choose-a-kids-smartwatch",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://lagenio.com/blogs/blog/why-every-parent-needs-a-kids-smartwatch-with-gps-and-sos-features",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://lagenio.com/blogs/news/lagenio-unveils-the-k10-kids-smart-watch-at-mwc-barcelona-2026",
+        "page_type": "press",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://lagenio.com/blogs/blog/christmas-activities-for-kids",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://lagenio.com/blogs/blog/best-christmas-gifts-for-kids-ages-6-12",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://lagenio.com/blogs/blog/kids-smartwatch-gift-guide",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://lagenio.com/blogs/blog/lagenio-ces-2027-las-vegas",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://lagenio.com/blogs/blog/kids-smartwatch-for-swimming-ip68-vs-2atm",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://lagenio.com/blogs/blog/kids-smartwatch-vs-smartphone",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://lagenio.com/blogs/blog/lagenio-k11-vs-k9-k10-k3",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://lagenio.com/blogs/blog/kids-smartwatch-buying-guide",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [
+      {
+        "page_url": "https://lagenio.com/pages/contact",
+        "action": "/contact#ContactForm-template--32486451511582__contact-form",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": true
+      },
+      {
+        "page_url": "https://lagenio.com/pages/dealers",
+        "action": "/contact#ecom-contact-form-ecom-t5dmtu60mvn",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://lagenio.com/pages/kids-smartwatch-oem-odm",
+        "action": "/contact#ecom-contact-form-ecom-fid422f8ahw",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      }
+    ],
+    "company_summary": "LAGENIO Watch Store offers kids smart watches with GPS tracking, 4G voice and video calls, SOS alerts, Nio AI learning, parental controls, and no social media. Built to help kids stay safe, connected, and independent.",
+    "source_urls": [
+      "https://lagenio.com",
+      "https://lagenio.com/pages/contact",
+      "https://lagenio.com/pages/about-us",
+      "https://lagenio.com/pages/support",
+      "https://lagenio.com/pages/support#Download",
+      "https://lagenio.com/policies/contact-information",
+      "https://lagenio.com/collections/kids-watch",
+      "https://lagenio.com/",
+      "https://lagenio.com/products/lagenio-k11-4g-kids-smart-watch",
+      "https://lagenio.com/products/lagenio-k10-4g-kids-smart-watch",
+      "https://lagenio.com/products/k9-4g-ai-kids-smart-watch",
+      "https://lagenio.com/products/lagenio-4g-kids-watch-k3",
+      "https://lagenio.com/collections/accessories",
+      "https://lagenio.com/blogs/blog",
+      "https://lagenio.com/blogs/news",
+      "https://lagenio.com/pages/warranty-1",
+      "https://lagenio.com/pages/shipping-policy",
+      "https://lagenio.com/pages/return-policy",
+      "https://lagenio.com/pages/privacy-policy",
+      "https://lagenio.com/pages/terms-and-conditions",
+      "https://lagenio.com/pages/dealers",
+      "https://lagenio.com/pages/kids-smartwatch-oem-odm",
+      "https://lagenio.com/cart",
+      "https://lagenio.com/policies/shipping-policy",
+      "https://lagenio.com/policies/privacy-policy",
+      "https://lagenio.com/pages/christmas-sale",
+      "https://lagenio.com/products/lagenio-k11-4g-kids-smart-watch?variant=59938897297694",
+      "https://lagenio.com/products/lagenio-k11-4g-kids-smart-watch?variant=59938897330462",
+      "https://lagenio.com/products/lagenio-k11-4g-kids-smart-watch?variant=59938897363230",
+      "https://lagenio.com/products/lagenio-k10-4g-kids-smart-watch?variant=50702515667230",
+      "https://lagenio.com/products/lagenio-k10-4g-kids-smart-watch?variant=50702515634462",
+      "https://lagenio.com/products/lagenio-k10-4g-kids-smart-watch?variant=50702515601694",
+      "https://lagenio.com/products/k9-4g-ai-kids-smart-watch?variant=49488056615198",
+      "https://lagenio.com/products/k9-4g-ai-kids-smart-watch?variant=49488056582430",
+      "https://lagenio.com/products/k9-4g-ai-kids-smart-watch?variant=50107418083614",
+      "https://lagenio.com/products/lagenio-4g-kids-watch-k3?variant=49485616709918",
+      "https://lagenio.com/products/lagenio-4g-kids-watch-k3?variant=49485616742686",
+      "https://lagenio.com/blogs/news/kids-smartwatch-with-school-mode",
+      "https://lagenio.com/blogs/blog/how-to-set-up-your-lagenio-kids-smart-watch-parent-setup-guide",
+      "https://lagenio.com/blogs/blog/how-to-choose-a-kids-smartwatch",
+      "https://lagenio.com/blogs/blog/why-every-parent-needs-a-kids-smartwatch-with-gps-and-sos-features",
+      "https://lagenio.com/blogs/news/lagenio-unveils-the-k10-kids-smart-watch-at-mwc-barcelona-2026",
+      "https://lagenio.com/blogs/blog/christmas-activities-for-kids",
+      "https://lagenio.com/blogs/blog/best-christmas-gifts-for-kids-ages-6-12",
+      "https://lagenio.com/blogs/blog/kids-smartwatch-gift-guide",
+      "https://lagenio.com/blogs/blog/lagenio-ces-2027-las-vegas",
+      "https://lagenio.com/blogs/blog/kids-smartwatch-for-swimming-ip68-vs-2atm",
+      "https://lagenio.com/blogs/blog/kids-smartwatch-vs-smartphone",
+      "https://lagenio.com/blogs/blog/lagenio-k11-vs-k9-k10-k3",
+      "https://lagenio.com/blogs/blog/kids-smartwatch-buying-guide"
+    ],
+    "reason": "no_named_contacts",
+    "pages_fetched": 77,
+    "keenable_credits_used": 0,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "nguyenthithuhuongg.netlify.app",
+    "company_name": "Nguyen Thi Thu Huong",
+    "website": "https://nguyenthithuhuongg.netlify.app",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://nguyenthithuhuongg.netlify.app",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "At NguyenThiThuHuongg, we know your privacy is very important to you, so please take the time to carefully read our privacy policy. Our policy is designed to help you understand:",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 29,
+    "keenable_credits_used": 4,
+    "keenable_pages_checked": 1
+  },
+  {
+    "company_domain": "nichijo.co",
+    "company_name": "Scott Klinger",
+    "website": "http://www.nichijo.co/",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "identity_domain_mismatch",
+    "pages_fetched": 1
+  },
+  {
+    "company_domain": "nightvision-app.github.io",
+    "company_name": "Viktor Pobedria",
+    "website": "https://nightvision-app.github.io",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "identity_domain_mismatch",
+    "pages_fetched": 1
+  },
+  {
+    "company_domain": "qxsports-support.pages.dev",
+    "company_name": "PHU DINH NETWORK TECHNOLOGY COMPANY LIMITED",
+    "website": "https://qxsports-support.pages.dev/support.html",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "identity_domain_mismatch",
+    "pages_fetched": 1
+  },
+  {
+    "company_domain": "solidlinkllc.com",
+    "company_name": "Allen Haws",
+    "website": "https://solidlinkllc.com",
+    "status": "error",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "http_403",
+    "pages_fetched": 2
+  },
+  {
+    "company_domain": "spud-poker.web.app",
+    "company_name": "Gregory Mckeithan",
+    "website": "https://spud-poker.web.app/fold-count",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "identity_domain_mismatch",
+    "pages_fetched": 1
+  },
+  {
+    "company_domain": "stagemento.com",
+    "company_name": "Heather Cody",
+    "website": "https://stagemento.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "identity_domain_mismatch",
+    "pages_fetched": 1
+  },
+  {
+    "company_domain": "swimstats.net",
+    "company_name": "Roman Arnet",
+    "website": "https://www.swimstats.net",
+    "status": "error",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "challenge_page",
+    "pages_fetched": 2
+  },
+  {
+    "company_domain": "thriftlens-website.vercel.app",
+    "company_name": "Zirconia Labs LLC",
+    "website": "https://thriftlens-website.vercel.app/",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "identity_domain_mismatch",
+    "pages_fetched": 1
+  },
+  {
+    "company_domain": "tsukigashizumu-cmd.github.io",
+    "company_name": "Makoto Fukuoka",
+    "website": "https://tsukigashizumu-cmd.github.io/shopsuggest/",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "identity_domain_mismatch",
+    "pages_fetched": 1
+  },
+  {
+    "company_domain": "voyami.app",
+    "company_name": "Jamie Roxburgh",
+    "website": "https://voyami.app",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "identity_domain_mismatch",
+    "pages_fetched": 1
+  }
+]
