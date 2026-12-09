@@ -1,0 +1,655 @@
+[
+  {
+    "company_domain": "latheredartisan.com",
+    "company_name": "Hair Care",
+    "website": "https://latheredartisan.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "identity_domain_mismatch",
+    "pages_fetched": 1
+  },
+  {
+    "company_domain": "letstalkbeauty.com",
+    "company_name": "Best Hair Care Solutions for 2025 - LetsTalkBeauty",
+    "website": "https://letstalkbeauty.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [
+      {
+        "address": "contact@letstalkbeauty.com",
+        "confidence": "high",
+        "source_url": "https://letstalkbeauty.com/contact-us",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": ""
+      },
+      {
+        "address": "social@letstalkbeauty.com",
+        "confidence": "high",
+        "source_url": "https://letstalkbeauty.com/about-us",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": ""
+      },
+      {
+        "address": "u003econtact@letstalkbeauty.com",
+        "confidence": "high",
+        "source_url": "https://letstalkbeauty.com/contact-us",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": ""
+      },
+      {
+        "address": "u003esocial@letstalkbeauty.com",
+        "confidence": "high",
+        "source_url": "https://letstalkbeauty.com/about-us",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": ""
+      }
+    ],
+    "role_emails": [
+      "contact@letstalkbeauty.com",
+      "social@letstalkbeauty.com",
+      "u003econtact@letstalkbeauty.com",
+      "u003esocial@letstalkbeauty.com"
+    ],
+    "email_candidates": [
+      {
+        "address": "b.kline@letstalkbeauty.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Brittany Kline",
+        "person_title": null,
+        "source_url": "https://letstalkbeauty.com/cellulite",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "brittany.kline@letstalkbeauty.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Brittany Kline",
+        "person_title": null,
+        "source_url": "https://letstalkbeauty.com/cellulite",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "brittany@letstalkbeauty.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Brittany Kline",
+        "person_title": null,
+        "source_url": "https://letstalkbeauty.com/cellulite",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "brittany_kline@letstalkbeauty.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Brittany Kline",
+        "person_title": null,
+        "source_url": "https://letstalkbeauty.com/cellulite",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "brittanyk@letstalkbeauty.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Brittany Kline",
+        "person_title": null,
+        "source_url": "https://letstalkbeauty.com/cellulite",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "green@letstalkbeauty.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Michelle Green",
+        "person_title": null,
+        "source_url": "https://letstalkbeauty.com/wrinkles",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "kline@letstalkbeauty.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Brittany Kline",
+        "person_title": null,
+        "source_url": "https://letstalkbeauty.com/cellulite",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "m.green@letstalkbeauty.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Michelle Green",
+        "person_title": null,
+        "source_url": "https://letstalkbeauty.com/wrinkles",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "michelle.green@letstalkbeauty.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Michelle Green",
+        "person_title": null,
+        "source_url": "https://letstalkbeauty.com/wrinkles",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "michelle@letstalkbeauty.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Michelle Green",
+        "person_title": null,
+        "source_url": "https://letstalkbeauty.com/wrinkles",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "michelle_green@letstalkbeauty.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Michelle Green",
+        "person_title": null,
+        "source_url": "https://letstalkbeauty.com/wrinkles",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "michelleg@letstalkbeauty.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Michelle Green",
+        "person_title": null,
+        "source_url": "https://letstalkbeauty.com/wrinkles",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_pages": [
+      {
+        "url": "https://letstalkbeauty.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://letstalkbeauty.com/contact-us",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://letstalkbeauty.com/about-us",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://letstalkbeauty.com/",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://letstalkbeauty.com/wrinkles",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://letstalkbeauty.com/cellulite",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://letstalkbeauty.com/eyelashes",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://letstalkbeauty.com/stretch-marks",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://letstalkbeauty.com/damaged-hair",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://letstalkbeauty.com/dark-circles",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://letstalkbeauty.com/skin-care",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://letstalkbeauty.com/wrinkles/best-anti-wrinkle-treatment",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://letstalkbeauty.com/makeup/kiehls-ultra-facial-cream-daily-moisturizer-with-squalane-review",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://letstalkbeauty.com/wrinkles/tula-24-7-moisturizer-review",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://letstalkbeauty.com/wrinkles/dermalogica-super-rich-repair-review",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://letstalkbeauty.com/damaged-hair/hair-care-solutions",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://letstalkbeauty.com/wrinkles/anti-wrinkle-creams",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://letstalkbeauty.com/stretch-marks/stretch-mark-creams",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://letstalkbeauty.com/cellulite/cellulite-products",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://letstalkbeauty.com/dark-circles/hydroquinone-dark-circles",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://letstalkbeauty.com/stretch-marks/revitagen-review",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://letstalkbeauty.com/wrinkles/obagi-hydrate-luxe-review",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://letstalkbeauty.com/wrinkles/tatcha-the-dewy-skin-cream-review",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://letstalkbeauty.com/wrinkles/miami-md-lift-firm-review",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://letstalkbeauty.com/health/beauty-and-the-bite-video",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://letstalkbeauty.com/health/lack-of-sleep-face-beauty-and-the-bite",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://letstalkbeauty.com/dark-circles/hyperpigmentation-and-dark-circles",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://letstalkbeauty.com/eyelashes/eyelash-growth-products",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://letstalkbeauty.com/dark-circles/pick-dark-circles-cream",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://letstalkbeauty.com/cellulite/cellulite-treatments",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://letstalkbeauty.com/wrinkles/matrixyl-3000",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://letstalkbeauty.com/stretch-marks/eliminate-stretch-marks",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://letstalkbeauty.com/wrinkles/top-reasons-for-wrinkles",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://letstalkbeauty.com/wrinkles/forehead-wrinkles",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://letstalkbeauty.com/wrinkles/eb5-intense-moisture-face-neck-cream-review",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Honest beauty product reviews and routines \u2014 skincare, anti-aging, haircare and makeup, tested and explained to help you choose what actually works.",
+    "source_urls": [
+      "https://letstalkbeauty.com/contact-us",
+      "https://letstalkbeauty.com/about-us"
+    ],
+    "reason": "domain_time_budget",
+    "pages_fetched": 60
+  },
+  {
+    "company_domain": "livebeautyhealth.com",
+    "company_name": "Hair Care Products Under $20 That Professionals Recommend",
+    "website": "https://livebeautyhealth.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "identity_domain_mismatch",
+    "pages_fetched": 1
+  },
+  {
+    "company_domain": "makeuplondonacademy.com",
+    "company_name": "I Tested The Sleep Styler from Shark Tank: My Honest Review and Results",
+    "website": "https://makeuplondonacademy.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "identity_domain_mismatch",
+    "pages_fetched": 1
+  },
+  {
+    "company_domain": "marissahairlexingtonsc.com",
+    "company_name": "Uncovering the Best-Kept Secrets of Sustainable Hair Care for Eco-Conscious Enthusiasts",
+    "website": "https://marissahairlexingtonsc.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [
+      {
+        "address": "n.york@marissahairlexingtonsc.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "New York",
+        "person_title": "Owner",
+        "source_url": "https://marissahairlexingtonsc.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "new.york@marissahairlexingtonsc.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "New York",
+        "person_title": "Owner",
+        "source_url": "https://marissahairlexingtonsc.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "new@marissahairlexingtonsc.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "New York",
+        "person_title": "Owner",
+        "source_url": "https://marissahairlexingtonsc.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "new_york@marissahairlexingtonsc.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "New York",
+        "person_title": "Owner",
+        "source_url": "https://marissahairlexingtonsc.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "newy@marissahairlexingtonsc.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "New York",
+        "person_title": "Owner",
+        "source_url": "https://marissahairlexingtonsc.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "york@marissahairlexingtonsc.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "New York",
+        "person_title": "Owner",
+        "source_url": "https://marissahairlexingtonsc.com",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_pages": [
+      {
+        "url": "https://marissahairlexingtonsc.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://marissahairlexingtonsc.com/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Discover personalized hair color, balayage, blonding, extensions and curly cuts at Lake & Lantern Hair Co. in Lexington, SC. View services and book online.",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 30,
+    "keenable_credits_used": 6,
+    "keenable_pages_checked": 3
+  },
+  {
+    "company_domain": "metrobeauty.ca",
+    "company_name": "Untitled",
+    "website": "https://metrobeauty.ca",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "identity_domain_mismatch",
+    "pages_fetched": 1
+  },
+  {
+    "company_domain": "mrsinternet.com",
+    "company_name": "TikTok Shop Emerges as a Powerful Alternative to Amazon for International Brands Entering the U.S. Market",
+    "website": "https://mrsinternet.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "identity_domain_mismatch",
+    "pages_fetched": 1
+  },
+  {
+    "company_domain": "myhairdance.com",
+    "company_name": "Who We Are",
+    "website": "https://myhairdance.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "identity_domain_mismatch",
+    "pages_fetched": 1
+  },
+  {
+    "company_domain": "opuliss.com",
+    "company_name": "The Women Who Built the Industry First",
+    "website": "https://opuliss.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "identity_domain_mismatch",
+    "pages_fetched": 1
+  },
+  {
+    "company_domain": "pressherald.com",
+    "company_name": "\u2018Shark Tank\u2019 investor bites on Portland entrepreneur\u2019s hair care pitch",
+    "website": "https://pressherald.com",
+    "status": "error",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "challenge_page",
+    "pages_fetched": 2
+  },
+  {
+    "company_domain": "pressreleasepost.com",
+    "company_name": "South Africa\u2019s Leading Professional Hair Care Products Supplier",
+    "website": "https://pressreleasepost.com",
+    "status": "error",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "http_401",
+    "pages_fetched": 2
+  },
+  {
+    "company_domain": "productreviewmom.com",
+    "company_name": "The Top 25 Favorite Female-Founded Brands",
+    "website": "https://productreviewmom.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "identity_domain_mismatch",
+    "pages_fetched": 1
+  }
+]
