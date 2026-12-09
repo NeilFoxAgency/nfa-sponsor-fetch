@@ -1,0 +1,2357 @@
+[
+  {
+    "company_domain": "army.mil",
+    "company_name": "Untitled",
+    "website": "https://army.mil",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "identity_domain_mismatch",
+    "pages_fetched": 1
+  },
+  {
+    "company_domain": "automaticblogging.com",
+    "company_name": "The winner of the meal kit market won\u2019t be a meal kit company at all",
+    "website": "https://automaticblogging.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "identity_domain_mismatch",
+    "pages_fetched": 1
+  },
+  {
+    "company_domain": "bilarna.com",
+    "company_name": "Top Meal Kits & Homemade Food Companies: Verified Reviews & AI Trust Scores | Bilarna",
+    "website": "https://bilarna.com",
+    "status": "error",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "challenge_page",
+    "pages_fetched": 2
+  },
+  {
+    "company_domain": "fomopop.com",
+    "company_name": "The Best Meal Kits \u2013 FOMOPOP",
+    "website": "https://fomopop.com",
+    "status": "error",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "tls_error",
+    "pages_fetched": 2
+  },
+  {
+    "company_domain": "foodondemandnews.com",
+    "company_name": "How a Home Cook Created a Revenue Stream | Food On Demand",
+    "website": "https://foodondemandnews.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [
+      {
+        "address": "adamg@foodondemandnews.com",
+        "confidence": "highest",
+        "source_url": "https://www.foodondemandnews.com/contact",
+        "source_type": "archived",
+        "snapshot_date": "2022-10-01",
+        "context_snippet": ".com Website Related: Adam Griepentrog \u2013 612-767-3237 \u2013 adamg@foodondemandnews.com September 26 & 27 2022 The Off-"
+      },
+      {
+        "address": "jpfeifer@foodondemandnews.com",
+        "confidence": "highest",
+        "source_url": "https://www.foodondemandnews.com/contact",
+        "source_type": "archived",
+        "snapshot_date": "2022-10-01",
+        "context_snippet": "ertising and Sponsorships: Jared Pfeifer \u2013 612-767-3214 \u2013 jpfeifer@foodondemandnews.com Editorial Related: Tom Kaiser \u2013 612-767-3209 \u2013 tkaiser@"
+      },
+      {
+        "address": "tkaiser@foodondemandnews.com",
+        "confidence": "highest",
+        "source_url": "https://www.foodondemandnews.com/contact",
+        "source_type": "archived",
+        "snapshot_date": "2022-10-01",
+        "context_snippet": "news.com Editorial Related: Tom Kaiser \u2013 612-767-3209 \u2013 tkaiser@foodondemandnews.com Website Related: Adam Griepentrog \u2013 612-767-3237 \u2013 adam"
+      }
+    ],
+    "role_emails": [
+      "adamg@foodondemandnews.com",
+      "jpfeifer@foodondemandnews.com",
+      "tkaiser@foodondemandnews.com"
+    ],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://www.foodondemandnews.com",
+        "page_type": "home",
+        "source_type": "archived",
+        "snapshot_date": "2024-06-07"
+      },
+      {
+        "url": "https://www.foodondemandnews.com/contact",
+        "page_type": "contact",
+        "source_type": "archived",
+        "snapshot_date": "2022-10-01"
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [
+      "https://www.foodondemandnews.com/contact"
+    ],
+    "reason": "no_named_contacts",
+    "pages_fetched": 29,
+    "keenable_credits_used": 0,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "gameonmom.com",
+    "company_name": "Modern Table Meal Kits for a Healthy, Modern Life + Giveaway",
+    "website": "https://gameonmom.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "identity_domain_mismatch",
+    "pages_fetched": 1
+  },
+  {
+    "company_domain": "goodresto.top",
+    "company_name": "Daniel Humm Launches New Boxed Pasta Kit - Good Resto",
+    "website": "https://goodresto.top",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [
+      {
+        "address": "a.jaffri@goodresto.top",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Azhar Jaffri",
+        "person_title": "Co-Founder",
+        "source_url": "https://goodresto.top/lenders-scrutinize-financial-health.html",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "administration@goodresto.top",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Drug Administration",
+        "person_title": "Ceo",
+        "source_url": "https://goodresto.top/efsa-safety-solein-protein-ingredient.html",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "assurance@goodresto.top",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Quality Assurance",
+        "person_title": "President",
+        "source_url": "https://goodresto.top/data-driven-food-safety-testing.html",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "azhar.jaffri@goodresto.top",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Azhar Jaffri",
+        "person_title": "Co-Founder",
+        "source_url": "https://goodresto.top/lenders-scrutinize-financial-health.html",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "azhar@goodresto.top",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Azhar Jaffri",
+        "person_title": "Co-Founder",
+        "source_url": "https://goodresto.top/lenders-scrutinize-financial-health.html",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "azhar_jaffri@goodresto.top",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Azhar Jaffri",
+        "person_title": "Co-Founder",
+        "source_url": "https://goodresto.top/lenders-scrutinize-financial-health.html",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "azharj@goodresto.top",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Azhar Jaffri",
+        "person_title": "Co-Founder",
+        "source_url": "https://goodresto.top/lenders-scrutinize-financial-health.html",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "b.niccol@goodresto.top",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Brian Niccol",
+        "person_title": "Ceo",
+        "source_url": "https://goodresto.top/starbucks-us-sales-rise-7-7-percent.html",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "back@goodresto.top",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Political Back",
+        "person_title": "President",
+        "source_url": "https://goodresto.top/cheesecake-factory-feud.html",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "brian.niccol@goodresto.top",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Brian Niccol",
+        "person_title": "Ceo",
+        "source_url": "https://goodresto.top/starbucks-us-sales-rise-7-7-percent.html",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "brian@goodresto.top",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Brian Niccol",
+        "person_title": "Ceo",
+        "source_url": "https://goodresto.top/starbucks-us-sales-rise-7-7-percent.html",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "brian_niccol@goodresto.top",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Brian Niccol",
+        "person_title": "Ceo",
+        "source_url": "https://goodresto.top/starbucks-us-sales-rise-7-7-percent.html",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "briann@goodresto.top",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Brian Niccol",
+        "person_title": "Ceo",
+        "source_url": "https://goodresto.top/starbucks-us-sales-rise-7-7-percent.html",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "c.oils@goodresto.top",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Catania Oils",
+        "person_title": "President",
+        "source_url": "https://goodresto.top/catania-oils-ai-tools.html",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "catania.oils@goodresto.top",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Catania Oils",
+        "person_title": "President",
+        "source_url": "https://goodresto.top/catania-oils-ai-tools.html",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "catania@goodresto.top",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Catania Oils",
+        "person_title": "President",
+        "source_url": "https://goodresto.top/catania-oils-ai-tools.html",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "catania_oils@goodresto.top",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Catania Oils",
+        "person_title": "President",
+        "source_url": "https://goodresto.top/catania-oils-ai-tools.html",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "cataniao@goodresto.top",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Catania Oils",
+        "person_title": "President",
+        "source_url": "https://goodresto.top/catania-oils-ai-tools.html",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "cha@goodresto.top",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Sue Lynne Cha",
+        "person_title": "President",
+        "source_url": "https://goodresto.top/beatbox-cinnabon-cinnamon-roll-drink.html",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "d.administration@goodresto.top",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Drug Administration",
+        "person_title": "Ceo",
+        "source_url": "https://goodresto.top/efsa-safety-solein-protein-ingredient.html",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "d.van@goodresto.top",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Dirk Van",
+        "person_title": "Ceo",
+        "source_url": "https://goodresto.top/kraft-heinz-price-hikes.html",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "d.zhou@goodresto.top",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "David Zhou",
+        "person_title": "Co-Founder",
+        "source_url": "https://goodresto.top/gen-korean-bbq-rebranding.html",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "david.zhou@goodresto.top",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "David Zhou",
+        "person_title": "Co-Founder",
+        "source_url": "https://goodresto.top/gen-korean-bbq-rebranding.html",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "david@goodresto.top",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "David Zhou",
+        "person_title": "Co-Founder",
+        "source_url": "https://goodresto.top/gen-korean-bbq-rebranding.html",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "david_zhou@goodresto.top",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "David Zhou",
+        "person_title": "Co-Founder",
+        "source_url": "https://goodresto.top/gen-korean-bbq-rebranding.html",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "davidz@goodresto.top",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "David Zhou",
+        "person_title": "Co-Founder",
+        "source_url": "https://goodresto.top/gen-korean-bbq-rebranding.html",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "dirk.van@goodresto.top",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Dirk Van",
+        "person_title": "Ceo",
+        "source_url": "https://goodresto.top/kraft-heinz-price-hikes.html",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "dirk@goodresto.top",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Dirk Van",
+        "person_title": "Ceo",
+        "source_url": "https://goodresto.top/kraft-heinz-price-hikes.html",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "dirk_van@goodresto.top",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Dirk Van",
+        "person_title": "Ceo",
+        "source_url": "https://goodresto.top/kraft-heinz-price-hikes.html",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "dirkv@goodresto.top",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Dirk Van",
+        "person_title": "Ceo",
+        "source_url": "https://goodresto.top/kraft-heinz-price-hikes.html",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "drug.administration@goodresto.top",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Drug Administration",
+        "person_title": "Ceo",
+        "source_url": "https://goodresto.top/efsa-safety-solein-protein-ingredient.html",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "drug@goodresto.top",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Drug Administration",
+        "person_title": "Ceo",
+        "source_url": "https://goodresto.top/efsa-safety-solein-protein-ingredient.html",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "drug_administration@goodresto.top",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Drug Administration",
+        "person_title": "Ceo",
+        "source_url": "https://goodresto.top/efsa-safety-solein-protein-ingredient.html",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "druga@goodresto.top",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Drug Administration",
+        "person_title": "Ceo",
+        "source_url": "https://goodresto.top/efsa-safety-solein-protein-ingredient.html",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "f.worth@goodresto.top",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Fort Worth",
+        "person_title": "President",
+        "source_url": "https://goodresto.top/upf-labels-cost-food-industry.html",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "factory@goodresto.top",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "The Cheesecake Factory",
+        "person_title": "President",
+        "source_url": "https://goodresto.top/cheesecake-factory-feud.html",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "farm@goodresto.top",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Ivy Farm",
+        "person_title": "Ceo",
+        "source_url": "https://goodresto.top/lab-grown-wagyu-pet-food-approval.html",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "fenchel@goodresto.top",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Justin Fenchel",
+        "person_title": "Co-Founder",
+        "source_url": "https://goodresto.top/beatbox-cinnabon-cinnamon-roll-drink.html",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "fort.worth@goodresto.top",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Fort Worth",
+        "person_title": "President",
+        "source_url": "https://goodresto.top/upf-labels-cost-food-industry.html",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "fort@goodresto.top",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Fort Worth",
+        "person_title": "President",
+        "source_url": "https://goodresto.top/upf-labels-cost-food-industry.html",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "fort_worth@goodresto.top",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Fort Worth",
+        "person_title": "President",
+        "source_url": "https://goodresto.top/upf-labels-cost-food-industry.html",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "fortw@goodresto.top",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Fort Worth",
+        "person_title": "President",
+        "source_url": "https://goodresto.top/upf-labels-cost-food-industry.html",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "graves@goodresto.top",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Todd Graves",
+        "person_title": "Founder",
+        "source_url": "https://goodresto.top/raising-canos-new-restaurants-november.html",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "group@goodresto.top",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Intersnack Group",
+        "person_title": "Ceo",
+        "source_url": "https://goodresto.top/mars-manufacturing-investment.html",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "hancock@goodresto.top",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Roger Hancock",
+        "person_title": "Ceo",
+        "source_url": "https://goodresto.top/category/restaurant-reviews",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "i.farm@goodresto.top",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Ivy Farm",
+        "person_title": "Ceo",
+        "source_url": "https://goodresto.top/lab-grown-wagyu-pet-food-approval.html",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "i.group@goodresto.top",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Intersnack Group",
+        "person_title": "Ceo",
+        "source_url": "https://goodresto.top/mars-manufacturing-investment.html",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "intersnack.group@goodresto.top",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Intersnack Group",
+        "person_title": "Ceo",
+        "source_url": "https://goodresto.top/mars-manufacturing-investment.html",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "intersnack@goodresto.top",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Intersnack Group",
+        "person_title": "Ceo",
+        "source_url": "https://goodresto.top/mars-manufacturing-investment.html",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "intersnack_group@goodresto.top",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Intersnack Group",
+        "person_title": "Ceo",
+        "source_url": "https://goodresto.top/mars-manufacturing-investment.html",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "intersnackg@goodresto.top",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Intersnack Group",
+        "person_title": "Ceo",
+        "source_url": "https://goodresto.top/mars-manufacturing-investment.html",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "ivy.farm@goodresto.top",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Ivy Farm",
+        "person_title": "Ceo",
+        "source_url": "https://goodresto.top/lab-grown-wagyu-pet-food-approval.html",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "ivy@goodresto.top",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Ivy Farm",
+        "person_title": "Ceo",
+        "source_url": "https://goodresto.top/lab-grown-wagyu-pet-food-approval.html",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "ivy_farm@goodresto.top",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Ivy Farm",
+        "person_title": "Ceo",
+        "source_url": "https://goodresto.top/lab-grown-wagyu-pet-food-approval.html",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "ivyf@goodresto.top",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Ivy Farm",
+        "person_title": "Ceo",
+        "source_url": "https://goodresto.top/lab-grown-wagyu-pet-food-approval.html",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "j.fenchel@goodresto.top",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Justin Fenchel",
+        "person_title": "Co-Founder",
+        "source_url": "https://goodresto.top/beatbox-cinnabon-cinnamon-roll-drink.html",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "jaffri@goodresto.top",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Azhar Jaffri",
+        "person_title": "Co-Founder",
+        "source_url": "https://goodresto.top/lenders-scrutinize-financial-health.html",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "january@goodresto.top",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Starting January",
+        "person_title": "Ceo",
+        "source_url": "https://goodresto.top/mars-manufacturing-investment.html",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "justin.fenchel@goodresto.top",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Justin Fenchel",
+        "person_title": "Co-Founder",
+        "source_url": "https://goodresto.top/beatbox-cinnabon-cinnamon-roll-drink.html",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "justin@goodresto.top",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Justin Fenchel",
+        "person_title": "Co-Founder",
+        "source_url": "https://goodresto.top/beatbox-cinnabon-cinnamon-roll-drink.html",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "justin_fenchel@goodresto.top",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Justin Fenchel",
+        "person_title": "Co-Founder",
+        "source_url": "https://goodresto.top/beatbox-cinnabon-cinnamon-roll-drink.html",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "justinf@goodresto.top",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Justin Fenchel",
+        "person_title": "Co-Founder",
+        "source_url": "https://goodresto.top/beatbox-cinnabon-cinnamon-roll-drink.html",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "k.plans@goodresto.top",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Kraft Heinz Plans",
+        "person_title": "Director Of Marketing",
+        "source_url": "https://goodresto.top/catania-oils-ai-tools.html",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "kraft.plans@goodresto.top",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Kraft Heinz Plans",
+        "person_title": "Director Of Marketing",
+        "source_url": "https://goodresto.top/catania-oils-ai-tools.html",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "kraft@goodresto.top",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Kraft Heinz Plans",
+        "person_title": "Director Of Marketing",
+        "source_url": "https://goodresto.top/catania-oils-ai-tools.html",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "kraft_plans@goodresto.top",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Kraft Heinz Plans",
+        "person_title": "Director Of Marketing",
+        "source_url": "https://goodresto.top/catania-oils-ai-tools.html",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "kraftp@goodresto.top",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Kraft Heinz Plans",
+        "person_title": "Director Of Marketing",
+        "source_url": "https://goodresto.top/catania-oils-ai-tools.html",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "n.owen@goodresto.top",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Nia Owen",
+        "person_title": "President",
+        "source_url": "https://goodresto.top/data-driven-food-safety-testing.html",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "n.targets@goodresto.top",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "New Targets",
+        "person_title": "Ceo",
+        "source_url": "https://goodresto.top/kraft-heinz-price-hikes.html",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "new.targets@goodresto.top",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "New Targets",
+        "person_title": "Ceo",
+        "source_url": "https://goodresto.top/kraft-heinz-price-hikes.html",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "new@goodresto.top",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "New Targets",
+        "person_title": "Ceo",
+        "source_url": "https://goodresto.top/kraft-heinz-price-hikes.html",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "new_targets@goodresto.top",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "New Targets",
+        "person_title": "Ceo",
+        "source_url": "https://goodresto.top/kraft-heinz-price-hikes.html",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "newt@goodresto.top",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "New Targets",
+        "person_title": "Ceo",
+        "source_url": "https://goodresto.top/kraft-heinz-price-hikes.html",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "nia.owen@goodresto.top",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Nia Owen",
+        "person_title": "President",
+        "source_url": "https://goodresto.top/data-driven-food-safety-testing.html",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "nia@goodresto.top",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Nia Owen",
+        "person_title": "President",
+        "source_url": "https://goodresto.top/data-driven-food-safety-testing.html",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "nia_owen@goodresto.top",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Nia Owen",
+        "person_title": "President",
+        "source_url": "https://goodresto.top/data-driven-food-safety-testing.html",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "niao@goodresto.top",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Nia Owen",
+        "person_title": "President",
+        "source_url": "https://goodresto.top/data-driven-food-safety-testing.html",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "niccol@goodresto.top",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Brian Niccol",
+        "person_title": "Ceo",
+        "source_url": "https://goodresto.top/starbucks-us-sales-rise-7-7-percent.html",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "oils@goodresto.top",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Catania Oils",
+        "person_title": "President",
+        "source_url": "https://goodresto.top/catania-oils-ai-tools.html",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "operations@goodresto.top",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Why Restaurant Operations",
+        "person_title": "Owner",
+        "source_url": "https://goodresto.top/how-fb-owners-can-simplify-restaurant-operations-without-losing-the-personal-touch.html",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "owen@goodresto.top",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Nia Owen",
+        "person_title": "President",
+        "source_url": "https://goodresto.top/data-driven-food-safety-testing.html",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "p.back@goodresto.top",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Political Back",
+        "person_title": "President",
+        "source_url": "https://goodresto.top/cheesecake-factory-feud.html",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "plans@goodresto.top",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Kraft Heinz Plans",
+        "person_title": "Director Of Marketing",
+        "source_url": "https://goodresto.top/catania-oils-ai-tools.html",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "political.back@goodresto.top",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Political Back",
+        "person_title": "President",
+        "source_url": "https://goodresto.top/cheesecake-factory-feud.html",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "political@goodresto.top",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Political Back",
+        "person_title": "President",
+        "source_url": "https://goodresto.top/cheesecake-factory-feud.html",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "political_back@goodresto.top",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Political Back",
+        "person_title": "President",
+        "source_url": "https://goodresto.top/cheesecake-factory-feud.html",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "politicalb@goodresto.top",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Political Back",
+        "person_title": "President",
+        "source_url": "https://goodresto.top/cheesecake-factory-feud.html",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "q.assurance@goodresto.top",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Quality Assurance",
+        "person_title": "President",
+        "source_url": "https://goodresto.top/data-driven-food-safety-testing.html",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "quality.assurance@goodresto.top",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Quality Assurance",
+        "person_title": "President",
+        "source_url": "https://goodresto.top/data-driven-food-safety-testing.html",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "quality@goodresto.top",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Quality Assurance",
+        "person_title": "President",
+        "source_url": "https://goodresto.top/data-driven-food-safety-testing.html",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "quality_assurance@goodresto.top",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Quality Assurance",
+        "person_title": "President",
+        "source_url": "https://goodresto.top/data-driven-food-safety-testing.html",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "qualitya@goodresto.top",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Quality Assurance",
+        "person_title": "President",
+        "source_url": "https://goodresto.top/data-driven-food-safety-testing.html",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "r.hancock@goodresto.top",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Roger Hancock",
+        "person_title": "Ceo",
+        "source_url": "https://goodresto.top/category/restaurant-reviews",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "roger.hancock@goodresto.top",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Roger Hancock",
+        "person_title": "Ceo",
+        "source_url": "https://goodresto.top/category/restaurant-reviews",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "roger@goodresto.top",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Roger Hancock",
+        "person_title": "Ceo",
+        "source_url": "https://goodresto.top/category/restaurant-reviews",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "roger_hancock@goodresto.top",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Roger Hancock",
+        "person_title": "Ceo",
+        "source_url": "https://goodresto.top/category/restaurant-reviews",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "rogerh@goodresto.top",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Roger Hancock",
+        "person_title": "Ceo",
+        "source_url": "https://goodresto.top/category/restaurant-reviews",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "s.cha@goodresto.top",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Sue Lynne Cha",
+        "person_title": "President",
+        "source_url": "https://goodresto.top/beatbox-cinnabon-cinnamon-roll-drink.html",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "s.january@goodresto.top",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Starting January",
+        "person_title": "Ceo",
+        "source_url": "https://goodresto.top/mars-manufacturing-investment.html",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "starting.january@goodresto.top",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Starting January",
+        "person_title": "Ceo",
+        "source_url": "https://goodresto.top/mars-manufacturing-investment.html",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "starting@goodresto.top",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Starting January",
+        "person_title": "Ceo",
+        "source_url": "https://goodresto.top/mars-manufacturing-investment.html",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "starting_january@goodresto.top",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Starting January",
+        "person_title": "Ceo",
+        "source_url": "https://goodresto.top/mars-manufacturing-investment.html",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "startingj@goodresto.top",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Starting January",
+        "person_title": "Ceo",
+        "source_url": "https://goodresto.top/mars-manufacturing-investment.html",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "sue.cha@goodresto.top",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Sue Lynne Cha",
+        "person_title": "President",
+        "source_url": "https://goodresto.top/beatbox-cinnabon-cinnamon-roll-drink.html",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "sue@goodresto.top",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Sue Lynne Cha",
+        "person_title": "President",
+        "source_url": "https://goodresto.top/beatbox-cinnabon-cinnamon-roll-drink.html",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "sue_cha@goodresto.top",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Sue Lynne Cha",
+        "person_title": "President",
+        "source_url": "https://goodresto.top/beatbox-cinnabon-cinnamon-roll-drink.html",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "suec@goodresto.top",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Sue Lynne Cha",
+        "person_title": "President",
+        "source_url": "https://goodresto.top/beatbox-cinnabon-cinnamon-roll-drink.html",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "t.factory@goodresto.top",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "The Cheesecake Factory",
+        "person_title": "President",
+        "source_url": "https://goodresto.top/cheesecake-factory-feud.html",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "t.graves@goodresto.top",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Todd Graves",
+        "person_title": "Founder",
+        "source_url": "https://goodresto.top/raising-canos-new-restaurants-november.html",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "targets@goodresto.top",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "New Targets",
+        "person_title": "Ceo",
+        "source_url": "https://goodresto.top/kraft-heinz-price-hikes.html",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "the.factory@goodresto.top",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "The Cheesecake Factory",
+        "person_title": "President",
+        "source_url": "https://goodresto.top/cheesecake-factory-feud.html",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "the@goodresto.top",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "The Cheesecake Factory",
+        "person_title": "President",
+        "source_url": "https://goodresto.top/cheesecake-factory-feud.html",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "the_factory@goodresto.top",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "The Cheesecake Factory",
+        "person_title": "President",
+        "source_url": "https://goodresto.top/cheesecake-factory-feud.html",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "thef@goodresto.top",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "The Cheesecake Factory",
+        "person_title": "President",
+        "source_url": "https://goodresto.top/cheesecake-factory-feud.html",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "todd.graves@goodresto.top",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Todd Graves",
+        "person_title": "Founder",
+        "source_url": "https://goodresto.top/raising-canos-new-restaurants-november.html",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "todd@goodresto.top",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Todd Graves",
+        "person_title": "Founder",
+        "source_url": "https://goodresto.top/raising-canos-new-restaurants-november.html",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "todd_graves@goodresto.top",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Todd Graves",
+        "person_title": "Founder",
+        "source_url": "https://goodresto.top/raising-canos-new-restaurants-november.html",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "toddg@goodresto.top",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Todd Graves",
+        "person_title": "Founder",
+        "source_url": "https://goodresto.top/raising-canos-new-restaurants-november.html",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "van@goodresto.top",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Dirk Van",
+        "person_title": "Ceo",
+        "source_url": "https://goodresto.top/kraft-heinz-price-hikes.html",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "w.operations@goodresto.top",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Why Restaurant Operations",
+        "person_title": "Owner",
+        "source_url": "https://goodresto.top/how-fb-owners-can-simplify-restaurant-operations-without-losing-the-personal-touch.html",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "why.operations@goodresto.top",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Why Restaurant Operations",
+        "person_title": "Owner",
+        "source_url": "https://goodresto.top/how-fb-owners-can-simplify-restaurant-operations-without-losing-the-personal-touch.html",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "why@goodresto.top",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Why Restaurant Operations",
+        "person_title": "Owner",
+        "source_url": "https://goodresto.top/how-fb-owners-can-simplify-restaurant-operations-without-losing-the-personal-touch.html",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "why_operations@goodresto.top",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Why Restaurant Operations",
+        "person_title": "Owner",
+        "source_url": "https://goodresto.top/how-fb-owners-can-simplify-restaurant-operations-without-losing-the-personal-touch.html",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "whyo@goodresto.top",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Why Restaurant Operations",
+        "person_title": "Owner",
+        "source_url": "https://goodresto.top/how-fb-owners-can-simplify-restaurant-operations-without-losing-the-personal-touch.html",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "worth@goodresto.top",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Fort Worth",
+        "person_title": "President",
+        "source_url": "https://goodresto.top/upf-labels-cost-food-industry.html",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "zhou@goodresto.top",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "David Zhou",
+        "person_title": "Co-Founder",
+        "source_url": "https://goodresto.top/gen-korean-bbq-rebranding.html",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_pages": [
+      {
+        "url": "https://goodresto.top",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://goodresto.top/contact-us",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://goodresto.top/about-us",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://goodresto.top/about-us/",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://goodresto.top/contact-us/",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://goodresto.top/",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://goodresto.top/category/chef-interviews",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://goodresto.top/food-industry-labor-costs-productivity.html",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://goodresto.top/mars-manufacturing-investment.html",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://goodresto.top/usda-turkey-price-surge.html",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://goodresto.top/cheese-chunks-acidic-sauces-processing.html",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://goodresto.top/efsa-safety-solein-protein-ingredient.html",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://goodresto.top/uk-blocks-mccormick-unilever-food-deal.html",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://goodresto.top/data-driven-food-safety-testing.html",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://goodresto.top/pfas-detection-chicken-eggs.html",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://goodresto.top/gen-korean-bbq-rebranding.html",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://goodresto.top/category/dining-trends",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://goodresto.top/fda-recalls-oliva-products-undisclosed-sesame.html",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://goodresto.top/kraft-heinz-price-hikes.html",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://goodresto.top/small-plants-test-recall-readiness-mock-drills.html",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://goodresto.top/texas-sues-gerber-arsenic-lead-baby-food.html",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://goodresto.top/upf-label-costs.html",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://goodresto.top/food-giants-automate-cut-jobs.html",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://goodresto.top/lab-grown-wagyu-pet-food-approval.html",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://goodresto.top/shift-functional-nutrition-market.html",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://goodresto.top/raising-canos-new-restaurants-november.html",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://goodresto.top/category/menu-spotlights",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://goodresto.top/food-industry-productivity-costs.html",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://goodresto.top/cheesecake-factory-feud.html",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://goodresto.top/how-fb-owners-can-simplify-restaurant-operations-without-losing-the-personal-touch.html",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://goodresto.top/starbucks-us-sales-rise-7-7-percent.html",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://goodresto.top/nostalgic-desserts-sales.html",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://goodresto.top/beatbox-cinnabon-cinnamon-roll-drink.html",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://goodresto.top/walmart-affordable-frozen-desserts.html",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://goodresto.top/new-hampshire-venison-whiskey-release.html",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://goodresto.top/canned-biscuits-warm-sandwiches.html",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://goodresto.top/category/reservation-guides",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://goodresto.top/maersk-india-saudi-direct-shipping-route.html",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://goodresto.top/upf-labels-cost-food-industry.html",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://goodresto.top/dole-food-industry.html",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://goodresto.top/glp-1-users-spend-more-eating-less.html",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://goodresto.top/catania-oils-ai-tools.html",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://goodresto.top/snack-reformulation-consumer-pushback.html",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://goodresto.top/uk-food-rules-miss-unhealthy-products.html",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://goodresto.top/new-computational-method-gut-health.html",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://goodresto.top/uk-eu-brexit-food-trade-checks.html",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://goodresto.top/category/restaurant-reviews",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://goodresto.top/weight-loss-meds-impact.html",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://goodresto.top/food-executives-urged-to-prepare-for-larger-recalls.html",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://goodresto.top/lenders-scrutinize-financial-health.html",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [
+      {
+        "page_url": "https://goodresto.top/contact-us",
+        "action": "/contact-us#wpcf7-f10011812-p10012993-o1",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://goodresto.top/contact-us/",
+        "action": "/contact-us#wpcf7-f10011812-p10012993-o1",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://goodresto.top/food-industry-labor-costs-productivity.html",
+        "action": "https://goodresto.top/wp-comments-post.php",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://goodresto.top/mars-manufacturing-investment.html",
+        "action": "https://goodresto.top/wp-comments-post.php",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://goodresto.top/usda-turkey-price-surge.html",
+        "action": "https://goodresto.top/wp-comments-post.php",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://goodresto.top/cheese-chunks-acidic-sauces-processing.html",
+        "action": "https://goodresto.top/wp-comments-post.php",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://goodresto.top/efsa-safety-solein-protein-ingredient.html",
+        "action": "https://goodresto.top/wp-comments-post.php",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://goodresto.top/uk-blocks-mccormick-unilever-food-deal.html",
+        "action": "https://goodresto.top/wp-comments-post.php",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://goodresto.top/data-driven-food-safety-testing.html",
+        "action": "https://goodresto.top/wp-comments-post.php",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://goodresto.top/pfas-detection-chicken-eggs.html",
+        "action": "https://goodresto.top/wp-comments-post.php",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://goodresto.top/gen-korean-bbq-rebranding.html",
+        "action": "https://goodresto.top/wp-comments-post.php",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://goodresto.top/fda-recalls-oliva-products-undisclosed-sesame.html",
+        "action": "https://goodresto.top/wp-comments-post.php",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://goodresto.top/kraft-heinz-price-hikes.html",
+        "action": "https://goodresto.top/wp-comments-post.php",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://goodresto.top/small-plants-test-recall-readiness-mock-drills.html",
+        "action": "https://goodresto.top/wp-comments-post.php",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://goodresto.top/texas-sues-gerber-arsenic-lead-baby-food.html",
+        "action": "https://goodresto.top/wp-comments-post.php",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://goodresto.top/upf-label-costs.html",
+        "action": "https://goodresto.top/wp-comments-post.php",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://goodresto.top/food-giants-automate-cut-jobs.html",
+        "action": "https://goodresto.top/wp-comments-post.php",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://goodresto.top/lab-grown-wagyu-pet-food-approval.html",
+        "action": "https://goodresto.top/wp-comments-post.php",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://goodresto.top/shift-functional-nutrition-market.html",
+        "action": "https://goodresto.top/wp-comments-post.php",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://goodresto.top/raising-canos-new-restaurants-november.html",
+        "action": "https://goodresto.top/wp-comments-post.php",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://goodresto.top/food-industry-productivity-costs.html",
+        "action": "https://goodresto.top/wp-comments-post.php",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://goodresto.top/cheesecake-factory-feud.html",
+        "action": "https://goodresto.top/wp-comments-post.php",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://goodresto.top/how-fb-owners-can-simplify-restaurant-operations-without-losing-the-personal-touch.html",
+        "action": "https://goodresto.top/wp-comments-post.php",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://goodresto.top/starbucks-us-sales-rise-7-7-percent.html",
+        "action": "https://goodresto.top/wp-comments-post.php",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://goodresto.top/nostalgic-desserts-sales.html",
+        "action": "https://goodresto.top/wp-comments-post.php",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://goodresto.top/beatbox-cinnabon-cinnamon-roll-drink.html",
+        "action": "https://goodresto.top/wp-comments-post.php",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://goodresto.top/walmart-affordable-frozen-desserts.html",
+        "action": "https://goodresto.top/wp-comments-post.php",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://goodresto.top/new-hampshire-venison-whiskey-release.html",
+        "action": "https://goodresto.top/wp-comments-post.php",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://goodresto.top/canned-biscuits-warm-sandwiches.html",
+        "action": "https://goodresto.top/wp-comments-post.php",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://goodresto.top/maersk-india-saudi-direct-shipping-route.html",
+        "action": "https://goodresto.top/wp-comments-post.php",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://goodresto.top/upf-labels-cost-food-industry.html",
+        "action": "https://goodresto.top/wp-comments-post.php",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://goodresto.top/dole-food-industry.html",
+        "action": "https://goodresto.top/wp-comments-post.php",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://goodresto.top/glp-1-users-spend-more-eating-less.html",
+        "action": "https://goodresto.top/wp-comments-post.php",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://goodresto.top/catania-oils-ai-tools.html",
+        "action": "https://goodresto.top/wp-comments-post.php",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://goodresto.top/snack-reformulation-consumer-pushback.html",
+        "action": "https://goodresto.top/wp-comments-post.php",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://goodresto.top/uk-food-rules-miss-unhealthy-products.html",
+        "action": "https://goodresto.top/wp-comments-post.php",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://goodresto.top/new-computational-method-gut-health.html",
+        "action": "https://goodresto.top/wp-comments-post.php",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://goodresto.top/uk-eu-brexit-food-trade-checks.html",
+        "action": "https://goodresto.top/wp-comments-post.php",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://goodresto.top/weight-loss-meds-impact.html",
+        "action": "https://goodresto.top/wp-comments-post.php",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://goodresto.top/food-executives-urged-to-prepare-for-larger-recalls.html",
+        "action": "https://goodresto.top/wp-comments-post.php",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://goodresto.top/lenders-scrutinize-financial-health.html",
+        "action": "https://goodresto.top/wp-comments-post.php",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message"
+        ],
+        "captcha_protected": false
+      }
+    ],
+    "company_summary": "Tables Worth Booking",
+    "source_urls": [],
+    "reason": "domain_time_budget",
+    "pages_fetched": 77,
+    "keenable_credits_used": 0,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "gourmetmealkits.com",
+    "company_name": "Gourmet Meal Kits \u2013 Gourmet Meal Kits",
+    "website": "https://gourmetmealkits.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [
+      {
+        "address": "b.shaw@gourmetmealkits.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Bruce Shaw",
+        "person_title": "Founder",
+        "source_url": "https://gourmetmealkits.com",
+        "source_type": "archived",
+        "snapshot_date": "2019-03-26"
+      },
+      {
+        "address": "bruce.shaw@gourmetmealkits.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Bruce Shaw",
+        "person_title": "Founder",
+        "source_url": "https://gourmetmealkits.com",
+        "source_type": "archived",
+        "snapshot_date": "2019-03-26"
+      },
+      {
+        "address": "bruce@gourmetmealkits.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Bruce Shaw",
+        "person_title": "Founder",
+        "source_url": "https://gourmetmealkits.com",
+        "source_type": "archived",
+        "snapshot_date": "2019-03-26"
+      },
+      {
+        "address": "bruce_shaw@gourmetmealkits.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Bruce Shaw",
+        "person_title": "Founder",
+        "source_url": "https://gourmetmealkits.com",
+        "source_type": "archived",
+        "snapshot_date": "2019-03-26"
+      },
+      {
+        "address": "bruces@gourmetmealkits.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Bruce Shaw",
+        "person_title": "Founder",
+        "source_url": "https://gourmetmealkits.com",
+        "source_type": "archived",
+        "snapshot_date": "2019-03-26"
+      },
+      {
+        "address": "chieh@gourmetmealkits.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Watch Boxed Chieh",
+        "person_title": "Ceo",
+        "source_url": "https://gourmetmealkits.com",
+        "source_type": "archived",
+        "snapshot_date": "2019-03-26"
+      },
+      {
+        "address": "shaw@gourmetmealkits.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Bruce Shaw",
+        "person_title": "Founder",
+        "source_url": "https://gourmetmealkits.com",
+        "source_type": "archived",
+        "snapshot_date": "2019-03-26"
+      },
+      {
+        "address": "w.chieh@gourmetmealkits.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Watch Boxed Chieh",
+        "person_title": "Ceo",
+        "source_url": "https://gourmetmealkits.com",
+        "source_type": "archived",
+        "snapshot_date": "2019-03-26"
+      },
+      {
+        "address": "watch.chieh@gourmetmealkits.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Watch Boxed Chieh",
+        "person_title": "Ceo",
+        "source_url": "https://gourmetmealkits.com",
+        "source_type": "archived",
+        "snapshot_date": "2019-03-26"
+      },
+      {
+        "address": "watch@gourmetmealkits.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Watch Boxed Chieh",
+        "person_title": "Ceo",
+        "source_url": "https://gourmetmealkits.com",
+        "source_type": "archived",
+        "snapshot_date": "2019-03-26"
+      },
+      {
+        "address": "watch_chieh@gourmetmealkits.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Watch Boxed Chieh",
+        "person_title": "Ceo",
+        "source_url": "https://gourmetmealkits.com",
+        "source_type": "archived",
+        "snapshot_date": "2019-03-26"
+      },
+      {
+        "address": "watchc@gourmetmealkits.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Watch Boxed Chieh",
+        "person_title": "Ceo",
+        "source_url": "https://gourmetmealkits.com",
+        "source_type": "archived",
+        "snapshot_date": "2019-03-26"
+      }
+    ],
+    "contact_pages": [
+      {
+        "url": "https://gourmetmealkits.com",
+        "page_type": "home",
+        "source_type": "archived",
+        "snapshot_date": "2019-03-26"
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "More cookbooks are published every year than any other category. Why? Because all too many Americans don\u2019t know how to cook and don\u2019t understand the process.",
+    "source_urls": [],
+    "reason": "domain_time_budget",
+    "pages_fetched": 3
+  },
+  {
+    "company_domain": "highya.com",
+    "company_name": "Best Subscription Meal Kits",
+    "website": "https://highya.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "identity_domain_mismatch",
+    "pages_fetched": 1
+  },
+  {
+    "company_domain": "internetmarketinginc.com",
+    "company_name": "Meal Kits: Why Customization Is Important",
+    "website": "https://internetmarketinginc.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "identity_domain_mismatch",
+    "pages_fetched": 1
+  },
+  {
+    "company_domain": "journalgazette.net",
+    "company_name": "Meal-kit deliveries seeing boom in US",
+    "website": "https://journalgazette.net",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "identity_domain_mismatch",
+    "pages_fetched": 1
+  },
+  {
+    "company_domain": "littlefamilyadventure.com",
+    "company_name": "15+ Best Food Subscription Boxes, Meal Kits, and Meal Delivery Services to Save You Time and Money",
+    "website": "https://littlefamilyadventure.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "identity_domain_mismatch",
+    "pages_fetched": 1
+  }
+]
