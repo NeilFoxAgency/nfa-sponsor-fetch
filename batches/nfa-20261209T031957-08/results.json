@@ -1,0 +1,4144 @@
+[
+  {
+    "company_domain": "airflow.com",
+    "company_name": "AIRFLOW",
+    "website": "https://airflow.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [
+      {
+        "address": "info@airflow.com",
+        "confidence": "highest",
+        "source_url": "https://airflow.com/help/contact",
+        "source_type": "archived",
+        "snapshot_date": "2026-10-06",
+        "context_snippet": ": +44 (0) 1494 525252 VAT No: GB 342 8323 66 Email: info@airflow.com How to Find Us (PDF) Send Us a Message"
+      },
+      {
+        "address": "info@airflow.cz",
+        "confidence": "highest",
+        "source_url": "https://airflow.com/about-us/office-locations",
+        "source_type": "archived",
+        "snapshot_date": "2026-10-06",
+        "context_snippet": "Fax: 0040 02 74772370 Email: info@airflow.cz Web: airflow.cz/"
+      },
+      {
+        "address": "info@airflow.de",
+        "confidence": "highest",
+        "source_url": "https://airflow.com/about-us/office-locations",
+        "source_type": "archived",
+        "snapshot_date": "2026-10-06",
+        "context_snippet": "Fax: 0049 222 6920511 Email: info@airflow.de Web: airflow.de/"
+      },
+      {
+        "address": "customer_services@airflow.com",
+        "confidence": "high",
+        "source_url": "https://www.airflow.com/niceic",
+        "source_type": "archived",
+        "snapshot_date": "2026-10-06",
+        "context_snippet": "d or can no longer attend a course, we ask that you notify customer_services@airflow.com at least two weeks in advance of the course start date. Ca"
+      }
+    ],
+    "role_emails": [
+      "customer_services@airflow.com",
+      "info@airflow.com",
+      "info@airflow.cz",
+      "info@airflow.de"
+    ],
+    "email_candidates": [
+      {
+        "address": "a.limited@airflow.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Airflow Developments Limited",
+        "person_title": "Founder",
+        "source_url": "https://airflow.com/about-us/office-locations",
+        "source_type": "archived",
+        "snapshot_date": "2026-10-06"
+      },
+      {
+        "address": "a.wilson@airflow.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Alexander Conner Wilson",
+        "person_title": "Founder",
+        "source_url": "https://airflow.com/our-story",
+        "source_type": "archived",
+        "snapshot_date": "2019-11-14"
+      },
+      {
+        "address": "airflow.limited@airflow.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Airflow Developments Limited",
+        "person_title": "Founder",
+        "source_url": "https://airflow.com/about-us/office-locations",
+        "source_type": "archived",
+        "snapshot_date": "2026-10-06"
+      },
+      {
+        "address": "airflow@airflow.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Airflow Developments Limited",
+        "person_title": "Founder",
+        "source_url": "https://airflow.com/about-us/office-locations",
+        "source_type": "archived",
+        "snapshot_date": "2026-10-06"
+      },
+      {
+        "address": "airflow_limited@airflow.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Airflow Developments Limited",
+        "person_title": "Founder",
+        "source_url": "https://airflow.com/about-us/office-locations",
+        "source_type": "archived",
+        "snapshot_date": "2026-10-06"
+      },
+      {
+        "address": "airflowl@airflow.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Airflow Developments Limited",
+        "person_title": "Founder",
+        "source_url": "https://airflow.com/about-us/office-locations",
+        "source_type": "archived",
+        "snapshot_date": "2026-10-06"
+      },
+      {
+        "address": "alexander.wilson@airflow.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Alexander Conner Wilson",
+        "person_title": "Founder",
+        "source_url": "https://airflow.com/our-story",
+        "source_type": "archived",
+        "snapshot_date": "2019-11-14"
+      },
+      {
+        "address": "alexander@airflow.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Alexander Conner Wilson",
+        "person_title": "Founder",
+        "source_url": "https://airflow.com/our-story",
+        "source_type": "archived",
+        "snapshot_date": "2019-11-14"
+      },
+      {
+        "address": "alexander_wilson@airflow.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Alexander Conner Wilson",
+        "person_title": "Founder",
+        "source_url": "https://airflow.com/our-story",
+        "source_type": "archived",
+        "snapshot_date": "2019-11-14"
+      },
+      {
+        "address": "alexanderw@airflow.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Alexander Conner Wilson",
+        "person_title": "Founder",
+        "source_url": "https://airflow.com/our-story",
+        "source_type": "archived",
+        "snapshot_date": "2019-11-14"
+      },
+      {
+        "address": "limited@airflow.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Airflow Developments Limited",
+        "person_title": "Founder",
+        "source_url": "https://airflow.com/about-us/office-locations",
+        "source_type": "archived",
+        "snapshot_date": "2026-10-06"
+      },
+      {
+        "address": "wilson@airflow.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Alexander Conner Wilson",
+        "person_title": "Founder",
+        "source_url": "https://airflow.com/our-story",
+        "source_type": "archived",
+        "snapshot_date": "2019-11-14"
+      }
+    ],
+    "contact_pages": [
+      {
+        "url": "https://airflow.com",
+        "page_type": "home",
+        "source_type": "archived",
+        "snapshot_date": "2026-10-06"
+      },
+      {
+        "url": "https://airflow.com/support",
+        "page_type": "support",
+        "source_type": "archived",
+        "snapshot_date": "2019-11-19"
+      },
+      {
+        "url": "https://airflow.com/contactus",
+        "page_type": "contact",
+        "source_type": "archived",
+        "snapshot_date": "2020-12-01"
+      },
+      {
+        "url": "https://airflow.com/about-us",
+        "page_type": "about",
+        "source_type": "archived",
+        "snapshot_date": "2026-05-20"
+      },
+      {
+        "url": "https://airflow.com/help",
+        "page_type": "support",
+        "source_type": "archived",
+        "snapshot_date": "2026-10-06"
+      },
+      {
+        "url": "https://airflow.com/our-story",
+        "page_type": "about",
+        "source_type": "archived",
+        "snapshot_date": "2019-11-14"
+      },
+      {
+        "url": "https://airflow.com/help/contact",
+        "page_type": "contact",
+        "source_type": "archived",
+        "snapshot_date": "2026-10-06"
+      },
+      {
+        "url": "https://airflow.com/about-us/blog/article?article_id=130&article_desc=NICEIC-Course-Announcement",
+        "page_type": "about",
+        "source_type": "archived",
+        "snapshot_date": "2026-10-06"
+      },
+      {
+        "url": "https://airflow.com/about-us/blog/article?article_id=128&article_desc=Airflow-x-Ideal-Bathrooms",
+        "page_type": "about",
+        "source_type": "archived",
+        "snapshot_date": "2026-10-06"
+      },
+      {
+        "url": "https://airflow.com/about-us/blog/article?article_id=127&article_desc=Airflows-New-Fan-Helping-Housing-Providers-Tackle-Damp-and-Mould",
+        "page_type": "about",
+        "source_type": "archived",
+        "snapshot_date": "2026-10-06"
+      },
+      {
+        "url": "https://airflow.com/about-us/blog/article?article_id=126&article_desc=Intelligent-Extractor-Fan-with-Built-in-Performance-Monitoring",
+        "page_type": "about",
+        "source_type": "archived",
+        "snapshot_date": "2026-10-06"
+      },
+      {
+        "url": "https://airflow.com/about-us/blog/article?article_id=125&article_desc=Repair-Dont-Replace-How-Our-Spares-Kits-Support-a-Circular-Economy",
+        "page_type": "about",
+        "source_type": "archived",
+        "snapshot_date": "2026-10-06"
+      },
+      {
+        "url": "https://airflow.com/about-us/blog/article?article_id=123&article_desc=The-best-MVHR-systems-and-ventilation-solutions-for-residential-builds-Our-experts-weigh-in",
+        "page_type": "about",
+        "source_type": "archived",
+        "snapshot_date": "2026-10-06"
+      },
+      {
+        "url": "https://airflow.com/about-us/accreditations",
+        "page_type": "about",
+        "source_type": "archived",
+        "snapshot_date": "2026-10-06"
+      },
+      {
+        "url": "https://airflow.com/about-us/memberships",
+        "page_type": "about",
+        "source_type": "archived",
+        "snapshot_date": "2026-10-06"
+      },
+      {
+        "url": "https://airflow.com/about-us/our-story",
+        "page_type": "about",
+        "source_type": "archived",
+        "snapshot_date": "2026-10-06"
+      },
+      {
+        "url": "https://airflow.com/about-us/office-locations",
+        "page_type": "about",
+        "source_type": "archived",
+        "snapshot_date": "2026-10-06"
+      },
+      {
+        "url": "https://airflow.com/about-us/sustainability-at-airflow",
+        "page_type": "about",
+        "source_type": "archived",
+        "snapshot_date": "2026-10-06"
+      },
+      {
+        "url": "https://airflow.com/about-us/blog",
+        "page_type": "about",
+        "source_type": "archived",
+        "snapshot_date": "2026-10-06"
+      },
+      {
+        "url": "https://airflow.com/about-us/uk-distributors",
+        "page_type": "about",
+        "source_type": "archived",
+        "snapshot_date": "2026-10-06"
+      },
+      {
+        "url": "https://airflow.com/",
+        "page_type": "home",
+        "source_type": "archived",
+        "snapshot_date": "2026-10-06"
+      },
+      {
+        "url": "https://airflow.com/sectors",
+        "page_type": "other",
+        "source_type": "archived",
+        "snapshot_date": "2026-03-21"
+      },
+      {
+        "url": "https://airflow.com/category",
+        "page_type": "other",
+        "source_type": "archived",
+        "snapshot_date": "2026-08-13"
+      },
+      {
+        "url": "https://airflow.com/training-services/air-academy",
+        "page_type": "other",
+        "source_type": "archived",
+        "snapshot_date": "2025-03-24"
+      },
+      {
+        "url": "https://airflow.com/sign-in",
+        "page_type": "other",
+        "source_type": "archived",
+        "snapshot_date": "2026-07-16"
+      },
+      {
+        "url": "https://airflow.com/checkout/view-basket",
+        "page_type": "other",
+        "source_type": "archived",
+        "snapshot_date": "2026-06-15"
+      },
+      {
+        "url": "https://www.airflow.com/",
+        "page_type": "home",
+        "source_type": "archived",
+        "snapshot_date": "2026-10-06"
+      },
+      {
+        "url": "https://www.airflow.com/niceic",
+        "page_type": "other",
+        "source_type": "archived",
+        "snapshot_date": "2026-10-06"
+      },
+      {
+        "url": "https://www.airflow.com/useful-links/selection-software",
+        "page_type": "other",
+        "source_type": "archived",
+        "snapshot_date": "2026-07-16"
+      },
+      {
+        "url": "https://www.airflow.com/quietairblackeditionhalopage",
+        "page_type": "other",
+        "source_type": "archived",
+        "snapshot_date": "2025-03-24"
+      },
+      {
+        "url": "https://www.airflow.com/products/duplexbase-ps",
+        "page_type": "other",
+        "source_type": "archived",
+        "snapshot_date": "2026-08-09"
+      },
+      {
+        "url": "https://www.airflow.com/products/iconsmart",
+        "page_type": "other",
+        "source_type": "archived",
+        "snapshot_date": "2026-07-16"
+      },
+      {
+        "url": "https://airflow.com/category/commercial-heat-recovery",
+        "page_type": "other",
+        "source_type": "archived",
+        "snapshot_date": "2026-07-16"
+      },
+      {
+        "url": "https://airflow.com/useful-links/selection-software",
+        "page_type": "other",
+        "source_type": "archived",
+        "snapshot_date": "2026-07-16"
+      },
+      {
+        "url": "https://airflow.com/sectors/commercial",
+        "page_type": "other",
+        "source_type": "archived",
+        "snapshot_date": "2026-07-16"
+      },
+      {
+        "url": "https://airflow.com/sectors/residential",
+        "page_type": "other",
+        "source_type": "archived",
+        "snapshot_date": "2026-07-16"
+      },
+      {
+        "url": "https://airflow.com/sectors/socialhousing",
+        "page_type": "other",
+        "source_type": "archived",
+        "snapshot_date": "2026-07-11"
+      },
+      {
+        "url": "https://airflow.com/casestudies",
+        "page_type": "other",
+        "source_type": "archived",
+        "snapshot_date": "2026-07-11"
+      },
+      {
+        "url": "https://airflow.com/news-and-insights",
+        "page_type": "press",
+        "source_type": "archived",
+        "snapshot_date": "2026-10-06"
+      },
+      {
+        "url": "https://airflow.com/statements/anti-slavery-statement",
+        "page_type": "other",
+        "source_type": "archived",
+        "snapshot_date": "2026-07-11"
+      },
+      {
+        "url": "https://airflow.com/environmental-policy",
+        "page_type": "other",
+        "source_type": "archived",
+        "snapshot_date": "2026-11-18"
+      },
+      {
+        "url": "https://airflow.com/statements/privacy-policy",
+        "page_type": "legal",
+        "source_type": "archived",
+        "snapshot_date": "2026-10-06"
+      },
+      {
+        "url": "https://airflow.com/quality-policy",
+        "page_type": "other",
+        "source_type": "archived",
+        "snapshot_date": "2026-10-06"
+      },
+      {
+        "url": "https://airflow.com/statements/reach-declaration",
+        "page_type": "other",
+        "source_type": "archived",
+        "snapshot_date": "2026-07-11"
+      },
+      {
+        "url": "https://airflow.com/statements/rohs",
+        "page_type": "other",
+        "source_type": "archived",
+        "snapshot_date": "2026-07-11"
+      },
+      {
+        "url": "https://airflow.com/sustainableprocurementpolicy",
+        "page_type": "other",
+        "source_type": "archived",
+        "snapshot_date": "2026-08-09"
+      },
+      {
+        "url": "https://airflow.com/statements/terms-and-conditions",
+        "page_type": "legal",
+        "source_type": "archived",
+        "snapshot_date": "2026-10-06"
+      },
+      {
+        "url": "https://airflow.com/waste-batteries-regulation",
+        "page_type": "other",
+        "source_type": "archived",
+        "snapshot_date": "2026-06-15"
+      },
+      {
+        "url": "https://airflow.com/statements/weee",
+        "page_type": "other",
+        "source_type": "archived",
+        "snapshot_date": "2026-07-11"
+      },
+      {
+        "url": "https://www.airflow.com/cpdseminars",
+        "page_type": "other",
+        "source_type": "archived",
+        "snapshot_date": "2026-09-11"
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [
+      "https://airflow.com/support",
+      "https://airflow.com/contactus",
+      "https://airflow.com/our-story",
+      "https://airflow.com/help/contact",
+      "https://airflow.com/about-us/office-locations",
+      "https://airflow.com/training-services/air-academy",
+      "https://www.airflow.com/niceic",
+      "https://airflow.com/statements/terms-and-conditions",
+      "https://airflow.com/waste-batteries-regulation",
+      "https://airflow.com/statements/weee"
+    ],
+    "reason": "no_named_contacts",
+    "pages_fetched": 72,
+    "keenable_credits_used": 0,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "newton.co",
+    "company_name": "NEWTON",
+    "website": "https://newton.co",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [
+      {
+        "address": "bounties@newton.co",
+        "confidence": "highest",
+        "source_url": "https://newton.co/report-a-security-vulnerability",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "lution. To submit a vulnerability, please send an email to bounties@newton.co . Please try to be as descriptive as possible including ste"
+      },
+      {
+        "address": "hello@newton.co",
+        "confidence": "highest",
+        "source_url": "https://newton.co/privacy",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "formation being held by us, please contact us by e-mail at hello@newton.co . Only amendments which can be verified by us will be accep"
+      },
+      {
+        "address": "info@newton.co",
+        "confidence": "highest",
+        "source_url": "https://newton.co",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": ""
+      },
+      {
+        "address": "investigations@newton.co",
+        "confidence": "highest",
+        "source_url": "https://newton.co/law-enforcement",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "n investigation, please contact our Investigations team at investigations@newton.co . \u200d Please note that we require a judicial order to disclo"
+      },
+      {
+        "address": "support@newton.co",
+        "confidence": "highest",
+        "source_url": "https://newton.co/support",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": ""
+      },
+      {
+        "address": "complaints@newton.co",
+        "confidence": "high",
+        "source_url": "https://newton.co/relationship-disclosure",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "laint about our products or services, you may contact us at complaints@newton.co. We will acknowledge your complaint and provide a written r"
+      },
+      {
+        "address": "privacy@newton.co",
+        "confidence": "high",
+        "source_url": "https://newton.co/security",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "Visit our Privacy Policy for more info, or contact us at privacy@Newton.co or 180 John Street, Toronto, ON."
+      },
+      {
+        "address": "u003esupport@newton.co",
+        "confidence": "high",
+        "source_url": "https://newton.co/security",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": ""
+      }
+    ],
+    "role_emails": [
+      "bounties@newton.co",
+      "complaints@newton.co",
+      "hello@newton.co",
+      "info@newton.co",
+      "investigations@newton.co",
+      "privacy@newton.co",
+      "support@newton.co",
+      "u003esupport@newton.co"
+    ],
+    "email_candidates": [
+      {
+        "address": "april@newton.co",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "In April",
+        "person_title": "Founder",
+        "source_url": "https://newton.co/coins/pepe",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "baird@newton.co",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Leemon Baird",
+        "person_title": "Ceo",
+        "source_url": "https://newton.co/coins/hedera",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "d.palmer@newton.co",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Dogecoin Jackson Palmer",
+        "person_title": "Co-Founder",
+        "source_url": "https://newton.co/coins/dogecoin",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "dogecoin.palmer@newton.co",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Dogecoin Jackson Palmer",
+        "person_title": "Co-Founder",
+        "source_url": "https://newton.co/coins/dogecoin",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "dogecoin@newton.co",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Dogecoin Jackson Palmer",
+        "person_title": "Co-Founder",
+        "source_url": "https://newton.co/coins/dogecoin",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "dogecoin_palmer@newton.co",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Dogecoin Jackson Palmer",
+        "person_title": "Co-Founder",
+        "source_url": "https://newton.co/coins/dogecoin",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "dogecoinp@newton.co",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Dogecoin Jackson Palmer",
+        "person_title": "Co-Founder",
+        "source_url": "https://newton.co/coins/dogecoin",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "e.highs@newton.co",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Ethereum Nears Highs",
+        "person_title": "Co-Founder",
+        "source_url": "https://newton.co/blog",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "e.musk@newton.co",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Elon Musk",
+        "person_title": "Founder",
+        "source_url": "https://newton.co/coins/dogecoin",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "elon.musk@newton.co",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Elon Musk",
+        "person_title": "Founder",
+        "source_url": "https://newton.co/coins/dogecoin",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "elon@newton.co",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Elon Musk",
+        "person_title": "Founder",
+        "source_url": "https://newton.co/coins/dogecoin",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "elon_musk@newton.co",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Elon Musk",
+        "person_title": "Founder",
+        "source_url": "https://newton.co/coins/dogecoin",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "elonm@newton.co",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Elon Musk",
+        "person_title": "Founder",
+        "source_url": "https://newton.co/coins/dogecoin",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "ethereum.highs@newton.co",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Ethereum Nears Highs",
+        "person_title": "Co-Founder",
+        "source_url": "https://newton.co/blog",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "ethereum@newton.co",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Ethereum Nears Highs",
+        "person_title": "Co-Founder",
+        "source_url": "https://newton.co/blog",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "ethereum_highs@newton.co",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Ethereum Nears Highs",
+        "person_title": "Co-Founder",
+        "source_url": "https://newton.co/blog",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "ethereumh@newton.co",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Ethereum Nears Highs",
+        "person_title": "Co-Founder",
+        "source_url": "https://newton.co/blog",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "g.verdian@newton.co",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Gilbert Verdian",
+        "person_title": "Co-Founder",
+        "source_url": "https://newton.co/coins/quant",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "g.wood@newton.co",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Gavin Wood",
+        "person_title": "Co-Founder",
+        "source_url": "https://newton.co/coins/polkadot",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "gavin.wood@newton.co",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Gavin Wood",
+        "person_title": "Co-Founder",
+        "source_url": "https://newton.co/coins/polkadot",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "gavin@newton.co",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Gavin Wood",
+        "person_title": "Co-Founder",
+        "source_url": "https://newton.co/coins/polkadot",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "gavin_wood@newton.co",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Gavin Wood",
+        "person_title": "Co-Founder",
+        "source_url": "https://newton.co/coins/polkadot",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "gavinw@newton.co",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Gavin Wood",
+        "person_title": "Co-Founder",
+        "source_url": "https://newton.co/coins/polkadot",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "gilbert.verdian@newton.co",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Gilbert Verdian",
+        "person_title": "Co-Founder",
+        "source_url": "https://newton.co/coins/quant",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "gilbert@newton.co",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Gilbert Verdian",
+        "person_title": "Co-Founder",
+        "source_url": "https://newton.co/coins/quant",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "gilbert_verdian@newton.co",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Gilbert Verdian",
+        "person_title": "Co-Founder",
+        "source_url": "https://newton.co/coins/quant",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "gilbertv@newton.co",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Gilbert Verdian",
+        "person_title": "Co-Founder",
+        "source_url": "https://newton.co/coins/quant",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "harmon@newton.co",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Mance Harmon",
+        "person_title": "Ceo",
+        "source_url": "https://newton.co/coins/hedera",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "highs@newton.co",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Ethereum Nears Highs",
+        "person_title": "Co-Founder",
+        "source_url": "https://newton.co/blog",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "i.april@newton.co",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "In April",
+        "person_title": "Founder",
+        "source_url": "https://newton.co/coins/pepe",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "in.april@newton.co",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "In April",
+        "person_title": "Founder",
+        "source_url": "https://newton.co/coins/pepe",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "in@newton.co",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "In April",
+        "person_title": "Founder",
+        "source_url": "https://newton.co/coins/pepe",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "in_april@newton.co",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "In April",
+        "person_title": "Founder",
+        "source_url": "https://newton.co/coins/pepe",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "ina@newton.co",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "In April",
+        "person_title": "Founder",
+        "source_url": "https://newton.co/coins/pepe",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "inc@newton.co",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Persona Identities Inc",
+        "person_title": "Owner",
+        "source_url": "https://newton.co/terms-of-use",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "inu@newton.co",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Shiba Inu",
+        "person_title": "Co-Founder",
+        "source_url": "https://newton.co/coins/dogecoin",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "j.kim@newton.co",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Joyce Kim",
+        "person_title": "Co-Founder",
+        "source_url": "https://newton.co/coins/stellar",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "joyce.kim@newton.co",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Joyce Kim",
+        "person_title": "Co-Founder",
+        "source_url": "https://newton.co/coins/stellar",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "joyce@newton.co",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Joyce Kim",
+        "person_title": "Co-Founder",
+        "source_url": "https://newton.co/coins/stellar",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "joyce_kim@newton.co",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Joyce Kim",
+        "person_title": "Co-Founder",
+        "source_url": "https://newton.co/coins/stellar",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "joycek@newton.co",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Joyce Kim",
+        "person_title": "Co-Founder",
+        "source_url": "https://newton.co/coins/stellar",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "kim@newton.co",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Joyce Kim",
+        "person_title": "Co-Founder",
+        "source_url": "https://newton.co/coins/stellar",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "l.baird@newton.co",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Leemon Baird",
+        "person_title": "Ceo",
+        "source_url": "https://newton.co/coins/hedera",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "leemon.baird@newton.co",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Leemon Baird",
+        "person_title": "Ceo",
+        "source_url": "https://newton.co/coins/hedera",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "leemon@newton.co",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Leemon Baird",
+        "person_title": "Ceo",
+        "source_url": "https://newton.co/coins/hedera",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "leemon_baird@newton.co",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Leemon Baird",
+        "person_title": "Ceo",
+        "source_url": "https://newton.co/coins/hedera",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "leemonb@newton.co",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Leemon Baird",
+        "person_title": "Ceo",
+        "source_url": "https://newton.co/coins/hedera",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "m.harmon@newton.co",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Mance Harmon",
+        "person_title": "Ceo",
+        "source_url": "https://newton.co/coins/hedera",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "mance.harmon@newton.co",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Mance Harmon",
+        "person_title": "Ceo",
+        "source_url": "https://newton.co/coins/hedera",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "mance@newton.co",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Mance Harmon",
+        "person_title": "Ceo",
+        "source_url": "https://newton.co/coins/hedera",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "mance_harmon@newton.co",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Mance Harmon",
+        "person_title": "Ceo",
+        "source_url": "https://newton.co/coins/hedera",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "manceh@newton.co",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Mance Harmon",
+        "person_title": "Ceo",
+        "source_url": "https://newton.co/coins/hedera",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "musk@newton.co",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Elon Musk",
+        "person_title": "Founder",
+        "source_url": "https://newton.co/coins/dogecoin",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "o.website@newton.co",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Our Website",
+        "person_title": "Owner",
+        "source_url": "https://newton.co/terms-of-use",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "our.website@newton.co",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Our Website",
+        "person_title": "Owner",
+        "source_url": "https://newton.co/terms-of-use",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "our@newton.co",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Our Website",
+        "person_title": "Owner",
+        "source_url": "https://newton.co/terms-of-use",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "our_website@newton.co",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Our Website",
+        "person_title": "Owner",
+        "source_url": "https://newton.co/terms-of-use",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "ourw@newton.co",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Our Website",
+        "person_title": "Owner",
+        "source_url": "https://newton.co/terms-of-use",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "p.inc@newton.co",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Persona Identities Inc",
+        "person_title": "Owner",
+        "source_url": "https://newton.co/terms-of-use",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "p.verification@newton.co",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Persona Verification",
+        "person_title": "President",
+        "source_url": "https://newton.co/terms-of-use",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "palmer@newton.co",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Dogecoin Jackson Palmer",
+        "person_title": "Co-Founder",
+        "source_url": "https://newton.co/coins/dogecoin",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "persona.inc@newton.co",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Persona Identities Inc",
+        "person_title": "Owner",
+        "source_url": "https://newton.co/terms-of-use",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "persona.verification@newton.co",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Persona Verification",
+        "person_title": "President",
+        "source_url": "https://newton.co/terms-of-use",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "persona@newton.co",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Persona Verification",
+        "person_title": "President",
+        "source_url": "https://newton.co/terms-of-use",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "persona_inc@newton.co",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Persona Identities Inc",
+        "person_title": "Owner",
+        "source_url": "https://newton.co/terms-of-use",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "persona_verification@newton.co",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Persona Verification",
+        "person_title": "President",
+        "source_url": "https://newton.co/terms-of-use",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "personai@newton.co",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Persona Identities Inc",
+        "person_title": "Owner",
+        "source_url": "https://newton.co/terms-of-use",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "personav@newton.co",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Persona Verification",
+        "person_title": "President",
+        "source_url": "https://newton.co/terms-of-use",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "s.inu@newton.co",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Shiba Inu",
+        "person_title": "Co-Founder",
+        "source_url": "https://newton.co/coins/dogecoin",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "shiba.inu@newton.co",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Shiba Inu",
+        "person_title": "Co-Founder",
+        "source_url": "https://newton.co/coins/dogecoin",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "shiba@newton.co",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Shiba Inu",
+        "person_title": "Co-Founder",
+        "source_url": "https://newton.co/coins/dogecoin",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "shiba_inu@newton.co",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Shiba Inu",
+        "person_title": "Co-Founder",
+        "source_url": "https://newton.co/coins/dogecoin",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "shibai@newton.co",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Shiba Inu",
+        "person_title": "Co-Founder",
+        "source_url": "https://newton.co/coins/dogecoin",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "verdian@newton.co",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Gilbert Verdian",
+        "person_title": "Co-Founder",
+        "source_url": "https://newton.co/coins/quant",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "verification@newton.co",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Persona Verification",
+        "person_title": "President",
+        "source_url": "https://newton.co/terms-of-use",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "website@newton.co",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Our Website",
+        "person_title": "Owner",
+        "source_url": "https://newton.co/terms-of-use",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "wood@newton.co",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Gavin Wood",
+        "person_title": "Co-Founder",
+        "source_url": "https://newton.co/coins/polkadot",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_pages": [
+      {
+        "url": "https://newton.co",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://newton.co/support",
+        "page_type": "support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://newton.co/about-us",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://newton.co/press",
+        "page_type": "press",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://newton.co/",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://newton.co/get-started",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://newton.co/trading",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://newton.co/funding-and-withdrawals",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://newton.co/security",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://newton.co/fees",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://newton.co/signature-program",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://newton.co/staking",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://newton.co/referrals",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://newton.co/markets",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://newton.co/blog",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://newton.co/coins/quant",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://newton.co/coins/sui",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://newton.co/coins/pepe",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://newton.co/coins/bitcoin",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://newton.co/coins/solana",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://newton.co/coins/usdc",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://newton.co/coins/ethereum",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://newton.co/coins/hedera",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://newton.co/coins/algorand",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://newton.co/coins/avalanche",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://newton.co/coins/aave",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://newton.co/coins/polkadot",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://newton.co/coins/chainlink",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://newton.co/coins/stellar",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://newton.co/coins/litecoin",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://newton.co/coins/cardano",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://newton.co/coins/dogecoin",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://newton.co/coins/xrp",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://newton.co/category/learn",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://newton.co/limits",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://newton.co/report-a-security-vulnerability",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://newton.co/relationship-disclosure",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://newton.co/risk-disclosure",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://newton.co/webflow/documents/newton-relationship-disclosure-annex-a.pdf",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://newton.co/terms-of-use",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://newton.co/privacy",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://newton.co/best-execution-policy",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://newton.co/law-enforcement",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Join hundreds of thousands of Canadians already trading on Newton. Fund with free e-transfer, stake supported assets, automate your purchases, and more.",
+    "source_urls": [
+      "https://newton.co",
+      "https://newton.co/support",
+      "https://newton.co/about-us",
+      "https://newton.co/press",
+      "https://newton.co/",
+      "https://newton.co/get-started",
+      "https://newton.co/trading",
+      "https://newton.co/funding-and-withdrawals",
+      "https://newton.co/security",
+      "https://newton.co/fees",
+      "https://newton.co/signature-program",
+      "https://newton.co/staking",
+      "https://newton.co/referrals",
+      "https://newton.co/markets",
+      "https://newton.co/blog",
+      "https://newton.co/coins/quant",
+      "https://newton.co/coins/sui",
+      "https://newton.co/coins/pepe",
+      "https://newton.co/coins/bitcoin",
+      "https://newton.co/coins/solana",
+      "https://newton.co/coins/usdc",
+      "https://newton.co/coins/ethereum",
+      "https://newton.co/coins/hedera",
+      "https://newton.co/coins/algorand",
+      "https://newton.co/coins/avalanche",
+      "https://newton.co/coins/aave",
+      "https://newton.co/coins/polkadot",
+      "https://newton.co/coins/chainlink",
+      "https://newton.co/coins/stellar",
+      "https://newton.co/coins/litecoin",
+      "https://newton.co/coins/cardano",
+      "https://newton.co/coins/dogecoin",
+      "https://newton.co/coins/xrp",
+      "https://newton.co/category/learn",
+      "https://newton.co/limits",
+      "https://newton.co/report-a-security-vulnerability",
+      "https://newton.co/relationship-disclosure",
+      "https://newton.co/risk-disclosure",
+      "https://newton.co/webflow/documents/newton-relationship-disclosure-annex-a.pdf",
+      "https://newton.co/terms-of-use",
+      "https://newton.co/privacy",
+      "https://newton.co/best-execution-policy",
+      "https://newton.co/law-enforcement"
+    ],
+    "reason": "no_named_contacts",
+    "pages_fetched": 67,
+    "keenable_credits_used": 0,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "nxtgen.com",
+    "company_name": "NXTGEN",
+    "website": "https://nxtgen.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [
+      {
+        "address": "compliance@nxtgen.com",
+        "confidence": "highest",
+        "source_url": "https://nxtgen.com/privacy-policy",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "lways welcome to contact us by writing to us at compliance compliance@nxtgen.com and we\u2019ll endeavour to do our best to address them. 1.4"
+      },
+      {
+        "address": "contact@nxtgen.com",
+        "confidence": "highest",
+        "source_url": "https://nxtgen.com/contact-us",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "Gen AI @ NxtGen About us Start Your Journey With Us Email contact@nxtgen.com Submit Cookie Consent We use cookies to enhance your browsi"
+      },
+      {
+        "address": "fsc@nxtgen.com",
+        "confidence": "high",
+        "source_url": "https://nxtgen.com/fsc",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "ontrol and compliance. Start Your Cloud Journey With Us fsc@nxtgen.com Submit Cookie Consent We use cookies to enhance your browsi"
+      },
+      {
+        "address": "support@nxtgen.com",
+        "confidence": "high",
+        "source_url": "https://nxtgen.com/terms-n-conditions",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "formation request, log on to NxtGen Cloud Portal or Email \u2013 support@nxtgen.com To speak to our Service Desk contact@ 080-68706111 / +91 96"
+      }
+    ],
+    "role_emails": [
+      "compliance@nxtgen.com",
+      "contact@nxtgen.com",
+      "fsc@nxtgen.com",
+      "support@nxtgen.com"
+    ],
+    "email_candidates": [
+      {
+        "address": "e.warranty@nxtgen.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Equipment Warranty",
+        "person_title": "Owner",
+        "source_url": "https://nxtgen.com/terms-n-conditions",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "equipment.warranty@nxtgen.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Equipment Warranty",
+        "person_title": "Owner",
+        "source_url": "https://nxtgen.com/terms-n-conditions",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "equipment@nxtgen.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Equipment Warranty",
+        "person_title": "Owner",
+        "source_url": "https://nxtgen.com/terms-n-conditions",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "equipment_warranty@nxtgen.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Equipment Warranty",
+        "person_title": "Owner",
+        "source_url": "https://nxtgen.com/terms-n-conditions",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "equipmentw@nxtgen.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Equipment Warranty",
+        "person_title": "Owner",
+        "source_url": "https://nxtgen.com/terms-n-conditions",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "warranty@nxtgen.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Equipment Warranty",
+        "person_title": "Owner",
+        "source_url": "https://nxtgen.com/terms-n-conditions",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_pages": [
+      {
+        "url": "https://nxtgen.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://nxtgen.com/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://nxtgen.com/support",
+        "page_type": "support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://nxtgen.com/about",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://nxtgen.com/team",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://nxtgen.com/contact-us",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://nxtgen.com/contactus",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://nxtgen.com/about-us",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://nxtgen.com/our-team",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://nxtgen.com/meet-the-team",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://nxtgen.com/leadership",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://nxtgen.com/founders",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://nxtgen.com/people",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://nxtgen.com/staff",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://nxtgen.com/press",
+        "page_type": "press",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://nxtgen.com/media",
+        "page_type": "press",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://nxtgen.com/help",
+        "page_type": "support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://nxtgen.com/company",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://nxtgen.com/who-we-are",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://nxtgen.com/our-story",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://nxtgen.com/our-mission",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://nxtgen.com/get-in-touch",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://nxtgen.com/reach-us",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://nxtgen.com/enquiries",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://nxtgen.com/impressum",
+        "page_type": "press",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://nxtgen.com/pages/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://nxtgen.com/pages/contact-us",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://nxtgen.com/support/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://nxtgen.com/media-highlights",
+        "page_type": "press",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://nxtgen.com/",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://nxtgen.com/sp-supreme",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://nxtgen.com/cloud-managed-service",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://nxtgen.com/fsc",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://nxtgen.com/government-cloud",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://nxtgen.com/defense-against-cyber-threat",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://nxtgen.com/sasf",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://nxtgen.com/gpu-as-a-service",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://nxtgen.com/network-security",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://nxtgen.com/application-security",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://nxtgen.com/endpoint-security",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://nxtgen.com/governance-compliance",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://nxtgen.com/data-security",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://nxtgen.com/monitoring-response",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://nxtgen.com/resiliency-services",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://nxtgen.com/backup-recovery",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://nxtgen.com/disaster-recovery",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://nxtgen.com/case-studies",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://nxtgen.com/resources",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://nxtgen.com/privacy-policy",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://nxtgen.com/terms-n-conditions",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [
+      {
+        "page_url": "https://nxtgen.com",
+        "action": "",
+        "method": "GET",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://nxtgen.com/contact-us",
+        "action": "",
+        "method": "GET",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://nxtgen.com/about-us",
+        "action": "",
+        "method": "GET",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://nxtgen.com/",
+        "action": "",
+        "method": "GET",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://nxtgen.com/sp-supreme",
+        "action": "",
+        "method": "GET",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://nxtgen.com/cloud-managed-service",
+        "action": "",
+        "method": "GET",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://nxtgen.com/fsc",
+        "action": "",
+        "method": "GET",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://nxtgen.com/government-cloud",
+        "action": "",
+        "method": "GET",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://nxtgen.com/defense-against-cyber-threat",
+        "action": "",
+        "method": "GET",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://nxtgen.com/sasf",
+        "action": "",
+        "method": "GET",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://nxtgen.com/gpu-as-a-service",
+        "action": "",
+        "method": "GET",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://nxtgen.com/network-security",
+        "action": "",
+        "method": "GET",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://nxtgen.com/application-security",
+        "action": "",
+        "method": "GET",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://nxtgen.com/endpoint-security",
+        "action": "",
+        "method": "GET",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://nxtgen.com/governance-compliance",
+        "action": "",
+        "method": "GET",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://nxtgen.com/data-security",
+        "action": "",
+        "method": "GET",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://nxtgen.com/monitoring-response",
+        "action": "",
+        "method": "GET",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://nxtgen.com/resiliency-services",
+        "action": "",
+        "method": "GET",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://nxtgen.com/backup-recovery",
+        "action": "",
+        "method": "GET",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://nxtgen.com/disaster-recovery",
+        "action": "",
+        "method": "GET",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      }
+    ],
+    "company_summary": "NxtGen is India's leading Sovereign Cloud and AI powerhouse, delivering scalable and high-performance cloud infrastructure built for enterprise innovation.",
+    "source_urls": [
+      "https://nxtgen.com",
+      "https://nxtgen.com/contact",
+      "https://nxtgen.com/support",
+      "https://nxtgen.com/about",
+      "https://nxtgen.com/team",
+      "https://nxtgen.com/contact-us",
+      "https://nxtgen.com/contactus",
+      "https://nxtgen.com/about-us",
+      "https://nxtgen.com/our-team",
+      "https://nxtgen.com/meet-the-team",
+      "https://nxtgen.com/leadership",
+      "https://nxtgen.com/founders",
+      "https://nxtgen.com/people",
+      "https://nxtgen.com/staff",
+      "https://nxtgen.com/press",
+      "https://nxtgen.com/media",
+      "https://nxtgen.com/help",
+      "https://nxtgen.com/company",
+      "https://nxtgen.com/who-we-are",
+      "https://nxtgen.com/our-story",
+      "https://nxtgen.com/our-mission",
+      "https://nxtgen.com/get-in-touch",
+      "https://nxtgen.com/reach-us",
+      "https://nxtgen.com/enquiries",
+      "https://nxtgen.com/impressum",
+      "https://nxtgen.com/pages/contact",
+      "https://nxtgen.com/pages/contact-us",
+      "https://nxtgen.com/support/contact",
+      "https://nxtgen.com/media-highlights",
+      "https://nxtgen.com/",
+      "https://nxtgen.com/sp-supreme",
+      "https://nxtgen.com/cloud-managed-service",
+      "https://nxtgen.com/fsc",
+      "https://nxtgen.com/government-cloud",
+      "https://nxtgen.com/defense-against-cyber-threat",
+      "https://nxtgen.com/sasf",
+      "https://nxtgen.com/gpu-as-a-service",
+      "https://nxtgen.com/network-security",
+      "https://nxtgen.com/application-security",
+      "https://nxtgen.com/endpoint-security",
+      "https://nxtgen.com/governance-compliance",
+      "https://nxtgen.com/data-security",
+      "https://nxtgen.com/monitoring-response",
+      "https://nxtgen.com/resiliency-services",
+      "https://nxtgen.com/backup-recovery",
+      "https://nxtgen.com/disaster-recovery",
+      "https://nxtgen.com/case-studies",
+      "https://nxtgen.com/resources",
+      "https://nxtgen.com/privacy-policy",
+      "https://nxtgen.com/terms-n-conditions"
+    ],
+    "reason": "no_named_contacts",
+    "pages_fetched": 50,
+    "keenable_credits_used": 0,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "pomoni.com",
+    "company_name": "POMONI",
+    "website": "https://pomoni.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [
+      {
+        "address": "info@pomoni.com",
+        "confidence": "highest",
+        "source_url": "https://pomoni.com",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "Email info@pomoni.com Hours"
+      }
+    ],
+    "role_emails": [
+      "info@pomoni.com"
+    ],
+    "email_candidates": [
+      {
+        "address": "a.magazine@pomoni.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Authority Magazine",
+        "person_title": "Founder",
+        "source_url": "https://pomoni.com/blogs/research/peter-matos-authority-magazine-interview",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "authority.magazine@pomoni.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Authority Magazine",
+        "person_title": "Founder",
+        "source_url": "https://pomoni.com/blogs/research/peter-matos-authority-magazine-interview",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "authority@pomoni.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Authority Magazine",
+        "person_title": "Founder",
+        "source_url": "https://pomoni.com/blogs/research/peter-matos-authority-magazine-interview",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "authority_magazine@pomoni.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Authority Magazine",
+        "person_title": "Founder",
+        "source_url": "https://pomoni.com/blogs/research/peter-matos-authority-magazine-interview",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "authoritym@pomoni.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Authority Magazine",
+        "person_title": "Founder",
+        "source_url": "https://pomoni.com/blogs/research/peter-matos-authority-magazine-interview",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "dr@pomoni.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Pomoni Dr",
+        "person_title": "Founder",
+        "source_url": "https://pomoni.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "facts@pomoni.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Pomoni Facts",
+        "person_title": "Founder",
+        "source_url": "https://pomoni.com/pages/facts",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "health@pomoni.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Traekos Health",
+        "person_title": "Founder",
+        "source_url": "https://pomoni.com/pages/dr-peter-matos",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "magazine@pomoni.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Authority Magazine",
+        "person_title": "Founder",
+        "source_url": "https://pomoni.com/blogs/research/peter-matos-authority-magazine-interview",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "matos@pomoni.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Peter Matos",
+        "person_title": "Founder",
+        "source_url": "https://pomoni.com/products/pomoni-high-phenolic-olive-oil",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "medicine@pomoni.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Preventive Medicine",
+        "person_title": "Founder",
+        "source_url": "https://pomoni.com/pages/dr-peter-matos",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "o.story@pomoni.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Our Story",
+        "person_title": "Founder",
+        "source_url": "https://pomoni.com/pages/our-story-pomoni",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "our.story@pomoni.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Our Story",
+        "person_title": "Founder",
+        "source_url": "https://pomoni.com/pages/our-story-pomoni",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "our@pomoni.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Our Story",
+        "person_title": "Founder",
+        "source_url": "https://pomoni.com/pages/our-story-pomoni",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "our_story@pomoni.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Our Story",
+        "person_title": "Founder",
+        "source_url": "https://pomoni.com/pages/our-story-pomoni",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "ours@pomoni.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Our Story",
+        "person_title": "Founder",
+        "source_url": "https://pomoni.com/pages/our-story-pomoni",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "p.dr@pomoni.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Pomoni Dr",
+        "person_title": "Founder",
+        "source_url": "https://pomoni.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "p.facts@pomoni.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Pomoni Facts",
+        "person_title": "Founder",
+        "source_url": "https://pomoni.com/pages/facts",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "p.matos@pomoni.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Peter Matos",
+        "person_title": "Founder",
+        "source_url": "https://pomoni.com/products/pomoni-high-phenolic-olive-oil",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "p.medicine@pomoni.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Preventive Medicine",
+        "person_title": "Founder",
+        "source_url": "https://pomoni.com/pages/dr-peter-matos",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "p.recovery@pomoni.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Phenolia Recovery",
+        "person_title": "Founder",
+        "source_url": "https://pomoni.com/pages/facts",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "peter.matos@pomoni.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Peter Matos",
+        "person_title": "Founder",
+        "source_url": "https://pomoni.com/products/pomoni-high-phenolic-olive-oil",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "peter@pomoni.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Peter Matos",
+        "person_title": "Founder",
+        "source_url": "https://pomoni.com/products/pomoni-high-phenolic-olive-oil",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "peter_matos@pomoni.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Peter Matos",
+        "person_title": "Founder",
+        "source_url": "https://pomoni.com/products/pomoni-high-phenolic-olive-oil",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "peterm@pomoni.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Peter Matos",
+        "person_title": "Founder",
+        "source_url": "https://pomoni.com/products/pomoni-high-phenolic-olive-oil",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "phenolia.recovery@pomoni.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Phenolia Recovery",
+        "person_title": "Founder",
+        "source_url": "https://pomoni.com/pages/facts",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "phenolia@pomoni.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Phenolia Recovery",
+        "person_title": "Founder",
+        "source_url": "https://pomoni.com/pages/facts",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "phenolia_recovery@pomoni.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Phenolia Recovery",
+        "person_title": "Founder",
+        "source_url": "https://pomoni.com/pages/facts",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "phenoliar@pomoni.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Phenolia Recovery",
+        "person_title": "Founder",
+        "source_url": "https://pomoni.com/pages/facts",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "pomoni.dr@pomoni.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Pomoni Dr",
+        "person_title": "Founder",
+        "source_url": "https://pomoni.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "pomoni.facts@pomoni.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Pomoni Facts",
+        "person_title": "Founder",
+        "source_url": "https://pomoni.com/pages/facts",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "pomoni@pomoni.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Pomoni Dr",
+        "person_title": "Founder",
+        "source_url": "https://pomoni.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "pomoni_dr@pomoni.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Pomoni Dr",
+        "person_title": "Founder",
+        "source_url": "https://pomoni.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "pomoni_facts@pomoni.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Pomoni Facts",
+        "person_title": "Founder",
+        "source_url": "https://pomoni.com/pages/facts",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "pomonid@pomoni.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Pomoni Dr",
+        "person_title": "Founder",
+        "source_url": "https://pomoni.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "pomonif@pomoni.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Pomoni Facts",
+        "person_title": "Founder",
+        "source_url": "https://pomoni.com/pages/facts",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "preventive.medicine@pomoni.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Preventive Medicine",
+        "person_title": "Founder",
+        "source_url": "https://pomoni.com/pages/dr-peter-matos",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "preventive@pomoni.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Preventive Medicine",
+        "person_title": "Founder",
+        "source_url": "https://pomoni.com/pages/dr-peter-matos",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "preventive_medicine@pomoni.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Preventive Medicine",
+        "person_title": "Founder",
+        "source_url": "https://pomoni.com/pages/dr-peter-matos",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "preventivem@pomoni.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Preventive Medicine",
+        "person_title": "Founder",
+        "source_url": "https://pomoni.com/pages/dr-peter-matos",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "recovery@pomoni.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Phenolia Recovery",
+        "person_title": "Founder",
+        "source_url": "https://pomoni.com/pages/facts",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "story@pomoni.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Our Story",
+        "person_title": "Founder",
+        "source_url": "https://pomoni.com/pages/our-story-pomoni",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "t.health@pomoni.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Traekos Health",
+        "person_title": "Founder",
+        "source_url": "https://pomoni.com/pages/dr-peter-matos",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "traekos.health@pomoni.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Traekos Health",
+        "person_title": "Founder",
+        "source_url": "https://pomoni.com/pages/dr-peter-matos",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "traekos@pomoni.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Traekos Health",
+        "person_title": "Founder",
+        "source_url": "https://pomoni.com/pages/dr-peter-matos",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "traekos_health@pomoni.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Traekos Health",
+        "person_title": "Founder",
+        "source_url": "https://pomoni.com/pages/dr-peter-matos",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "traekosh@pomoni.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Traekos Health",
+        "person_title": "Founder",
+        "source_url": "https://pomoni.com/pages/dr-peter-matos",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_pages": [
+      {
+        "url": "https://pomoni.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://pomoni.com/pages/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://pomoni.com/pages/contact-us",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://pomoni.com/pages/press",
+        "page_type": "press",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://pomoni.com/",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://pomoni.com/search",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://pomoni.com/cart",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://pomoni.com/collections/all",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://pomoni.com/blogs/research",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://pomoni.com/blogs/recipes",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://pomoni.com/pages/longevity",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://pomoni.com/pages/our-story-pomoni",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://pomoni.com/products/phenolia-daily",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://pomoni.com/products/phenolia-daily#pmn-informed-sport",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://pomoni.com/pages/facts",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://pomoni.com/products/pomoni-high-phenolic-olive-oil",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://pomoni.com/products/phenolia-recovery",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://pomoni.com/pages/phenolia-lab-results",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://pomoni.com/pages/the-science-of-polyphenols",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://pomoni.com/pages/hplc-vs-nmr",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://pomoni.com/pages/dr-peter-matos",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://pomoni.com/blogs/research/peter-matos-authority-magazine-interview",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://pomoni.com/blogs/research/pete-matos-cycling-over-sixty-podcast",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://pomoni.com/blogs/research/real-evoo-benefits",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://pomoni.com/products/daily-duo",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://pomoni.com/pages/military-first-responder-discount",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://pomoni.com/pages/testing-certifications",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://pomoni.com/pages/faq-s",
+        "page_type": "support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://pomoni.com/pages/work-with-pomoni",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://pomoni.com/policies/terms-of-service",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://pomoni.com/policies/privacy-policy",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://pomoni.com/policies/refund-policy",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://pomoni.com/policies/shipping-policy",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [
+      {
+        "page_url": "https://pomoni.com/pages/contact",
+        "action": "/contact#ContactForm-template--27717682659646__form",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://pomoni.com/pages/contact-us",
+        "action": "/contact#ContactForm-template--27717682659646__form",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://pomoni.com/pages/faq-s",
+        "action": "/contact#ContactForm-template--27717682823486__contact_form_KGFwd7",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      }
+    ],
+    "company_summary": "Phenolia olive polyphenol capsules and high-phenolic Greek olive oil, with dated HPLC certificates for the oil and a research library that cites its sources.",
+    "source_urls": [
+      "https://pomoni.com",
+      "https://pomoni.com/pages/contact",
+      "https://pomoni.com/pages/contact-us",
+      "https://pomoni.com/pages/press",
+      "https://pomoni.com/",
+      "https://pomoni.com/search",
+      "https://pomoni.com/cart",
+      "https://pomoni.com/collections/all",
+      "https://pomoni.com/blogs/research",
+      "https://pomoni.com/blogs/recipes",
+      "https://pomoni.com/pages/longevity",
+      "https://pomoni.com/pages/our-story-pomoni",
+      "https://pomoni.com/products/phenolia-daily",
+      "https://pomoni.com/products/phenolia-daily#pmn-informed-sport",
+      "https://pomoni.com/pages/facts",
+      "https://pomoni.com/products/pomoni-high-phenolic-olive-oil",
+      "https://pomoni.com/products/phenolia-recovery",
+      "https://pomoni.com/pages/phenolia-lab-results",
+      "https://pomoni.com/pages/the-science-of-polyphenols",
+      "https://pomoni.com/pages/hplc-vs-nmr",
+      "https://pomoni.com/pages/dr-peter-matos",
+      "https://pomoni.com/blogs/research/peter-matos-authority-magazine-interview",
+      "https://pomoni.com/blogs/research/pete-matos-cycling-over-sixty-podcast",
+      "https://pomoni.com/blogs/research/real-evoo-benefits",
+      "https://pomoni.com/products/daily-duo",
+      "https://pomoni.com/pages/military-first-responder-discount",
+      "https://pomoni.com/pages/testing-certifications",
+      "https://pomoni.com/pages/faq-s",
+      "https://pomoni.com/pages/work-with-pomoni",
+      "https://pomoni.com/policies/terms-of-service",
+      "https://pomoni.com/policies/privacy-policy",
+      "https://pomoni.com/policies/refund-policy",
+      "https://pomoni.com/policies/shipping-policy"
+    ],
+    "reason": "no_named_contacts",
+    "pages_fetched": 58,
+    "keenable_credits_used": 0,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "powdercaps.com",
+    "company_name": "POWDERCAPS",
+    "website": "https://powdercaps.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://powdercaps.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://powdercaps.com/pages/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://powdercaps.com/collections/4-point-beanies",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://powdercaps.com/collections/cinch-beanies",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://powdercaps.com/collections/apparel",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://powdercaps.com/",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://powdercaps.com/collections/all-beanies",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://powdercaps.com/products/fire-flame-super-cozy-4-point-beanie",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://powdercaps.com/products/limited-real-tree-camo-super-cozy-cinch-beanie",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://powdercaps.com/products/snow-leopard-super-cozy-4-point-beanie",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://powdercaps.com/products/pink-leopard-super-cozy-4-point-beanie",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://powdercaps.com/products/hunter-green-super-cozy-cinch-beanie",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://powdercaps.com/products/black-check-super-cozy-4-point-beanie",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://powdercaps.com/products/real-tree-camo-super-cozy-4-point-beanie",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://powdercaps.com/collections/best-sellers",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://powdercaps.com/policies/privacy-policy",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://powdercaps.com/policies/refund-policy",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://powdercaps.com/customer_authentication/redirect?locale=en\u00aeion_country=US",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://powdercaps.com/collections/all",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://powdercaps.com/products/aurora-super-cozy-4-point-beanie",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://powdercaps.com/products/bandana-super-cozy-4-point-beanie",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://powdercaps.com/products/black-super-cozy-4-point-beanie",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [
+      {
+        "page_url": "https://powdercaps.com/pages/contact",
+        "action": "/contact#ContactForm-AZmVnbzZVVE5ORWxYK__contact_form_UwiCkQ",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      }
+    ],
+    "company_summary": "Powdercaps",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 50,
+    "keenable_credits_used": 2,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "primcor.com",
+    "company_name": "PRIMCOR",
+    "website": "https://primcor.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [
+      {
+        "address": "info@primcor.com",
+        "confidence": "highest",
+        "source_url": "https://primcor.com",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "Toms River, NJ 08755 primcor.com info@primcor.com (732) 455-9394 \u200d \u200d in Organic options ava"
+      }
+    ],
+    "role_emails": [
+      "info@primcor.com"
+    ],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://primcor.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://primcor.com/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://primcor.com/about",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://primcor.com/",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://primcor.com/custom-chocolate-gift-boxes",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://primcor.com/wholesale-cocoa-ingredients",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://primcor.com/shop",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://primcor.com/shop-organic-cocoa-ingredients",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://primcor.com/baking-chocolate-manufacturing",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://primcor.com/cart",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://primcor.com/services-store/p/primcor-cocoa-liquor",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://primcor.com/services-store/p/cocoa-butter-25-kg-block",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "http://primcor.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://primcor.com/return-policy",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Discover high-quality cocoa ingredients, couverture, and custom chocolate formulations for professional baking and confectionery needs at Primcor.",
+    "source_urls": [
+      "https://primcor.com",
+      "https://primcor.com/contact",
+      "https://primcor.com/about",
+      "https://primcor.com/",
+      "https://primcor.com/custom-chocolate-gift-boxes",
+      "https://primcor.com/wholesale-cocoa-ingredients",
+      "https://primcor.com/shop",
+      "https://primcor.com/shop-organic-cocoa-ingredients",
+      "https://primcor.com/baking-chocolate-manufacturing",
+      "https://primcor.com/cart",
+      "https://primcor.com/services-store/p/primcor-cocoa-liquor",
+      "https://primcor.com/services-store/p/cocoa-butter-25-kg-block",
+      "http://primcor.com",
+      "https://primcor.com/return-policy"
+    ],
+    "reason": "no_named_contacts",
+    "pages_fetched": 39,
+    "keenable_credits_used": 0,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "profiregear.com",
+    "company_name": "PROFIREGEAR",
+    "website": "https://profiregear.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://profiregear.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://profiregear.com/",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://profiregear.com/register",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Purpose-built tools and gear bags for firefighters are coming. Join the ProFireGear launch list for the launch-day notice and your founding-crew number.",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 31,
+    "keenable_credits_used": 2,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "propercaddie.com",
+    "company_name": "PROPER CADDIE",
+    "website": "https://propercaddie.com",
+    "status": "error",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "robots_disallowed",
+    "pages_fetched": 0
+  },
+  {
+    "company_domain": "raport.com",
+    "company_name": "RAPORT",
+    "website": "https://raport.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [
+      {
+        "address": "info@raport.health",
+        "confidence": "highest",
+        "source_url": "https://raport.com/terms",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "t set out in this section, please address your request to: info@raport.health . If you print, copy, modify, download, or otherwise use or"
+      },
+      {
+        "address": "privacy@raport.com",
+        "confidence": "highest",
+        "source_url": "https://raport.com/privacy-policies",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "vacy Policy or our privacy practices, please contact us at privacy@raport.com AICPA SOC2 TYPE 1 \u00a9 2026 Raport How it works Support Webs"
+      }
+    ],
+    "role_emails": [
+      "info@raport.health",
+      "privacy@raport.com"
+    ],
+    "email_candidates": [
+      {
+        "address": "states@raport.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "United States",
+        "person_title": "Owner",
+        "source_url": "https://raport.com/terms",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "u.states@raport.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "United States",
+        "person_title": "Owner",
+        "source_url": "https://raport.com/terms",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "united.states@raport.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "United States",
+        "person_title": "Owner",
+        "source_url": "https://raport.com/terms",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "united@raport.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "United States",
+        "person_title": "Owner",
+        "source_url": "https://raport.com/terms",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "united_states@raport.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "United States",
+        "person_title": "Owner",
+        "source_url": "https://raport.com/terms",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "uniteds@raport.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "United States",
+        "person_title": "Owner",
+        "source_url": "https://raport.com/terms",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_pages": [
+      {
+        "url": "https://raport.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://raport.com/support",
+        "page_type": "support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://raport.com/#top",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://raport.com/how-it-works",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://raport.com/#results",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://raport.com/#questions",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://raport.com/privacy-policies",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://raport.com/privacy-policies/platform",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://raport.com/terms",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Raport does the work between intake and treatment: records, clearances, instructions, packets and follow-ups.",
+    "source_urls": [
+      "https://raport.com/privacy-policies",
+      "https://raport.com/privacy-policies/platform",
+      "https://raport.com/terms"
+    ],
+    "reason": "no_named_contacts",
+    "pages_fetched": 35,
+    "keenable_credits_used": 0,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "rebornxii.com",
+    "company_name": "REBORN XII",
+    "website": "https://rebornxii.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [
+      {
+        "address": "info@rebornxii.com",
+        "confidence": "highest",
+        "source_url": "https://rebornxii.com",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "Contact Us Reborn XII info@rebornxii.com (254) 822-9244 \u00a9 2026 REBORN"
+      }
+    ],
+    "role_emails": [
+      "info@rebornxii.com"
+    ],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://rebornxii.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://rebornxii.com/pages/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://rebornxii.com/policies/contact-information",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://rebornxii.com/collections/christmas",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://rebornxii.com/collections/frontpage",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://rebornxii.com/collections/mens",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://rebornxii.com/collections/womens",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://rebornxii.com/collections/hoodies",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://rebornxii.com/collections/hi-vis-collection",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://rebornxii.com/collections/tall",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://rebornxii.com/collections",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://rebornxii.com/pages/accessories",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://rebornxii.com/",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://rebornxii.com/policies/shipping-policy",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://rebornxii.com/products/merry-whatever",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://rebornxii.com/products/dead-inside",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://rebornxii.com/products/krampus-the-christmas-devil",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://rebornxii.com/products/mama-claus-womens",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://rebornxii.com/products/still-showed-up",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://rebornxii.com/products/zero-jolly",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://rebornxii.com/products/merry-grinchmas",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://rebornxii.com/products/i-regret-nothing",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://rebornxii.com/products/ya-filthy-liberal",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://rebornxii.com/products/big-nick-energy",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://rebornxii.com/products/snitches-get-stitches",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://rebornxii.com/products/highway-to-hell",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://rebornxii.com/products/he-who-kneels-before-god",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://rebornxii.com/products/im-your-huckleberry",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://rebornxii.com/products/hoist-the-black-flag",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://rebornxii.com/products/1776-sure",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://rebornxii.com/products/archangels",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://rebornxii.com/products/silent-night",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://rebornxii.com/products/dad-by-the-grace-of-god",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://rebornxii.com/products/in-god-we-trust",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://rebornxii.com/products/saint-michael-defend-us",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://rebornxii.com/products/only-kneel-for-one",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://rebornxii.com/products/you-might-be-drunk",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://rebornxii.com/products/iron-sharpens-iron",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://rebornxii.com/collections/faith",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://rebornxii.com/products/lord-is-my-strength-hoodie",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://rebornxii.com/products/fear-not",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://rebornxii.com/products/baddest-in-the-valley-hoodie",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://rebornxii.com/products/cross-of-courage-hoodie",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://rebornxii.com/products/faith-cross-womens",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://rebornxii.com/products/faith-stands-tall",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://rebornxii.com/products/lord-is-my-strength",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://rebornxii.com/products/lord-is-my-strength-womens",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://rebornxii.com/products/faith-and-firepower",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://rebornxii.com/products/faith-is-my-compass",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://rebornxii.com/search",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [
+      {
+        "page_url": "https://rebornxii.com/pages/contact",
+        "action": "/contact#ContactForm-AZ3ovSTlKWFRVa3RVb__contact_form_UwiCkQ",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      }
+    ],
+    "company_summary": "Graphic tees and hoodies for faith, country and the 2nd Amendment. Men's S\u20135XL, plus women's, tall and hi-vis. Free shipping on orders $50+. Shop REBORN XII.",
+    "source_urls": [
+      "https://rebornxii.com",
+      "https://rebornxii.com/pages/contact",
+      "https://rebornxii.com/policies/contact-information",
+      "https://rebornxii.com/collections/christmas",
+      "https://rebornxii.com/collections/frontpage",
+      "https://rebornxii.com/collections/mens",
+      "https://rebornxii.com/collections/womens",
+      "https://rebornxii.com/collections/hoodies",
+      "https://rebornxii.com/collections/hi-vis-collection",
+      "https://rebornxii.com/collections/tall",
+      "https://rebornxii.com/collections",
+      "https://rebornxii.com/pages/accessories",
+      "https://rebornxii.com/",
+      "https://rebornxii.com/policies/shipping-policy",
+      "https://rebornxii.com/products/merry-whatever",
+      "https://rebornxii.com/products/dead-inside",
+      "https://rebornxii.com/products/krampus-the-christmas-devil",
+      "https://rebornxii.com/products/mama-claus-womens",
+      "https://rebornxii.com/products/still-showed-up",
+      "https://rebornxii.com/products/zero-jolly",
+      "https://rebornxii.com/products/merry-grinchmas",
+      "https://rebornxii.com/products/i-regret-nothing",
+      "https://rebornxii.com/products/ya-filthy-liberal",
+      "https://rebornxii.com/products/big-nick-energy",
+      "https://rebornxii.com/products/snitches-get-stitches",
+      "https://rebornxii.com/products/highway-to-hell",
+      "https://rebornxii.com/products/he-who-kneels-before-god",
+      "https://rebornxii.com/products/im-your-huckleberry",
+      "https://rebornxii.com/products/hoist-the-black-flag",
+      "https://rebornxii.com/products/1776-sure",
+      "https://rebornxii.com/products/archangels",
+      "https://rebornxii.com/products/silent-night",
+      "https://rebornxii.com/products/dad-by-the-grace-of-god",
+      "https://rebornxii.com/products/in-god-we-trust",
+      "https://rebornxii.com/products/saint-michael-defend-us",
+      "https://rebornxii.com/products/only-kneel-for-one",
+      "https://rebornxii.com/products/you-might-be-drunk",
+      "https://rebornxii.com/products/iron-sharpens-iron",
+      "https://rebornxii.com/collections/faith",
+      "https://rebornxii.com/products/lord-is-my-strength-hoodie",
+      "https://rebornxii.com/products/fear-not",
+      "https://rebornxii.com/products/baddest-in-the-valley-hoodie",
+      "https://rebornxii.com/products/cross-of-courage-hoodie",
+      "https://rebornxii.com/products/faith-cross-womens",
+      "https://rebornxii.com/products/faith-stands-tall",
+      "https://rebornxii.com/products/lord-is-my-strength",
+      "https://rebornxii.com/products/lord-is-my-strength-womens",
+      "https://rebornxii.com/products/faith-and-firepower",
+      "https://rebornxii.com/products/faith-is-my-compass",
+      "https://rebornxii.com/search"
+    ],
+    "reason": "no_named_contacts",
+    "pages_fetched": 76,
+    "keenable_credits_used": 0,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "shopmotion.com",
+    "company_name": "MOTION",
+    "website": "https://shopmotion.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://shopmotion.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://shopmotion.com/de/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://shopmotion.com/en/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://shopmotion.com/de/Shop-Software/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://shopmotion.com/de/Webdesign/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://shopmotion.com/de/Referenzen/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Die revolution\u00e4re Schweizer Online Shop Software ShopMotion ist in Version 3 so vielseitig wie noch nie:",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 35,
+    "keenable_credits_used": 5,
+    "keenable_pages_checked": 3
+  },
+  {
+    "company_domain": "thetexaschainsawmassacre.com",
+    "company_name": "THE TEXAS CHAINSAW MASSACRE",
+    "website": "https://thetexaschainsawmassacre.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://thetexaschainsawmassacre.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://thetexaschainsawmassacre.com/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://thetexaschainsawmassacre.com/pages/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://thetexaschainsawmassacre.com/support/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://thetexaschainsawmassacre.com/contact-exurbia-films-about-the-original-texas-chainsaw-massacre/",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://thetexaschainsawmassacre.com/",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://thetexaschainsawmassacre.com/making-the-original-texas-chainsaw-massacre-1974/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://thetexaschainsawmassacre.com/original-texas-chainsaw-massacre-1974-behind-the-scenes/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Go behind the scenes of the original 1974 Texas Chain Saw Massacre. Check out our store for Leatherface t-shirts, Texas Chainsaw shirts and posters, and more. Visit the official site of the film with rare interviews, vintage notes and production pics from Texas Chainsaw Massacre 1974, and more.",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 34,
+    "keenable_credits_used": 6,
+    "keenable_pages_checked": 3
+  }
+]
