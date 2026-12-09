@@ -1,0 +1,754 @@
+[
+  {
+    "company_domain": "auntsandyclaws.com",
+    "company_name": "AUNT SANDY CLAWS",
+    "website": "https://auntsandyclaws.com",
+    "status": "error",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "robots_disallowed",
+    "pages_fetched": 0
+  },
+  {
+    "company_domain": "collabheat.com",
+    "company_name": "COLLABHEAT",
+    "website": "https://collabheat.com",
+    "status": "error",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "robots_disallowed",
+    "pages_fetched": 0
+  },
+  {
+    "company_domain": "getcartulary.com",
+    "company_name": "CARTULARY",
+    "website": "https://getcartulary.com",
+    "status": "error",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "tls_error",
+    "pages_fetched": 2
+  },
+  {
+    "company_domain": "getglmr.com",
+    "company_name": "GLMR",
+    "website": "https://getglmr.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://getglmr.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://getglmr.com/pages/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://getglmr.com/policies/contact-information",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://getglmr.com/",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://getglmr.com/collections/all",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://getglmr.com/cart",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://getglmr.com/policies/privacy-policy",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://getglmr.com/policies/refund-policy",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://getglmr.com/policies/terms-of-service",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://getglmr.com/policies/subscription-policy",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [
+      {
+        "page_url": "https://getglmr.com/pages/contact",
+        "action": "/contact#ContactForm",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      }
+    ],
+    "company_summary": "GLMR",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 38,
+    "keenable_credits_used": 5,
+    "keenable_pages_checked": 3
+  },
+  {
+    "company_domain": "getonemove.com",
+    "company_name": "ONEMOVE",
+    "website": "https://getonemove.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [
+      {
+        "address": "baker@getonemove.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Stephen Baker",
+        "person_title": "Ceo",
+        "source_url": "https://getonemove.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "s.baker@getonemove.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Stephen Baker",
+        "person_title": "Ceo",
+        "source_url": "https://getonemove.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "stephen.baker@getonemove.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Stephen Baker",
+        "person_title": "Ceo",
+        "source_url": "https://getonemove.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "stephen@getonemove.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Stephen Baker",
+        "person_title": "Ceo",
+        "source_url": "https://getonemove.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "stephen_baker@getonemove.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Stephen Baker",
+        "person_title": "Ceo",
+        "source_url": "https://getonemove.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "stephenb@getonemove.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Stephen Baker",
+        "person_title": "Ceo",
+        "source_url": "https://getonemove.com",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_pages": [
+      {
+        "url": "https://getonemove.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://getonemove.com/",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [
+      {
+        "page_url": "https://getonemove.com",
+        "action": "https://onemoveadvisory.com/",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": true
+      },
+      {
+        "page_url": "https://getonemove.com/",
+        "action": "https://onemoveadvisory.com/",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": true
+      }
+    ],
+    "company_summary": "Discover top-tier business solutions with Divi. Explore services, case studies, and testimonials to elevate your organization.",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 30,
+    "keenable_credits_used": 2,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "getrubato.com",
+    "company_name": "RUBATO",
+    "website": "https://getrubato.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://getrubato.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://getrubato.com/privacy",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://getrubato.com/terms",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Rubato replaces your booking links and calendar assistant, and plans your availability around your menstrual cycle. Request an invitation.",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 31,
+    "keenable_credits_used": 5,
+    "keenable_pages_checked": 3
+  },
+  {
+    "company_domain": "gettemperly.com",
+    "company_name": "TEMPERLY",
+    "website": "https://gettemperly.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://gettemperly.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://gettemperly.com/support",
+        "page_type": "support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://gettemperly.com/",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://gettemperly.com/privacy",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://gettemperly.com/terms",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://gettemperly.com/delete-account",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Save recipes from almost anywhere and cook them step by step, with Cookie to help along the way.",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 33,
+    "keenable_credits_used": 2,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "greyarea.co",
+    "company_name": "GREY AREA CO.",
+    "website": "https://greyarea.co",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [
+      {
+        "address": "k.oguchi@greyarea.co",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Kotaro Oguchi",
+        "person_title": "Ceo",
+        "source_url": "https://greyarea.co",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "kotaro.oguchi@greyarea.co",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Kotaro Oguchi",
+        "person_title": "Ceo",
+        "source_url": "https://greyarea.co",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "kotaro@greyarea.co",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Kotaro Oguchi",
+        "person_title": "Ceo",
+        "source_url": "https://greyarea.co",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "kotaro_oguchi@greyarea.co",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Kotaro Oguchi",
+        "person_title": "Ceo",
+        "source_url": "https://greyarea.co",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "kotaroo@greyarea.co",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Kotaro Oguchi",
+        "person_title": "Ceo",
+        "source_url": "https://greyarea.co",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "oguchi@greyarea.co",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Kotaro Oguchi",
+        "person_title": "Ceo",
+        "source_url": "https://greyarea.co",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_pages": [
+      {
+        "url": "https://greyarea.co",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://greyarea.co/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Your brand design and marketing partner, driving business with the power of culture and creativity.",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 30,
+    "keenable_credits_used": 6,
+    "keenable_pages_checked": 3
+  },
+  {
+    "company_domain": "hearthness.com",
+    "company_name": "HEARTHNESS",
+    "website": "https://hearthness.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://hearthness.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://hearthness.com/",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Sign up for our email list for updates, promotions, and more.",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 30,
+    "keenable_credits_used": 2,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "innominatex.com",
+    "company_name": "INNOMINATEX",
+    "website": "https://innominatex.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://innominatex.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://innominatex.com/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://innominatex.com/support",
+        "page_type": "support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://innominatex.com/about",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://innominatex.com/team",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://innominatex.com/contact-us",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://innominatex.com/contactus",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://innominatex.com/about-us",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://innominatex.com/our-team",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://innominatex.com/meet-the-team",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://innominatex.com/leadership",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://innominatex.com/founders",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://innominatex.com/people",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://innominatex.com/staff",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://innominatex.com/press",
+        "page_type": "press",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://innominatex.com/media",
+        "page_type": "press",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://innominatex.com/help",
+        "page_type": "support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://innominatex.com/company",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://innominatex.com/who-we-are",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://innominatex.com/our-story",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://innominatex.com/our-mission",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://innominatex.com/get-in-touch",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://innominatex.com/reach-us",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://innominatex.com/enquiries",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://innominatex.com/impressum",
+        "page_type": "press",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://innominatex.com/pages/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://innominatex.com/pages/contact-us",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://innominatex.com/support/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://innominatex.com/forgot-password",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://innominatex.com/signup",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://innominatex.com/legal",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "InnominateX - Precision platform for pelvic and acetabular trauma. AI-powered evidence synthesis, video academy, and research tools for orthopedic surgeons.",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 33,
+    "keenable_credits_used": 2,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "intraspecific.com",
+    "company_name": "INTRASPECIFIC",
+    "website": "https://intraspecific.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://intraspecific.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Saw.com has successfully helped thousands of buyers acquire the perfect domain name. Interested in INTRASPECIFIC.COM? Let's get started.",
+    "source_urls": [],
+    "reason": "domain_time_budget",
+    "pages_fetched": 27
+  },
+  {
+    "company_domain": "ironbear.co",
+    "company_name": "IRON BEAR",
+    "website": "https://ironbear.co",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://ironbear.co",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.ironbear.co/",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.ironbear.co/?lang=cht",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.ironbear.co/everrichslots/home/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Welcome to Official website of 'Ironbear Digital Entertainment'",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 32,
+    "keenable_credits_used": 5,
+    "keenable_pages_checked": 2
+  }
+]
