@@ -1,0 +1,721 @@
+[
+  {
+    "company_domain": "360fyr.com",
+    "company_name": "The Wine Club, Manila, Philippines",
+    "website": "https://360fyr.com",
+    "status": "error",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "challenge_page",
+    "pages_fetched": 2
+  },
+  {
+    "company_domain": "artisanfinewineandspirits.com",
+    "company_name": "Winc Products",
+    "website": "https://artisanfinewineandspirits.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "identity_domain_mismatch",
+    "pages_fetched": 1
+  },
+  {
+    "company_domain": "artisanwineshop.com",
+    "company_name": "Brands",
+    "website": "https://artisanwineshop.com",
+    "status": "error",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "challenge_page",
+    "pages_fetched": 2
+  },
+  {
+    "company_domain": "artisanwinetasting.com",
+    "company_name": "Artisan Wine Group",
+    "website": "https://artisanwinetasting.com",
+    "status": "error",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "dns_failure",
+    "pages_fetched": 2
+  },
+  {
+    "company_domain": "beautybrief.co",
+    "company_name": "Meet Michal Morrison: An Inclusive Skincare Brand Harnessing the Power of \u03b2STEM6",
+    "website": "https://beautybrief.co",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "identity_domain_mismatch",
+    "pages_fetched": 1
+  },
+  {
+    "company_domain": "bridgepointgroup.com",
+    "company_name": "RoC",
+    "website": "https://bridgepointgroup.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "identity_domain_mismatch",
+    "pages_fetched": 1
+  },
+  {
+    "company_domain": "usa-online-news.com",
+    "company_name": "A former Amazon exec who just raised $4 million for her algorithmic beauty startup explains exactly how she knew it was",
+    "website": "https://usa-online-news.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "identity_domain_mismatch",
+    "pages_fetched": 1
+  },
+  {
+    "company_domain": "veganrecipeguide.com",
+    "company_name": "Glow Recipe Shark Tank - Vegan Recipe Guide",
+    "website": "https://veganrecipeguide.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [
+      {
+        "address": "contact@veganrecipeguide.com",
+        "confidence": "medium",
+        "source_url": "https://veganrecipeguide.com/contact",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": ""
+      }
+    ],
+    "role_emails": [
+      "contact@veganrecipeguide.com"
+    ],
+    "email_candidates": [
+      {
+        "address": "author@veganrecipeguide.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Identifiable Author",
+        "person_title": "Founder",
+        "source_url": "https://veganrecipeguide.com/about-us",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "bennett@veganrecipeguide.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Claire Bennett",
+        "person_title": "Founder",
+        "source_url": "https://veganrecipeguide.com/contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "c.bennett@veganrecipeguide.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Claire Bennett",
+        "person_title": "Founder",
+        "source_url": "https://veganrecipeguide.com/contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "claire.bennett@veganrecipeguide.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Claire Bennett",
+        "person_title": "Founder",
+        "source_url": "https://veganrecipeguide.com/contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "claire@veganrecipeguide.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Claire Bennett",
+        "person_title": "Founder",
+        "source_url": "https://veganrecipeguide.com/contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "claire_bennett@veganrecipeguide.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Claire Bennett",
+        "person_title": "Founder",
+        "source_url": "https://veganrecipeguide.com/contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "claireb@veganrecipeguide.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Claire Bennett",
+        "person_title": "Founder",
+        "source_url": "https://veganrecipeguide.com/contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "guide@veganrecipeguide.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Vegan Recipe Guide",
+        "person_title": "Founder",
+        "source_url": "https://veganrecipeguide.com/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "i.author@veganrecipeguide.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Identifiable Author",
+        "person_title": "Founder",
+        "source_url": "https://veganrecipeguide.com/about-us",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "identifiable.author@veganrecipeguide.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Identifiable Author",
+        "person_title": "Founder",
+        "source_url": "https://veganrecipeguide.com/about-us",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "identifiable@veganrecipeguide.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Identifiable Author",
+        "person_title": "Founder",
+        "source_url": "https://veganrecipeguide.com/about-us",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "identifiable_author@veganrecipeguide.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Identifiable Author",
+        "person_title": "Founder",
+        "source_url": "https://veganrecipeguide.com/about-us",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "identifiablea@veganrecipeguide.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Identifiable Author",
+        "person_title": "Founder",
+        "source_url": "https://veganrecipeguide.com/about-us",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "l.recipe@veganrecipeguide.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Lead Vegan Recipe",
+        "person_title": "Founder",
+        "source_url": "https://veganrecipeguide.com/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "lead.recipe@veganrecipeguide.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Lead Vegan Recipe",
+        "person_title": "Founder",
+        "source_url": "https://veganrecipeguide.com/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "lead@veganrecipeguide.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Lead Vegan Recipe",
+        "person_title": "Founder",
+        "source_url": "https://veganrecipeguide.com/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "lead_recipe@veganrecipeguide.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Lead Vegan Recipe",
+        "person_title": "Founder",
+        "source_url": "https://veganrecipeguide.com/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "leadr@veganrecipeguide.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Lead Vegan Recipe",
+        "person_title": "Founder",
+        "source_url": "https://veganrecipeguide.com/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "m.our@veganrecipeguide.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Meet Our",
+        "person_title": "Founder",
+        "source_url": "https://veganrecipeguide.com/about-us",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "meet.our@veganrecipeguide.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Meet Our",
+        "person_title": "Founder",
+        "source_url": "https://veganrecipeguide.com/about-us",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "meet@veganrecipeguide.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Meet Our",
+        "person_title": "Founder",
+        "source_url": "https://veganrecipeguide.com/about-us",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "meet_our@veganrecipeguide.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Meet Our",
+        "person_title": "Founder",
+        "source_url": "https://veganrecipeguide.com/about-us",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "meeto@veganrecipeguide.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Meet Our",
+        "person_title": "Founder",
+        "source_url": "https://veganrecipeguide.com/about-us",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "our@veganrecipeguide.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Meet Our",
+        "person_title": "Founder",
+        "source_url": "https://veganrecipeguide.com/about-us",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "recipe@veganrecipeguide.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Lead Vegan Recipe",
+        "person_title": "Founder",
+        "source_url": "https://veganrecipeguide.com/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "states@veganrecipeguide.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "United States",
+        "person_title": "Founder",
+        "source_url": "https://veganrecipeguide.com/contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "u.states@veganrecipeguide.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "United States",
+        "person_title": "Founder",
+        "source_url": "https://veganrecipeguide.com/contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "united.states@veganrecipeguide.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "United States",
+        "person_title": "Founder",
+        "source_url": "https://veganrecipeguide.com/contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "united@veganrecipeguide.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "United States",
+        "person_title": "Founder",
+        "source_url": "https://veganrecipeguide.com/contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "united_states@veganrecipeguide.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "United States",
+        "person_title": "Founder",
+        "source_url": "https://veganrecipeguide.com/contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "uniteds@veganrecipeguide.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "United States",
+        "person_title": "Founder",
+        "source_url": "https://veganrecipeguide.com/contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "v.guide@veganrecipeguide.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Vegan Recipe Guide",
+        "person_title": "Founder",
+        "source_url": "https://veganrecipeguide.com/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "vegan.guide@veganrecipeguide.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Vegan Recipe Guide",
+        "person_title": "Founder",
+        "source_url": "https://veganrecipeguide.com/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "vegan@veganrecipeguide.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Vegan Recipe Guide",
+        "person_title": "Founder",
+        "source_url": "https://veganrecipeguide.com/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "vegan_guide@veganrecipeguide.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Vegan Recipe Guide",
+        "person_title": "Founder",
+        "source_url": "https://veganrecipeguide.com/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "vegang@veganrecipeguide.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Vegan Recipe Guide",
+        "person_title": "Founder",
+        "source_url": "https://veganrecipeguide.com/about",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_pages": [
+      {
+        "url": "https://veganrecipeguide.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://veganrecipeguide.com/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://veganrecipeguide.com/about",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://veganrecipeguide.com/contact-us",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://veganrecipeguide.com/about-us",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://veganrecipeguide.com/pages/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://veganrecipeguide.com/pages/contact-us",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://veganrecipeguide.com/support/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://veganrecipeguide.com/about-us/",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://veganrecipeguide.com/contact-us/",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://veganrecipeguide.com/",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://veganrecipeguide.com/category/air-fryer/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://veganrecipeguide.com/category/blog/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://veganrecipeguide.com/category/kitchen/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://veganrecipeguide.com/category/oven/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://veganrecipeguide.com/category/vegan/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://veganrecipeguide.com/privacy-policy/",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://veganrecipeguide.com/terms-and-conditions/",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://veganrecipeguide.com/affiliate-disclosure/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://veganrecipeguide.com/editorial-policy/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://veganrecipeguide.com/how-we-test-review/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Discover easy, delicious vegan recipes, healthy meal ideas, plant-based dishes, desserts, and cooking tips with Vegan Recipe Guide.",
+    "source_urls": [
+      "https://veganrecipeguide.com/contact",
+      "https://veganrecipeguide.com/contact-us",
+      "https://veganrecipeguide.com/about-us",
+      "https://veganrecipeguide.com/pages/contact",
+      "https://veganrecipeguide.com/pages/contact-us",
+      "https://veganrecipeguide.com/support/contact",
+      "https://veganrecipeguide.com/about-us/",
+      "https://veganrecipeguide.com/contact-us/",
+      "https://veganrecipeguide.com/privacy-policy/",
+      "https://veganrecipeguide.com/terms-and-conditions/",
+      "https://veganrecipeguide.com/affiliate-disclosure/",
+      "https://veganrecipeguide.com/editorial-policy/",
+      "https://veganrecipeguide.com/how-we-test-review/"
+    ],
+    "reason": "no_named_contacts",
+    "pages_fetched": 41,
+    "keenable_credits_used": 0,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "voguedaily.com",
+    "company_name": "The Cultural and Social Impact of Joy Kakabeeke\u2019s Clean Beauty by Joy on Accessibility and Sustainability in the Cosmeti",
+    "website": "https://voguedaily.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "identity_domain_mismatch",
+    "pages_fetched": 1
+  },
+  {
+    "company_domain": "whatshelikes.in",
+    "company_name": "20 Sustainable Skin Care Brands",
+    "website": "https://whatshelikes.in",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "identity_domain_mismatch",
+    "pages_fetched": 1
+  },
+  {
+    "company_domain": "womanlylive.com",
+    "company_name": "10 Items To Buy From Female Founded Brands",
+    "website": "https://womanlylive.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "identity_domain_mismatch",
+    "pages_fetched": 1
+  },
+  {
+    "company_domain": "xelavorinuma.com",
+    "company_name": "Cold Current Kelp on Shark Tank: Maine Skincare Company Pitches Sharks (2026)",
+    "website": "https://xelavorinuma.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "identity_domain_mismatch",
+    "pages_fetched": 1
+  }
+]
