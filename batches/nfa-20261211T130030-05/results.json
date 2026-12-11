@@ -1,0 +1,1840 @@
+[
+  {
+    "company_domain": "perrystead.com",
+    "company_name": "PERRYSTEAD",
+    "website": "https://perrystead.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://perrystead.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://perrystead.com/pages/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://perrystead.com/pages/contact-us",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://perrystead.com/pages/about",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://perrystead.com/pages/press",
+        "page_type": "press",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://perrystead.com/collections/all",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://perrystead.com/customer_authentication/redirect?locale=en\u00aeion_country=US",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://perrystead.com/policies/shipping-policy",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://perrystead.com/products/the-real-philly-schmear",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://perrystead.com/products/intergalactic",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://perrystead.com/products/madcap",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://perrystead.com/products/moonrise",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://perrystead.com/products/daybreak-daybreak-blackseed",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://perrystead.com/products/atlantis",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://perrystead.com/products/treehug",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://perrystead.com/products/perrysteads-cheese-collection-box",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://perrystead.com/products/the-gift-of-cheese",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://perrystead.com/collections/wholesale-cheese-for-retail-foodservice-hospitality",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://perrystead.com/pages/wholesale-distribution",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://perrystead.com/policies/refund-policy",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://perrystead.com/policies/privacy-policy",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://perrystead.com/policies/terms-of-service",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://perrystead.com/pages/subscribe-follow",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://perrystead.com/",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://perrystead.com/cart",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://perrystead.com/collections/cheese",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://perrystead.com/products/the-christmas-new-years-holiday-cheese-box-preorder",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://perrystead.com/collections/frontpage",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [
+      {
+        "page_url": "https://perrystead.com/pages/contact",
+        "action": "/contact#ContactForm",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://perrystead.com/pages/contact-us",
+        "action": "/contact#ContactForm",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://perrystead.com/products/the-gift-of-cheese",
+        "action": "/cart/add",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://perrystead.com/pages/wholesale-distribution",
+        "action": "/contact#wholesale-form",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      }
+    ],
+    "company_summary": "Handmade American original cheeses. Made in Philly.",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 55,
+    "keenable_credits_used": 5,
+    "keenable_pages_checked": 3
+  },
+  {
+    "company_domain": "pumpapalooza.com",
+    "company_name": "PUMP-A-PALOOZA",
+    "website": "https://pumpapalooza.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://pumpapalooza.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://pumpapalooza.com/",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Sign up for our email list for updates, promotions, and more.",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 30,
+    "keenable_credits_used": 4,
+    "keenable_pages_checked": 1
+  },
+  {
+    "company_domain": "radivita.com",
+    "company_name": "RADIVITA",
+    "website": "https://radivita.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://radivita.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Radivita.com is for sale on Spaceship. Secure checkout and quick transfer. See all purchase options. No hidden fees.",
+    "source_urls": [],
+    "reason": "domain_time_budget",
+    "pages_fetched": 27
+  },
+  {
+    "company_domain": "raingarden.com",
+    "company_name": "RAIN GARDEN",
+    "website": "https://raingarden.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://raingarden.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 29,
+    "keenable_credits_used": 3,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "rayhawk.com",
+    "company_name": "RAYHAWK",
+    "website": "https://rayhawk.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://rayhawk.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://rayhawk.com/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Est. 1999",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 30,
+    "keenable_credits_used": 3,
+    "keenable_pages_checked": 1
+  },
+  {
+    "company_domain": "reynaestrada.com",
+    "company_name": "REYNA ESTRADA",
+    "website": "https://reynaestrada.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://reynaestrada.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://reynaestrada.com/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://reynaestrada.com/support",
+        "page_type": "support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://reynaestrada.com/about",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://reynaestrada.com/team",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://reynaestrada.com/contact-us",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://reynaestrada.com/contactus",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://reynaestrada.com/about-us",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://reynaestrada.com/our-team",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://reynaestrada.com/meet-the-team",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://reynaestrada.com/leadership",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://reynaestrada.com/founders",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://reynaestrada.com/people",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://reynaestrada.com/staff",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://reynaestrada.com/press",
+        "page_type": "press",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://reynaestrada.com/media",
+        "page_type": "press",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://reynaestrada.com/help",
+        "page_type": "support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://reynaestrada.com/company",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://reynaestrada.com/who-we-are",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://reynaestrada.com/our-story",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://reynaestrada.com/our-mission",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://reynaestrada.com/get-in-touch",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://reynaestrada.com/reach-us",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://reynaestrada.com/enquiries",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://reynaestrada.com/impressum",
+        "page_type": "press",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://reynaestrada.com/pages/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://reynaestrada.com/pages/contact-us",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://reynaestrada.com/support/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "@reynaestrada: Reyna Estrada Tu Gu\u00eda Emprendedora San Antonio TX, Vital Health. Featured links: Reyna Estrada Tu Gu\u00eda Emprendedora San Antonio TX.",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 30,
+    "keenable_credits_used": 3,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "ritmoworks.com",
+    "company_name": "Ritmoworks",
+    "website": "https://ritmoworks.com/",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://ritmoworks.com/",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://ritmoworks.com/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://ritmoworks.com/support",
+        "page_type": "support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://ritmoworks.com/media",
+        "page_type": "press",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://ritmoworks.com/help",
+        "page_type": "support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://ritmoworks.com/support/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://ritmoworks.com/privacy-policy",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://ritmoworks.com/user-agreement",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://ritmoworks.com/account-deletion",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "2800+ instrumental music radios across 135 categories, each shaped around a place, a feeling and a sound. Free for now.",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 33,
+    "keenable_credits_used": 2,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "saltwaterslam.com",
+    "company_name": "SALTWATER SLAM",
+    "website": "https://saltwaterslam.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://saltwaterslam.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [
+      {
+        "page_url": "https://saltwaterslam.com",
+        "action": "/tournaments/summer-series/slam/#wpcf7-f1330-o1",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": true
+      }
+    ],
+    "company_summary": "True champions don\u2019t make pit stops in victory lane \u2013 they live there.",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 42,
+    "keenable_credits_used": 3,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "seravine.com",
+    "company_name": "SERAVINE",
+    "website": "https://seravine.com",
+    "status": "error",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "robots_disallowed",
+    "pages_fetched": 0
+  },
+  {
+    "company_domain": "serenefinnmateo.com",
+    "company_name": "SERENE-FINNMATEO",
+    "website": "https://serenefinnmateo.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [
+      {
+        "address": "a.serene@serenefinnmateo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "At Serene",
+        "person_title": "Owner",
+        "source_url": "https://serenefinnmateo.com/pages/frequently-asked-questions",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "at.serene@serenefinnmateo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "At Serene",
+        "person_title": "Owner",
+        "source_url": "https://serenefinnmateo.com/pages/frequently-asked-questions",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "at@serenefinnmateo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "At Serene",
+        "person_title": "Owner",
+        "source_url": "https://serenefinnmateo.com/pages/frequently-asked-questions",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "at_serene@serenefinnmateo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "At Serene",
+        "person_title": "Owner",
+        "source_url": "https://serenefinnmateo.com/pages/frequently-asked-questions",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "ats@serenefinnmateo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "At Serene",
+        "person_title": "Owner",
+        "source_url": "https://serenefinnmateo.com/pages/frequently-asked-questions",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "hornbuckle@serenefinnmateo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Linda Bolton Hornbuckle",
+        "person_title": "Founder",
+        "source_url": "https://serenefinnmateo.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "l.hornbuckle@serenefinnmateo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Linda Bolton Hornbuckle",
+        "person_title": "Founder",
+        "source_url": "https://serenefinnmateo.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "linda.hornbuckle@serenefinnmateo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Linda Bolton Hornbuckle",
+        "person_title": "Founder",
+        "source_url": "https://serenefinnmateo.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "linda@serenefinnmateo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Linda Bolton Hornbuckle",
+        "person_title": "Founder",
+        "source_url": "https://serenefinnmateo.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "linda_hornbuckle@serenefinnmateo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Linda Bolton Hornbuckle",
+        "person_title": "Founder",
+        "source_url": "https://serenefinnmateo.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "lindah@serenefinnmateo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Linda Bolton Hornbuckle",
+        "person_title": "Founder",
+        "source_url": "https://serenefinnmateo.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "m.serene@serenefinnmateo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "My Dear Serene",
+        "person_title": "Founder",
+        "source_url": "https://serenefinnmateo.com/blogs/news",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "my.serene@serenefinnmateo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "My Dear Serene",
+        "person_title": "Founder",
+        "source_url": "https://serenefinnmateo.com/blogs/news",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "my@serenefinnmateo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "My Dear Serene",
+        "person_title": "Founder",
+        "source_url": "https://serenefinnmateo.com/blogs/news",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "my_serene@serenefinnmateo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "My Dear Serene",
+        "person_title": "Founder",
+        "source_url": "https://serenefinnmateo.com/blogs/news",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "mys@serenefinnmateo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "My Dear Serene",
+        "person_title": "Founder",
+        "source_url": "https://serenefinnmateo.com/blogs/news",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "s.sisterhood@serenefinnmateo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Serene Circle Sisterhood",
+        "person_title": "Founder",
+        "source_url": "https://serenefinnmateo.com/blogs/news",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "serene.sisterhood@serenefinnmateo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Serene Circle Sisterhood",
+        "person_title": "Founder",
+        "source_url": "https://serenefinnmateo.com/blogs/news",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "serene@serenefinnmateo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Serene Circle Sisterhood",
+        "person_title": "Founder",
+        "source_url": "https://serenefinnmateo.com/blogs/news",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "serene_sisterhood@serenefinnmateo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Serene Circle Sisterhood",
+        "person_title": "Founder",
+        "source_url": "https://serenefinnmateo.com/blogs/news",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "serenes@serenefinnmateo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Serene Circle Sisterhood",
+        "person_title": "Founder",
+        "source_url": "https://serenefinnmateo.com/blogs/news",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "sisterhood@serenefinnmateo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Serene Circle Sisterhood",
+        "person_title": "Founder",
+        "source_url": "https://serenefinnmateo.com/blogs/news",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_pages": [
+      {
+        "url": "https://serenefinnmateo.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://serenefinnmateo.com/pages/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://serenefinnmateo.com/pages/about-us",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://serenefinnmateo.com/policies/contact-information",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://serenefinnmateo.com/products/moisturizing-foot-socks-silicone-socks-for-dry-cracked-feet-womens-foot-socks-for-moisturizing-featuring-massage",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://serenefinnmateo.com/products/long-satin-bonnet-solid-color-extra-large-sleep-cap-with-long-tie-hair-bonnet-for-black-women-hair-care-cap-for-all-hair-types",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://serenefinnmateo.com/products/solid-color-hair-towel-textured-dry-hair-cap-9-8-x-25-5-absorbent-hair-towel-wrap-for-button-down-women",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://serenefinnmateo.com/products/womens-satin-solid-bonnets-wide-brimmed-night-sleeping-bathing-hat-unisex-head-wrap-elastic-band-cap-hair-care-bonnet",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://serenefinnmateo.com/",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://serenefinnmateo.com/collections/a-serene-christmas-christmas-at-serene-finnmateo-featuring-serene-holiday-nights",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://serenefinnmateo.com/collections",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://serenefinnmateo.com/collections/pajamas-bottoms",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://serenefinnmateo.com/collections/sleep-accessories-1",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://serenefinnmateo.com/collections/nightgowns",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://serenefinnmateo.com/collections/robes-sets",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://serenefinnmateo.com/collections/new-arrivals",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://serenefinnmateo.com/blogs/news",
+        "page_type": "press",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://serenefinnmateo.com/pages/serene-circle",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://serenefinnmateo.com/pages/frequently-asked-questions",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://serenefinnmateo.com/customer_authentication/redirect?locale=en\u00aeion_country=US",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://serenefinnmateo.com/cart",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://serenefinnmateo.com/#shopify-section-sections--20249672614108__1760070144b43516a5",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://serenefinnmateo.com/products/silk-satin-nightdress-for-women-night-robe-sexy-lingerie-soft-sleepwear-smooth-lace-robe-dress-nightgown-bathrobe-ladies-pajamas",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://serenefinnmateo.com/products/women-sleepwear-lace-silk-satin-nightdress-sexy-lingerie-sleeveless-nighties-v-neck-nightgown-nightdress-nightwear-sleepshirts",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://serenefinnmateo.com/collections/satin-silk",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://serenefinnmateo.com/pages/return-policy",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://serenefinnmateo.com/search",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://serenefinnmateo.com/policies/privacy-policy",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://serenefinnmateo.com/policies/refund-policy",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://serenefinnmateo.com/policies/terms-of-service",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://serenefinnmateo.com/policies/shipping-policy",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://serenefinnmateo.com/policies/legal-notice",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [
+      {
+        "page_url": "https://serenefinnmateo.com/pages/contact",
+        "action": "/contact#ContactForm",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      }
+    ],
+    "company_summary": "Discover premium, elegant plus size satin robes and luxury comfort collections. Proudly mission-driven to fund community reentry and wealth building.",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 60,
+    "keenable_credits_used": 3,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "shopcade.com",
+    "company_name": "CADE",
+    "website": "https://shopcade.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://shopcade.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://shopcade.com/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://shopcade.com/support",
+        "page_type": "support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://shopcade.com/about",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://shopcade.com/team",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://shopcade.com/contact-us",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://shopcade.com/contactus",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://shopcade.com/about-us",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://shopcade.com/our-team",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://shopcade.com/meet-the-team",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://shopcade.com/leadership",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://shopcade.com/founders",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://shopcade.com/people",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://shopcade.com/staff",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://shopcade.com/press",
+        "page_type": "press",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://shopcade.com/media",
+        "page_type": "press",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://shopcade.com/help",
+        "page_type": "support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://shopcade.com/company",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://shopcade.com/who-we-are",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://shopcade.com/our-story",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://shopcade.com/our-mission",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://shopcade.com/get-in-touch",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://shopcade.com/reach-us",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://shopcade.com/enquiries",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://shopcade.com/impressum",
+        "page_type": "press",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://shopcade.com/pages/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://shopcade.com/pages/contact-us",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://shopcade.com/support/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.shopcade.com/",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.shopcade.com/win-beauty-hampers-worth-250-barry-m/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.shopcade.com/win-beauty-hampers-worth-250-barry-m/#respond",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.shopcade.com/presenting-shopcade-2014-competition-winners/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.shopcade.com/presenting-shopcade-2014-competition-winners/#respond",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.shopcade.com/meet-chloe-fashion-unions-fashion-buyer-sitting-september-style-council/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.shopcade.com/meet-chloe-fashion-unions-fashion-buyer-sitting-september-style-council/#respond",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.shopcade.com/presenter-stephen-stallone-joins-september-style-council/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.shopcade.com/presenter-stephen-stallone-joins-september-style-council/#respond",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.shopcade.com/meet-idle-lane-september-style-council-fashionista/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.shopcade.com/meet-idle-lane-september-style-council-fashionista/#respond",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.shopcade.com/london-fashion-week-access-areas-toni-guy-ppq-giles-apu-jan-xiao-li/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.shopcade.com/london-fashion-week-access-areas-toni-guy-ppq-giles-apu-jan-xiao-li/#respond",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.shopcade.com/new-style-destination-arrived/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.shopcade.com/new-style-destination-arrived/#respond",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.shopcade.com/10-reasons-january-amazing/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.shopcade.com/10-reasons-january-amazing/#respond",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.shopcade.com/barry-m-glitterativip-competition-winners/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.shopcade.com/barry-m-glitterativip-competition-winners/#respond",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.shopcade.com/shopcade-london-collections-men/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.shopcade.com/shopcade-london-collections-men/#respond",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.shopcade.com/2015/12/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [
+      {
+        "page_url": "https://www.shopcade.com/win-beauty-hampers-worth-250-barry-m/",
+        "action": "https://www.shopcade.com/wp-comments-post.php",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://www.shopcade.com/win-beauty-hampers-worth-250-barry-m/#respond",
+        "action": "https://www.shopcade.com/wp-comments-post.php",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://www.shopcade.com/presenting-shopcade-2014-competition-winners/",
+        "action": "https://www.shopcade.com/wp-comments-post.php",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://www.shopcade.com/presenting-shopcade-2014-competition-winners/#respond",
+        "action": "https://www.shopcade.com/wp-comments-post.php",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://www.shopcade.com/meet-chloe-fashion-unions-fashion-buyer-sitting-september-style-council/",
+        "action": "https://www.shopcade.com/wp-comments-post.php",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://www.shopcade.com/meet-chloe-fashion-unions-fashion-buyer-sitting-september-style-council/#respond",
+        "action": "https://www.shopcade.com/wp-comments-post.php",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://www.shopcade.com/presenter-stephen-stallone-joins-september-style-council/",
+        "action": "https://www.shopcade.com/wp-comments-post.php",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://www.shopcade.com/presenter-stephen-stallone-joins-september-style-council/#respond",
+        "action": "https://www.shopcade.com/wp-comments-post.php",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://www.shopcade.com/meet-idle-lane-september-style-council-fashionista/",
+        "action": "https://www.shopcade.com/wp-comments-post.php",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://www.shopcade.com/meet-idle-lane-september-style-council-fashionista/#respond",
+        "action": "https://www.shopcade.com/wp-comments-post.php",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://www.shopcade.com/london-fashion-week-access-areas-toni-guy-ppq-giles-apu-jan-xiao-li/",
+        "action": "https://www.shopcade.com/wp-comments-post.php",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://www.shopcade.com/london-fashion-week-access-areas-toni-guy-ppq-giles-apu-jan-xiao-li/#respond",
+        "action": "https://www.shopcade.com/wp-comments-post.php",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://www.shopcade.com/new-style-destination-arrived/",
+        "action": "https://www.shopcade.com/wp-comments-post.php",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://www.shopcade.com/new-style-destination-arrived/#respond",
+        "action": "https://www.shopcade.com/wp-comments-post.php",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://www.shopcade.com/10-reasons-january-amazing/",
+        "action": "https://www.shopcade.com/wp-comments-post.php",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://www.shopcade.com/10-reasons-january-amazing/#respond",
+        "action": "https://www.shopcade.com/wp-comments-post.php",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://www.shopcade.com/barry-m-glitterativip-competition-winners/",
+        "action": "https://www.shopcade.com/wp-comments-post.php",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://www.shopcade.com/barry-m-glitterativip-competition-winners/#respond",
+        "action": "https://www.shopcade.com/wp-comments-post.php",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://www.shopcade.com/shopcade-london-collections-men/",
+        "action": "https://www.shopcade.com/wp-comments-post.php",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://www.shopcade.com/shopcade-london-collections-men/#respond",
+        "action": "https://www.shopcade.com/wp-comments-post.php",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      }
+    ],
+    "company_summary": "Whether you\u2019re a Catwalk Queen or Rockstar Glitterati gal, there\u2019s no doubt you\u2019ll love our Shopcade x Barry M #GlitteratiVIP competition, where you could win Party Season Hampers worth up to \u00a3250! For festive and party beauty treats including Barry M\u2019s new range of fabulous nail colours \u2013 The Glitt",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 52,
+    "keenable_credits_used": 4,
+    "keenable_pages_checked": 3
+  },
+  {
+    "company_domain": "shopjami.com",
+    "company_name": "JAMI",
+    "website": "https://shopjami.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://shopjami.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://shopjami.com/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://shopjami.com/support",
+        "page_type": "support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://shopjami.com/about",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://shopjami.com/team",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://shopjami.com/contact-us",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://shopjami.com/contactus",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://shopjami.com/about-us",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://shopjami.com/our-team",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://shopjami.com/meet-the-team",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://shopjami.com/leadership",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://shopjami.com/founders",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://shopjami.com/people",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://shopjami.com/staff",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://shopjami.com/press",
+        "page_type": "press",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://shopjami.com/media",
+        "page_type": "press",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://shopjami.com/help",
+        "page_type": "support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://shopjami.com/company",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://shopjami.com/who-we-are",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://shopjami.com/our-story",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://shopjami.com/our-mission",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://shopjami.com/get-in-touch",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://shopjami.com/reach-us",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://shopjami.com/enquiries",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://shopjami.com/impressum",
+        "page_type": "press",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://shopjami.com/pages/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://shopjami.com/pages/contact-us",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://shopjami.com/support/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Jami",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 31,
+    "keenable_credits_used": 2,
+    "keenable_pages_checked": 1
+  }
+]
