@@ -1,0 +1,2181 @@
+[
+  {
+    "company_domain": "aerolux.com",
+    "company_name": "AEROLUX",
+    "website": "https://aerolux.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [
+      {
+        "address": "hr@aerolux.nl",
+        "confidence": "highest",
+        "source_url": "https://aerolux.com/vacancies/",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": ""
+      },
+      {
+        "address": "info@aerolux.nl",
+        "confidence": "highest",
+        "source_url": "https://aerolux.com",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "Kampenstraat 12 7575 EK Oldenzaal info@aerolux.nl +31 0541 - 585050 We enlighten Soccer Tennis"
+      }
+    ],
+    "role_emails": [
+      "hr@aerolux.nl",
+      "info@aerolux.nl"
+    ],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://aerolux.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://aerolux.com/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://aerolux.com/about",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://aerolux.com/pages/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://aerolux.com/support/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://aerolux.com/about-aerolux/",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://aerolux.com/contact/",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://aerolux.com/",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://aerolux.com/sites/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://aerolux.com/sports/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://aerolux.com/error-message/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://aerolux.com/vacancies/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://aerolux.com/soccer/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://aerolux.com/tennis/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://aerolux.com/athletics/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://aerolux.com/field-hockey/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://aerolux.com/other-sports/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://aerolux.com/projects/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://aerolux.com/open-application/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://aerolux.com/malfunction-notification-2/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://aerolux.com/requesting-a-quote/",
+        "page_type": "other",
+        "source_type": "archived",
+        "snapshot_date": "2023-06-10"
+      }
+    ],
+    "contact_forms": [
+      {
+        "page_url": "https://aerolux.com/contact",
+        "action": "/contact/",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message"
+        ],
+        "captcha_protected": true
+      },
+      {
+        "page_url": "https://aerolux.com/pages/contact",
+        "action": "/contact/",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message"
+        ],
+        "captcha_protected": true
+      },
+      {
+        "page_url": "https://aerolux.com/support/contact",
+        "action": "/contact/",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message"
+        ],
+        "captcha_protected": true
+      },
+      {
+        "page_url": "https://aerolux.com/contact/",
+        "action": "/contact/",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message"
+        ],
+        "captcha_protected": true
+      },
+      {
+        "page_url": "https://aerolux.com/error-message/",
+        "action": "/error-message/#gf_3",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message"
+        ],
+        "captcha_protected": true
+      },
+      {
+        "page_url": "https://aerolux.com/malfunction-notification-2/",
+        "action": "/malfunction-notification-2/",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message"
+        ],
+        "captcha_protected": true
+      }
+    ],
+    "company_summary": "Discover high-quality lighting solutions for sports fields and grounds. Aerolux offers more than 35 years of experience and quality in lighting. Contact us for advice and quotes.",
+    "source_urls": [
+      "https://aerolux.com",
+      "https://aerolux.com/contact",
+      "https://aerolux.com/about",
+      "https://aerolux.com/pages/contact",
+      "https://aerolux.com/support/contact",
+      "https://aerolux.com/about-aerolux/",
+      "https://aerolux.com/contact/",
+      "https://aerolux.com/",
+      "https://aerolux.com/sites/",
+      "https://aerolux.com/sports/",
+      "https://aerolux.com/error-message/",
+      "https://aerolux.com/vacancies/",
+      "https://aerolux.com/soccer/",
+      "https://aerolux.com/tennis/",
+      "https://aerolux.com/athletics/",
+      "https://aerolux.com/field-hockey/",
+      "https://aerolux.com/other-sports/",
+      "https://aerolux.com/projects/",
+      "https://aerolux.com/open-application/",
+      "https://aerolux.com/malfunction-notification-2/",
+      "https://aerolux.com/requesting-a-quote/"
+    ],
+    "reason": "no_named_contacts",
+    "pages_fetched": 44,
+    "keenable_credits_used": 0,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "arium.co",
+    "company_name": "ARIUM",
+    "website": "https://arium.co",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [
+      {
+        "address": "info@arium.co",
+        "confidence": "medium",
+        "source_url": "https://arium.co",
+        "source_type": "archived",
+        "snapshot_date": "2025-04-16",
+        "context_snippet": ""
+      }
+    ],
+    "role_emails": [
+      "info@arium.co"
+    ],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://arium.co",
+        "page_type": "home",
+        "source_type": "archived",
+        "snapshot_date": "2025-04-16"
+      },
+      {
+        "url": "https://arium.co/cdn-cgi/l/email-protection",
+        "page_type": "other",
+        "source_type": "archived",
+        "snapshot_date": "2025-06-23"
+      }
+    ],
+    "contact_forms": [
+      {
+        "page_url": "https://arium.co",
+        "action": "",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      }
+    ],
+    "company_summary": "Structural Detailing & BIM Modelling",
+    "source_urls": [
+      "https://arium.co"
+    ],
+    "reason": "no_named_contacts",
+    "pages_fetched": 29,
+    "keenable_credits_used": 0,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "axonomy.com",
+    "company_name": "AXONOMY",
+    "website": "https://axonomy.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [
+      {
+        "address": "info@axonomy.com",
+        "confidence": "high",
+        "source_url": "https://axonomy.com",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "l technology Our services Purveyors of financial technology info@axonomy.com"
+      },
+      {
+        "address": "ninfo@axonomy.com",
+        "confidence": "high",
+        "source_url": "https://axonomy.com",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": ""
+      }
+    ],
+    "role_emails": [
+      "info@axonomy.com",
+      "ninfo@axonomy.com"
+    ],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://axonomy.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Where we are testing and building the next generation of financial technology",
+    "source_urls": [
+      "https://axonomy.com"
+    ],
+    "reason": "no_named_contacts",
+    "pages_fetched": 28,
+    "keenable_credits_used": 0,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "getroadboost.com",
+    "company_name": "ROADBOOST",
+    "website": "https://getroadboost.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://getroadboost.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Discover RoadBoost, the ultimate solution for drivers who want more from every journey. Upgrade your road experience with RoadBoost today.",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 29,
+    "keenable_credits_used": 2,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "melovegolf.com",
+    "company_name": "ME LOVE GOLF",
+    "website": "https://melovegolf.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://melovegolf.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://melovegolf.com/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://melovegolf.com/support",
+        "page_type": "support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://melovegolf.com/about",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://melovegolf.com/team",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://melovegolf.com/contact-us",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://melovegolf.com/contactus",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://melovegolf.com/about-us",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://melovegolf.com/our-team",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://melovegolf.com/meet-the-team",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://melovegolf.com/leadership",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://melovegolf.com/founders",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://melovegolf.com/people",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://melovegolf.com/staff",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://melovegolf.com/press",
+        "page_type": "press",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://melovegolf.com/media",
+        "page_type": "press",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://melovegolf.com/help",
+        "page_type": "support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://melovegolf.com/company",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://melovegolf.com/who-we-are",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://melovegolf.com/our-story",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://melovegolf.com/our-mission",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://melovegolf.com/get-in-touch",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://melovegolf.com/reach-us",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://melovegolf.com/enquiries",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://melovegolf.com/impressum",
+        "page_type": "press",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://melovegolf.com/pages/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://melovegolf.com/pages/contact-us",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://melovegolf.com/support/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Me Love Golf is coming soon. Enter the password to get in.",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 30,
+    "keenable_credits_used": 3,
+    "keenable_pages_checked": 1
+  },
+  {
+    "company_domain": "novalux.com",
+    "company_name": "NOVA LUX",
+    "website": "https://novalux.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [
+      {
+        "address": "export@novalux.it",
+        "confidence": "highest",
+        "source_url": "https://novalux.com/contact",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "Servizio assistenza tecnica: +39 051 860558 info@novalux.it export@novalux.it Orari Uffici: Lun-Ven 8:00 - 12:30 13:30 - 17:00 Segui"
+      },
+      {
+        "address": "info@novalux.it",
+        "confidence": "highest",
+        "source_url": "https://novalux.com/contact",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "39 051 6647859 Servizio assistenza tecnica: +39 051 860558 info@novalux.it export@novalux.it Orari Uffici: Lun-Ven 8:00 - 12:30 13"
+      },
+      {
+        "address": "info@novaluxlighting.fr",
+        "confidence": "highest",
+        "source_url": "https://novalux.com/pages/contact",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "let 88, rue Henri D\u00e9pagneux F-69400 LIMAS +33 4 69 47 00 00 info@novaluxlighting.fr Novalux Svizzera Ufficio Route du Bey 6 Box 1-4 Z.I. La Jon"
+      }
+    ],
+    "role_emails": [
+      "export@novalux.it",
+      "info@novalux.it",
+      "info@novaluxlighting.fr"
+    ],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://novalux.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://novalux.com/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://novalux.com/support",
+        "page_type": "support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://novalux.com/about",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://novalux.com/team",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://novalux.com/contact-us",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://novalux.com/contactus",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://novalux.com/about-us",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://novalux.com/our-team",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://novalux.com/meet-the-team",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://novalux.com/leadership",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://novalux.com/founders",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://novalux.com/people",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://novalux.com/staff",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://novalux.com/press",
+        "page_type": "press",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://novalux.com/media",
+        "page_type": "press",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://novalux.com/help",
+        "page_type": "support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://novalux.com/company",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://novalux.com/who-we-are",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://novalux.com/our-story",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://novalux.com/our-mission",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://novalux.com/get-in-touch",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://novalux.com/reach-us",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://novalux.com/enquiries",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://novalux.com/impressum",
+        "page_type": "press",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://novalux.com/pages/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://novalux.com/support/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [
+      "https://novalux.com/contact",
+      "https://novalux.com/support",
+      "https://novalux.com/about",
+      "https://novalux.com/team",
+      "https://novalux.com/contact-us",
+      "https://novalux.com/contactus",
+      "https://novalux.com/about-us",
+      "https://novalux.com/our-team",
+      "https://novalux.com/meet-the-team",
+      "https://novalux.com/leadership",
+      "https://novalux.com/founders",
+      "https://novalux.com/people",
+      "https://novalux.com/staff",
+      "https://novalux.com/press",
+      "https://novalux.com/media",
+      "https://novalux.com/help",
+      "https://novalux.com/company",
+      "https://novalux.com/who-we-are",
+      "https://novalux.com/our-story",
+      "https://novalux.com/our-mission",
+      "https://novalux.com/get-in-touch",
+      "https://novalux.com/reach-us",
+      "https://novalux.com/enquiries",
+      "https://novalux.com/impressum",
+      "https://novalux.com/pages/contact",
+      "https://novalux.com/support/contact"
+    ],
+    "reason": "no_named_contacts",
+    "pages_fetched": 28,
+    "keenable_credits_used": 0,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "realitymodulation.com",
+    "company_name": "REALITY MODULATION",
+    "website": "https://realitymodulation.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [
+      {
+        "address": "hello@realitymodulation.com",
+        "confidence": "highest",
+        "source_url": "https://realitymodulation.com/privacy",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "ail removed from our list at any time by contacting us at hello@realitymodulation.com . Contact RealityModulation.com is the category site for Re"
+      }
+    ],
+    "role_emails": [
+      "hello@realitymodulation.com"
+    ],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://realitymodulation.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://realitymodulation.com/#top",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://realitymodulation.com/#definition",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://realitymodulation.com/#realities",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://realitymodulation.com/#follow",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://realitymodulation.com/#ar-vr-rm",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://realitymodulation.com/privacy",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://realitymodulation.com/terms",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "VR replaces reality. AR adds to reality. RM transforms reality. Reality Modulation is a proposed category for the real-time transformation of how a live physical environment is visually experienced \u2014 proposed by Reality Modulation.",
+    "source_urls": [
+      "https://realitymodulation.com/privacy",
+      "https://realitymodulation.com/terms"
+    ],
+    "reason": "no_named_contacts",
+    "pages_fetched": 35,
+    "keenable_credits_used": 0,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "skyhawk4k.com",
+    "company_name": "SKYHAWK 4K",
+    "website": "https://skyhawk4k.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [
+      {
+        "address": "support@skyhawk4k.com",
+        "confidence": "highest",
+        "source_url": "https://skyhawk4k.com",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "ng Returns & Refunds Warranty Contact Us About Get in touch support@skyhawk4k.com 1-888-860-5378 Mon-Fri, 9am-6pm ET \u00a9 2026 SkyHawk 4K. All"
+      }
+    ],
+    "role_emails": [
+      "support@skyhawk4k.com"
+    ],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://skyhawk4k.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://skyhawk4k.com/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://skyhawk4k.com/about",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://skyhawk4k.com/",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://skyhawk4k.com/skyhawk-4k-drone",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://skyhawk4k.com/skyhawk-4k-drone-review",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://skyhawk4k.com/reviews",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://skyhawk4k.com/vs-competitors",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://skyhawk4k.com/faq",
+        "page_type": "support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://skyhawk4k.com/#order",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://skyhawk4k.com/skyhawk-4k-drone-price",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://skyhawk4k.com/is-skyhawk-4k-drone-legit",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://skyhawk4k.com/skyhawk-4k-drone-vs-black-falcon-4k",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://skyhawk4k.com/best-4k-drones-under-100",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://skyhawk4k.com/skyhawk-foldable-gps-drone",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://skyhawk4k.com/skyhawk-4k-drone-manual",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://skyhawk4k.com/skyhawk-4k-drone-battery",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://skyhawk4k.com/where-to-buy-skyhawk-4k-drone",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://skyhawk4k.com/skyhawk-4k-drone-official-website",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://skyhawk4k.com/skyhawk-drone",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://skyhawk4k.com/how-it-works",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://skyhawk4k.com/shipping",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://skyhawk4k.com/returns",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://skyhawk4k.com/warranty",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://skyhawk4k.com/privacy-policy",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://skyhawk4k.com/terms",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Official SkyHawk 4K Drone website. Foldable 4K camera drone with 120\u00b0 wide lens, altitude hold and one-key return. Bundles from \u20ac53.75 each, free US shipping and a 90-day money-back guarantee.",
+    "source_urls": [
+      "https://skyhawk4k.com",
+      "https://skyhawk4k.com/contact",
+      "https://skyhawk4k.com/about",
+      "https://skyhawk4k.com/",
+      "https://skyhawk4k.com/skyhawk-4k-drone",
+      "https://skyhawk4k.com/skyhawk-4k-drone-review",
+      "https://skyhawk4k.com/reviews",
+      "https://skyhawk4k.com/vs-competitors",
+      "https://skyhawk4k.com/faq",
+      "https://skyhawk4k.com/#order",
+      "https://skyhawk4k.com/skyhawk-4k-drone-price",
+      "https://skyhawk4k.com/is-skyhawk-4k-drone-legit",
+      "https://skyhawk4k.com/skyhawk-4k-drone-vs-black-falcon-4k",
+      "https://skyhawk4k.com/best-4k-drones-under-100",
+      "https://skyhawk4k.com/skyhawk-foldable-gps-drone",
+      "https://skyhawk4k.com/skyhawk-4k-drone-manual",
+      "https://skyhawk4k.com/skyhawk-4k-drone-battery",
+      "https://skyhawk4k.com/where-to-buy-skyhawk-4k-drone",
+      "https://skyhawk4k.com/skyhawk-4k-drone-official-website",
+      "https://skyhawk4k.com/skyhawk-drone",
+      "https://skyhawk4k.com/how-it-works",
+      "https://skyhawk4k.com/shipping",
+      "https://skyhawk4k.com/returns",
+      "https://skyhawk4k.com/warranty",
+      "https://skyhawk4k.com/privacy-policy",
+      "https://skyhawk4k.com/terms"
+    ],
+    "reason": "no_named_contacts",
+    "pages_fetched": 51,
+    "keenable_credits_used": 0,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "solutionspetproducts.com",
+    "company_name": "SOLUTIONS PET PRODUCTS",
+    "website": "https://solutionspetproducts.com",
+    "status": "error",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "challenge_page",
+    "pages_fetched": 2
+  },
+  {
+    "company_domain": "teamm8.com",
+    "company_name": "TEAMM8",
+    "website": "https://teamm8.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [
+      {
+        "address": "hello@teamm8.com",
+        "confidence": "high",
+        "source_url": "https://teamm8.com",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "World class support E-mail us anytime at hello@teamm8.com <div class=\"dynamic-checkout__content\""
+      },
+      {
+        "address": "info@teamm8.com",
+        "confidence": "high",
+        "source_url": "https://teamm8.com/help",
+        "source_type": "archived",
+        "snapshot_date": "2016-07-25",
+        "context_snippet": "query isn\u2019t addressed here, you can contact us directly at info@teamm8.com SHIPPING INFORMATION All Australian and interna"
+      }
+    ],
+    "role_emails": [
+      "hello@teamm8.com",
+      "info@teamm8.com"
+    ],
+    "email_candidates": [
+      {
+        "address": "b.mcdowell@teamm8.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Bradley McDowell",
+        "person_title": null,
+        "source_url": "https://teamm8.com/products/bolt-3-short-gunmetal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "bradley.mcdowell@teamm8.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Bradley McDowell",
+        "person_title": null,
+        "source_url": "https://teamm8.com/products/bolt-3-short-gunmetal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "bradley@teamm8.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Bradley McDowell",
+        "person_title": null,
+        "source_url": "https://teamm8.com/products/bolt-3-short-gunmetal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "bradley_mcdowell@teamm8.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Bradley McDowell",
+        "person_title": null,
+        "source_url": "https://teamm8.com/products/bolt-3-short-gunmetal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "bradleym@teamm8.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Bradley McDowell",
+        "person_title": null,
+        "source_url": "https://teamm8.com/products/bolt-3-short-gunmetal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "britten@teamm8.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Tony Britten",
+        "person_title": null,
+        "source_url": "https://teamm8.com/products/bolt-3-short-gunmetal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "c.michal@teamm8.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Creative Director Michal",
+        "person_title": "Founder",
+        "source_url": "https://teamm8.com/about",
+        "source_type": "archived",
+        "snapshot_date": "2016-06-04"
+      },
+      {
+        "address": "cameron@teamm8.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Mr Michael Cameron",
+        "person_title": null,
+        "source_url": "https://teamm8.com/products/bolt-3-short-gunmetal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "creative.michal@teamm8.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Creative Director Michal",
+        "person_title": "Founder",
+        "source_url": "https://teamm8.com/about",
+        "source_type": "archived",
+        "snapshot_date": "2016-06-04"
+      },
+      {
+        "address": "creative@teamm8.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Creative Director Michal",
+        "person_title": "Founder",
+        "source_url": "https://teamm8.com/about",
+        "source_type": "archived",
+        "snapshot_date": "2016-06-04"
+      },
+      {
+        "address": "creative_michal@teamm8.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Creative Director Michal",
+        "person_title": "Founder",
+        "source_url": "https://teamm8.com/about",
+        "source_type": "archived",
+        "snapshot_date": "2016-06-04"
+      },
+      {
+        "address": "creativem@teamm8.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Creative Director Michal",
+        "person_title": "Founder",
+        "source_url": "https://teamm8.com/about",
+        "source_type": "archived",
+        "snapshot_date": "2016-06-04"
+      },
+      {
+        "address": "f.filly@teamm8.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Fr\u00e9d\u00e9ric Filly",
+        "person_title": null,
+        "source_url": "https://teamm8.com/products/bolt-3-short-gunmetal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "filly@teamm8.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Fr\u00e9d\u00e9ric Filly",
+        "person_title": null,
+        "source_url": "https://teamm8.com/products/bolt-3-short-gunmetal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "frdric.filly@teamm8.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Fr\u00e9d\u00e9ric Filly",
+        "person_title": null,
+        "source_url": "https://teamm8.com/products/bolt-3-short-gunmetal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "frdric@teamm8.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Fr\u00e9d\u00e9ric Filly",
+        "person_title": null,
+        "source_url": "https://teamm8.com/products/bolt-3-short-gunmetal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "frdric_filly@teamm8.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Fr\u00e9d\u00e9ric Filly",
+        "person_title": null,
+        "source_url": "https://teamm8.com/products/bolt-3-short-gunmetal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "frdricf@teamm8.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Fr\u00e9d\u00e9ric Filly",
+        "person_title": null,
+        "source_url": "https://teamm8.com/products/bolt-3-short-gunmetal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "m.cameron@teamm8.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Mr Michael Cameron",
+        "person_title": null,
+        "source_url": "https://teamm8.com/products/bolt-3-short-gunmetal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "m.nicolas@teamm8.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Michal Nicolas",
+        "person_title": "Founder",
+        "source_url": "https://teamm8.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "mcdowell@teamm8.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Bradley McDowell",
+        "person_title": null,
+        "source_url": "https://teamm8.com/products/bolt-3-short-gunmetal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "michal.nicolas@teamm8.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Michal Nicolas",
+        "person_title": "Founder",
+        "source_url": "https://teamm8.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "michal@teamm8.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Michal Nicolas",
+        "person_title": "Founder",
+        "source_url": "https://teamm8.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "michal_nicolas@teamm8.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Michal Nicolas",
+        "person_title": "Founder",
+        "source_url": "https://teamm8.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "michaln@teamm8.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Michal Nicolas",
+        "person_title": "Founder",
+        "source_url": "https://teamm8.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "mr.cameron@teamm8.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Mr Michael Cameron",
+        "person_title": null,
+        "source_url": "https://teamm8.com/products/bolt-3-short-gunmetal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "mr@teamm8.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Mr Michael Cameron",
+        "person_title": null,
+        "source_url": "https://teamm8.com/products/bolt-3-short-gunmetal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "mr_cameron@teamm8.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Mr Michael Cameron",
+        "person_title": null,
+        "source_url": "https://teamm8.com/products/bolt-3-short-gunmetal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "mrc@teamm8.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Mr Michael Cameron",
+        "person_title": null,
+        "source_url": "https://teamm8.com/products/bolt-3-short-gunmetal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "nicolas@teamm8.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Michal Nicolas",
+        "person_title": "Founder",
+        "source_url": "https://teamm8.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "t.britten@teamm8.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Tony Britten",
+        "person_title": null,
+        "source_url": "https://teamm8.com/products/bolt-3-short-gunmetal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "tony.britten@teamm8.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Tony Britten",
+        "person_title": null,
+        "source_url": "https://teamm8.com/products/bolt-3-short-gunmetal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "tony@teamm8.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Tony Britten",
+        "person_title": null,
+        "source_url": "https://teamm8.com/products/bolt-3-short-gunmetal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "tony_britten@teamm8.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Tony Britten",
+        "person_title": null,
+        "source_url": "https://teamm8.com/products/bolt-3-short-gunmetal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "tonyb@teamm8.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Tony Britten",
+        "person_title": null,
+        "source_url": "https://teamm8.com/products/bolt-3-short-gunmetal",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_pages": [
+      {
+        "url": "https://teamm8.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://teamm8.com/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://teamm8.com/about",
+        "page_type": "about",
+        "source_type": "archived",
+        "snapshot_date": "2016-06-04"
+      },
+      {
+        "url": "https://teamm8.com/contact-us",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://teamm8.com/help",
+        "page_type": "support",
+        "source_type": "archived",
+        "snapshot_date": "2016-07-25"
+      },
+      {
+        "url": "https://teamm8.com/pages/contact-us",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://teamm8.com/pages/rewards",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://teamm8.com/collections/sale",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://teamm8.com/collections/best-sellers-1",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://teamm8.com/collections/new-arrivals",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://teamm8.com/collections/sheer-mesh",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://teamm8.com/collections/cheeky-cuts",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://teamm8.com/collections/after-hours-edit",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://teamm8.com/collections",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://teamm8.com/collections/gift-guide",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://teamm8.com/collections/mens-underwear",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://teamm8.com/collections/mens-underwear-briefs",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://teamm8.com/collections/thongs",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://teamm8.com/collections/mens-jock-straps",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://teamm8.com/collections/trunks",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://teamm8.com/collections/leotards",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://teamm8.com/collections/apparel",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://teamm8.com/collections/apparel-tops",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://teamm8.com/collections/apparel-bottoms",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://teamm8.com/collections/gym-shorts",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://teamm8.com/collections/gym-tanks",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://teamm8.com/collections/teamm8-play-harnesses",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://teamm8.com/collections/mens-accessories",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://teamm8.com/collections/mens-swimwear",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://teamm8.com/collections/mens-swim-briefs",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://teamm8.com/collections/mens-swim-shorts",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://teamm8.com/collections/swim-thongs",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://teamm8.com/collections/beach-towels",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://teamm8.com/collections/full-price-underwear",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://teamm8.com/collections/activewear-bundles",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://teamm8.com/collections/swimwear-bundles",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://teamm8.com/pages/about-us",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://teamm8.com/pages/sustainability",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://teamm8.com/pages/collaborators",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://teamm8.com/pages/reviews",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://teamm8.com/blogs/guides",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://teamm8.com/",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://teamm8.com/search",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://teamm8.com/account",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://teamm8.com/cart",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://teamm8.com/collections/best-sellers-1-backup-20jan2026-092416",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://teamm8.com/collections/s-s-c-league",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://teamm8.com/products/bolt-3-short-gunmetal",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://teamm8.com/products/bolt-3-short-black",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://teamm8.com/products/bolt-3-short-army",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [
+      {
+        "page_url": "https://teamm8.com/contact",
+        "action": "/contact#contact-us-page",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": true
+      },
+      {
+        "page_url": "https://teamm8.com/contact-us",
+        "action": "/contact#contact-us-page",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": true
+      },
+      {
+        "page_url": "https://teamm8.com/pages/contact-us",
+        "action": "/contact#contact-us-page",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": true
+      },
+      {
+        "page_url": "https://teamm8.com/pages/about-us",
+        "action": "/contact#contact-us-page",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": true
+      },
+      {
+        "page_url": "https://teamm8.com/pages/sustainability",
+        "action": "/contact#contact-us-page",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": true
+      }
+    ],
+    "company_summary": "Discover TEAMM8\u2019s premium men\u2019s underwear, swimwear, and activewear \u2014 designed for style, movement, and sex appeal. Crafted for comfort, made to perform, and built to last. Whether poolside or on the street, we\u2019ve got the gear that lets every M8 stand proud.",
+    "source_urls": [
+      "https://teamm8.com",
+      "https://teamm8.com/help",
+      "https://teamm8.com/pages/about-us",
+      "https://teamm8.com/pages/sustainability",
+      "https://teamm8.com/"
+    ],
+    "reason": "no_named_contacts",
+    "pages_fetched": 72,
+    "keenable_credits_used": 0,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "vidshout.com",
+    "company_name": "VIDSHOUT",
+    "website": "https://vidshout.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [
+      {
+        "address": "contact@vidshout.com",
+        "confidence": "high",
+        "source_url": "https://vidshout.com/terms",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": ""
+      }
+    ],
+    "role_emails": [
+      "contact@vidshout.com"
+    ],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://vidshout.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://vidshout.com/help",
+        "page_type": "support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://vidshout.com/?c=People%20%26%20Blogs",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://vidshout.com/",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://vidshout.com/login",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://vidshout.com/shouts",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://vidshout.com/news",
+        "page_type": "press",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://vidshout.com/services",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://vidshout.com/live",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://vidshout.com/games",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://vidshout.com/meet",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://vidshout.com/subscriptions",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://vidshout.com/feed/you",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://vidshout.com/download",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://vidshout.com/terms",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://vidshout.com/privacy",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://vidshout.com/guidelines",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://vidshout.com/creator-terms",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://vidshout.com/enforcement",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://vidshout.com/privacy/choices",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://vidshout.com/copyright",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://vidshout.com/legal/report",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://vidshout.com/lite/switch?to=lite&next=/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://vidshout.com/?c=recent",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://vidshout.com/watch/Mv6yJYvfo3I",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://vidshout.com/c/abctv",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://vidshout.com/watch/z8CBq4XjCuk",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://vidshout.com/watch/qpBtjUi3-WM",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://vidshout.com/watch/INN0oDDPV4g",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://vidshout.com/watch/W_NKTws7Rm0",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://vidshout.com/watch/cVenz-0co0Q",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://vidshout.com/watch/aEs2IAPfyM8",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://vidshout.com/c/betekina",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [
+      {
+        "page_url": "https://vidshout.com/privacy",
+        "action": "",
+        "method": "GET",
+        "fields": [
+          "email",
+          "message"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://vidshout.com/copyright",
+        "action": "",
+        "method": "GET",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://vidshout.com/legal/report",
+        "action": "",
+        "method": "GET",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      }
+    ],
+    "company_summary": "Watch videos, go live, meet and shop: all in one place!",
+    "source_urls": [
+      "https://vidshout.com/terms"
+    ],
+    "reason": "no_named_contacts",
+    "pages_fetched": 60,
+    "keenable_credits_used": 0,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "ziggysixx.com",
+    "company_name": "ZIGGY SIXX",
+    "website": "https://ziggysixx.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://ziggysixx.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://ziggysixx.com/home",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [
+      {
+        "page_url": "https://ziggysixx.com",
+        "action": "/home/mailing_list_features/565475/join",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message"
+        ],
+        "captcha_protected": true
+      }
+    ],
+    "company_summary": "Official site of Ziggy Sixx, recording artist, pop-rock artist, singer-songwriter, Ableton music producer from Los Angeles, California. New music. Music Video. New EP.",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 30,
+    "keenable_credits_used": 4,
+    "keenable_pages_checked": 1
+  }
+]
