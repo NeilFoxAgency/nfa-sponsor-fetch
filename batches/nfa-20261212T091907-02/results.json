@@ -1,0 +1,3049 @@
+[
+  {
+    "company_domain": "computerrepairmate.com.au",
+    "company_name": "Computer Repairs Geelong",
+    "website": "https://computerrepairmate.com.au/",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [
+      {
+        "address": "admin@computerrepairmate.com.au",
+        "confidence": "high",
+        "source_url": "https://computerrepairmate.com.au/",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": ""
+      },
+      {
+        "address": "admin@computerrepairmate.com.au?subject=service%20inquiry&amp;body=hi%20there,%20i%27d%20like%20to%20learn%20more%20about%20your%20services.",
+        "confidence": "medium",
+        "source_url": "https://computerrepairmate.com.au/",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": ""
+      },
+      {
+        "address": "admin@computerrepairmate.com.au?subject=service%20inquiry&body=hi%20there,%20i%27d%20like%20to%20learn%20more%20about%20your%20services.",
+        "confidence": "medium",
+        "source_url": "https://computerrepairmate.com.au/",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": ""
+      }
+    ],
+    "role_emails": [
+      "admin@computerrepairmate.com.au",
+      "admin@computerrepairmate.com.au?subject=service%20inquiry&amp;body=hi%20there,%20i%27d%20like%20to%20learn%20more%20about%20your%20services.",
+      "admin@computerrepairmate.com.au?subject=service%20inquiry&body=hi%20there,%20i%27d%20like%20to%20learn%20more%20about%20your%20services."
+    ],
+    "email_candidates": [
+      {
+        "address": "apple@computerrepairmate.com.au",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Our Apple",
+        "person_title": "Owner",
+        "source_url": "https://computerrepairmate.com.au/locations/computer-repair-torquay/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "b.primary@computerrepairmate.com.au",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Belmont Primary",
+        "person_title": "Owner",
+        "source_url": "https://computerrepairmate.com.au/locations/computer-repair-belmont/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "b.street@computerrepairmate.com.au",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Bell Street",
+        "person_title": "Owner",
+        "source_url": "https://computerrepairmate.com.au/locations/computer-repair-torquay/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "bell.street@computerrepairmate.com.au",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Bell Street",
+        "person_title": "Owner",
+        "source_url": "https://computerrepairmate.com.au/locations/computer-repair-torquay/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "bell@computerrepairmate.com.au",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Bell Street",
+        "person_title": "Owner",
+        "source_url": "https://computerrepairmate.com.au/locations/computer-repair-torquay/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "bell_street@computerrepairmate.com.au",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Bell Street",
+        "person_title": "Owner",
+        "source_url": "https://computerrepairmate.com.au/locations/computer-repair-torquay/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "bells@computerrepairmate.com.au",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Bell Street",
+        "person_title": "Owner",
+        "source_url": "https://computerrepairmate.com.au/locations/computer-repair-torquay/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "belmont.primary@computerrepairmate.com.au",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Belmont Primary",
+        "person_title": "Owner",
+        "source_url": "https://computerrepairmate.com.au/locations/computer-repair-belmont/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "belmont@computerrepairmate.com.au",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Belmont Primary",
+        "person_title": "Owner",
+        "source_url": "https://computerrepairmate.com.au/locations/computer-repair-belmont/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "belmont_primary@computerrepairmate.com.au",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Belmont Primary",
+        "person_title": "Owner",
+        "source_url": "https://computerrepairmate.com.au/locations/computer-repair-belmont/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "belmontp@computerrepairmate.com.au",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Belmont Primary",
+        "person_title": "Owner",
+        "source_url": "https://computerrepairmate.com.au/locations/computer-repair-belmont/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "e.office@computerrepairmate.com.au",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Easy Home Office",
+        "person_title": "Owner",
+        "source_url": "https://computerrepairmate.com.au/home-office-setup-geelong/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "easy.office@computerrepairmate.com.au",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Easy Home Office",
+        "person_title": "Owner",
+        "source_url": "https://computerrepairmate.com.au/home-office-setup-geelong/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "easy@computerrepairmate.com.au",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Easy Home Office",
+        "person_title": "Owner",
+        "source_url": "https://computerrepairmate.com.au/home-office-setup-geelong/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "easy_office@computerrepairmate.com.au",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Easy Home Office",
+        "person_title": "Owner",
+        "source_url": "https://computerrepairmate.com.au/home-office-setup-geelong/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "easyo@computerrepairmate.com.au",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Easy Home Office",
+        "person_title": "Owner",
+        "source_url": "https://computerrepairmate.com.au/home-office-setup-geelong/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "grove@computerrepairmate.com.au",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Ocean Grove",
+        "person_title": "President",
+        "source_url": "https://computerrepairmate.com.au/locations/computer-repairs-ocean-grove/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "i.torquay@computerrepairmate.com.au",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "In Torquay",
+        "person_title": "Owner",
+        "source_url": "https://computerrepairmate.com.au/laptop-repairs-geelong/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "in.torquay@computerrepairmate.com.au",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "In Torquay",
+        "person_title": "Owner",
+        "source_url": "https://computerrepairmate.com.au/laptop-repairs-geelong/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "in@computerrepairmate.com.au",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "In Torquay",
+        "person_title": "Owner",
+        "source_url": "https://computerrepairmate.com.au/laptop-repairs-geelong/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "in_torquay@computerrepairmate.com.au",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "In Torquay",
+        "person_title": "Owner",
+        "source_url": "https://computerrepairmate.com.au/laptop-repairs-geelong/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "int@computerrepairmate.com.au",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "In Torquay",
+        "person_title": "Owner",
+        "source_url": "https://computerrepairmate.com.au/laptop-repairs-geelong/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "l.technician@computerrepairmate.com.au",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Lead Technician",
+        "person_title": "Founder",
+        "source_url": "https://computerrepairmate.com.au/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "lead.technician@computerrepairmate.com.au",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Lead Technician",
+        "person_title": "Founder",
+        "source_url": "https://computerrepairmate.com.au/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "lead@computerrepairmate.com.au",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Lead Technician",
+        "person_title": "Founder",
+        "source_url": "https://computerrepairmate.com.au/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "lead_technician@computerrepairmate.com.au",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Lead Technician",
+        "person_title": "Founder",
+        "source_url": "https://computerrepairmate.com.au/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "leadt@computerrepairmate.com.au",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Lead Technician",
+        "person_title": "Founder",
+        "source_url": "https://computerrepairmate.com.au/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "o.apple@computerrepairmate.com.au",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Our Apple",
+        "person_title": "Owner",
+        "source_url": "https://computerrepairmate.com.au/locations/computer-repair-torquay/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "o.grove@computerrepairmate.com.au",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Ocean Grove",
+        "person_title": "President",
+        "source_url": "https://computerrepairmate.com.au/locations/computer-repairs-ocean-grove/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "ocean.grove@computerrepairmate.com.au",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Ocean Grove",
+        "person_title": "President",
+        "source_url": "https://computerrepairmate.com.au/locations/computer-repairs-ocean-grove/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "ocean@computerrepairmate.com.au",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Ocean Grove",
+        "person_title": "President",
+        "source_url": "https://computerrepairmate.com.au/locations/computer-repairs-ocean-grove/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "ocean_grove@computerrepairmate.com.au",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Ocean Grove",
+        "person_title": "President",
+        "source_url": "https://computerrepairmate.com.au/locations/computer-repairs-ocean-grove/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "oceang@computerrepairmate.com.au",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Ocean Grove",
+        "person_title": "President",
+        "source_url": "https://computerrepairmate.com.au/locations/computer-repairs-ocean-grove/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "office@computerrepairmate.com.au",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Easy Home Office",
+        "person_title": "Owner",
+        "source_url": "https://computerrepairmate.com.au/home-office-setup-geelong/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "our.apple@computerrepairmate.com.au",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Our Apple",
+        "person_title": "Owner",
+        "source_url": "https://computerrepairmate.com.au/locations/computer-repair-torquay/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "our@computerrepairmate.com.au",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Our Apple",
+        "person_title": "Owner",
+        "source_url": "https://computerrepairmate.com.au/locations/computer-repair-torquay/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "our_apple@computerrepairmate.com.au",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Our Apple",
+        "person_title": "Owner",
+        "source_url": "https://computerrepairmate.com.au/locations/computer-repair-torquay/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "oura@computerrepairmate.com.au",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Our Apple",
+        "person_title": "Owner",
+        "source_url": "https://computerrepairmate.com.au/locations/computer-repair-torquay/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "primary@computerrepairmate.com.au",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Belmont Primary",
+        "person_title": "Owner",
+        "source_url": "https://computerrepairmate.com.au/locations/computer-repair-belmont/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "r.repair@computerrepairmate.com.au",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Recent Belmont Repair",
+        "person_title": "Owner",
+        "source_url": "https://computerrepairmate.com.au/locations/computer-repair-belmont/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "recent.repair@computerrepairmate.com.au",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Recent Belmont Repair",
+        "person_title": "Owner",
+        "source_url": "https://computerrepairmate.com.au/locations/computer-repair-belmont/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "recent@computerrepairmate.com.au",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Recent Belmont Repair",
+        "person_title": "Owner",
+        "source_url": "https://computerrepairmate.com.au/locations/computer-repair-belmont/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "recent_repair@computerrepairmate.com.au",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Recent Belmont Repair",
+        "person_title": "Owner",
+        "source_url": "https://computerrepairmate.com.au/locations/computer-repair-belmont/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "recentr@computerrepairmate.com.au",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Recent Belmont Repair",
+        "person_title": "Owner",
+        "source_url": "https://computerrepairmate.com.au/locations/computer-repair-belmont/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "repair@computerrepairmate.com.au",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Recent Belmont Repair",
+        "person_title": "Owner",
+        "source_url": "https://computerrepairmate.com.au/locations/computer-repair-belmont/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "s.services@computerrepairmate.com.au",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Security Check Services",
+        "person_title": "Owner",
+        "source_url": "https://computerrepairmate.com.au/security-check-geelong/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "security.services@computerrepairmate.com.au",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Security Check Services",
+        "person_title": "Owner",
+        "source_url": "https://computerrepairmate.com.au/security-check-geelong/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "security@computerrepairmate.com.au",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Security Check Services",
+        "person_title": "Owner",
+        "source_url": "https://computerrepairmate.com.au/security-check-geelong/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "security_services@computerrepairmate.com.au",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Security Check Services",
+        "person_title": "Owner",
+        "source_url": "https://computerrepairmate.com.au/security-check-geelong/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "securitys@computerrepairmate.com.au",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Security Check Services",
+        "person_title": "Owner",
+        "source_url": "https://computerrepairmate.com.au/security-check-geelong/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "services@computerrepairmate.com.au",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Security Check Services",
+        "person_title": "Owner",
+        "source_url": "https://computerrepairmate.com.au/security-check-geelong/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "street@computerrepairmate.com.au",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Bell Street",
+        "person_title": "Owner",
+        "source_url": "https://computerrepairmate.com.au/locations/computer-repair-torquay/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "technician@computerrepairmate.com.au",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Lead Technician",
+        "person_title": "Founder",
+        "source_url": "https://computerrepairmate.com.au/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "torquay@computerrepairmate.com.au",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "In Torquay",
+        "person_title": "Owner",
+        "source_url": "https://computerrepairmate.com.au/laptop-repairs-geelong/",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_pages": [
+      {
+        "url": "https://computerrepairmate.com.au/",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://computerrepairmate.com.au/about",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://computerrepairmate.com.au/about-us",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://computerrepairmate.com.au/home-it-support-geelong/",
+        "page_type": "support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://computerrepairmate.com.au/it-support-belmont/",
+        "page_type": "support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://computerrepairmate.com.au/locations/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://computerrepairmate.com.au/locations/computer-repair-barwon-heads/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://computerrepairmate.com.au/locations/computer-repairs-waurn-ponds/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://computerrepairmate.com.au/locations/computer-repair-belmont/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://computerrepairmate.com.au/locations/computer-repair-torquay/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://computerrepairmate.com.au/locations/computer-repairs-ocean-grove/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://computerrepairmate.com.au/locations/computer-repairs-newtown/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://computerrepairmate.com.au/about-us/",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://computerrepairmate.com.au/computer-repair-mate-job-entry-app/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://computerrepairmate.com.au/laptop-repairs-geelong/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://computerrepairmate.com.au/apple-mac-repair-geelong/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://computerrepairmate.com.au/computer-upgrades-geelong/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://computerrepairmate.com.au/computer-setup-geelong/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://computerrepairmate.com.au/home-office-setup-geelong/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://computerrepairmate.com.au/printer-setup-geelong/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://computerrepairmate.com.au/internet-installation-repair-geelong/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://computerrepairmate.com.au/operating-system-and-installation/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://computerrepairmate.com.au/email-setup-geelong/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://computerrepairmate.com.au/pc-password-recovery-geelong/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://computerrepairmate.com.au/virus-removal-geelong/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://computerrepairmate.com.au/security-check-geelong/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://computerrepairmate.com.au/internet-security-geelong/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://computerrepairmate.com.au/data-recovery-geelong/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://computerrepairmate.com.au/data-backup-geelong/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://computerrepairmate.com.au/ipad-tablet-repair-geelong/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://computerrepairmate.com.au/iphone-smartphone-repair-geelong/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://computerrepairmate.com.au/home-networking-geelong/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://computerrepairmate.com.au/wifi-setup-geelong/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://computerrepairmate.com.au/wifi-networking-geelong/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://computerrepairmate.com.au/audio-visual-repair-geelong/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://computerrepairmate.com.au/smart-tv-setup-geelong/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://computerrepairmate.com.au/foxtel-installation-and-repair-geelong/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://computerrepairmate.com.au/web-design-geelong/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://computerrepairmate.com.au/seo-geelong/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://computerrepairmate.com.au/blog/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://computerrepairmate.com.au/book-online-now/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://computerrepairmate.com.au/home-office-setup-geelong/#wrapper",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://computerrepairmate.com.au/case-studies/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [
+      {
+        "page_url": "https://computerrepairmate.com.au/book-online-now/",
+        "action": "",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message"
+        ],
+        "captcha_protected": false
+      }
+    ],
+    "company_summary": "Computer repairs Geelong locals trust: same-day service, no fix no fee. Laptop, PC & Mac help. Free quotes. Call 0468 825 366. Book online today.",
+    "source_urls": [
+      "https://computerrepairmate.com.au/",
+      "https://computerrepairmate.com.au/about",
+      "https://computerrepairmate.com.au/about-us",
+      "https://computerrepairmate.com.au/home-it-support-geelong/",
+      "https://computerrepairmate.com.au/it-support-belmont/",
+      "https://computerrepairmate.com.au/locations/",
+      "https://computerrepairmate.com.au/locations/computer-repair-barwon-heads/",
+      "https://computerrepairmate.com.au/locations/computer-repairs-waurn-ponds/",
+      "https://computerrepairmate.com.au/locations/computer-repair-belmont/",
+      "https://computerrepairmate.com.au/locations/computer-repair-torquay/",
+      "https://computerrepairmate.com.au/locations/computer-repairs-ocean-grove/",
+      "https://computerrepairmate.com.au/locations/computer-repairs-newtown/",
+      "https://computerrepairmate.com.au/about-us/",
+      "https://computerrepairmate.com.au/computer-repair-mate-job-entry-app/",
+      "https://computerrepairmate.com.au/laptop-repairs-geelong/",
+      "https://computerrepairmate.com.au/apple-mac-repair-geelong/",
+      "https://computerrepairmate.com.au/computer-upgrades-geelong/",
+      "https://computerrepairmate.com.au/computer-setup-geelong/",
+      "https://computerrepairmate.com.au/home-office-setup-geelong/",
+      "https://computerrepairmate.com.au/printer-setup-geelong/",
+      "https://computerrepairmate.com.au/internet-installation-repair-geelong/",
+      "https://computerrepairmate.com.au/operating-system-and-installation/",
+      "https://computerrepairmate.com.au/email-setup-geelong/",
+      "https://computerrepairmate.com.au/pc-password-recovery-geelong/",
+      "https://computerrepairmate.com.au/virus-removal-geelong/",
+      "https://computerrepairmate.com.au/security-check-geelong/",
+      "https://computerrepairmate.com.au/internet-security-geelong/",
+      "https://computerrepairmate.com.au/data-recovery-geelong/",
+      "https://computerrepairmate.com.au/data-backup-geelong/",
+      "https://computerrepairmate.com.au/ipad-tablet-repair-geelong/",
+      "https://computerrepairmate.com.au/iphone-smartphone-repair-geelong/",
+      "https://computerrepairmate.com.au/home-networking-geelong/",
+      "https://computerrepairmate.com.au/wifi-setup-geelong/",
+      "https://computerrepairmate.com.au/wifi-networking-geelong/",
+      "https://computerrepairmate.com.au/audio-visual-repair-geelong/",
+      "https://computerrepairmate.com.au/smart-tv-setup-geelong/",
+      "https://computerrepairmate.com.au/foxtel-installation-and-repair-geelong/",
+      "https://computerrepairmate.com.au/web-design-geelong/",
+      "https://computerrepairmate.com.au/seo-geelong/",
+      "https://computerrepairmate.com.au/blog/",
+      "https://computerrepairmate.com.au/book-online-now/",
+      "https://computerrepairmate.com.au/home-office-setup-geelong/#wrapper",
+      "https://computerrepairmate.com.au/case-studies/"
+    ],
+    "reason": "no_named_contacts",
+    "pages_fetched": 81,
+    "keenable_credits_used": 0,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "larus.net",
+    "company_name": "Larus Limited",
+    "website": "https://larus.net/",
+    "status": "found",
+    "contacts": [
+      {
+        "name": "Email the team",
+        "title": null,
+        "email": "lawenforcement@larus.help",
+        "source_url": "https://larus.net/law-enforcement-contact/"
+      }
+    ],
+    "people": [
+      {
+        "name": "Email the team",
+        "title": null,
+        "email": "lawenforcement@larus.help",
+        "source_url": "https://larus.net/law-enforcement-contact/"
+      }
+    ],
+    "emails": [
+      {
+        "address": "abuse@larus.help",
+        "confidence": "highest",
+        "source_url": "https://larus.net/support-center/",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "busive activity involving LARUS-operated address resources. abuse@larus.help Law Enforcement Inquiries Official requests from identifiab"
+      },
+      {
+        "address": "cs@larus.help",
+        "confidence": "highest",
+        "source_url": "https://larus.net/support-center/",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "order, product information and general customer questions. cs@larus.help Technical Support Product configuration, service behaviour"
+      },
+      {
+        "address": "hr@larus.net",
+        "confidence": "highest",
+        "source_url": "https://larus.net/job-opportunity/",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": ""
+      },
+      {
+        "address": "info@larus.net",
+        "confidence": "highest",
+        "source_url": "https://larus.net/contact",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "at you are planning or need, and the best way to reach you. info@larus.net Email LARUS Direct channels General info@larus.net Sales sa"
+      },
+      {
+        "address": "lawenforcement@larus.help",
+        "confidence": "highest",
+        "source_url": "https://larus.net/support-center/",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "ial requests from identifiable law enforcement authorities. lawenforcement@larus.help 0 3 Commercial and IPv4 supply New buying requirements and"
+      },
+      {
+        "address": "lh@larus.net",
+        "confidence": "highest",
+        "source_url": "https://larus.net/about",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "twork infrastructure and internet governance Direct contact LH@LARUS.NET Meet Lu Heng \u2192 IPv4 for your business Continuity IPv4 Lea"
+      },
+      {
+        "address": "noc@larus.help",
+        "confidence": "highest",
+        "source_url": "https://larus.net/support-center/",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": ", reachability, network incidents and outage investigation. noc@larus.help 0 2 Trust and official requests Documented abuse reports an"
+      },
+      {
+        "address": "sales@larus.help",
+        "confidence": "highest",
+        "source_url": "https://larus.net/support-center/",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "ty, commercial options, pricing and new purchase decisions. sales@larus.help IPv4 Sourcing IPv4 portfolios, direct sales and sell-and-le"
+      },
+      {
+        "address": "sales@larus.net",
+        "confidence": "highest",
+        "source_url": "https://larus.net/contact",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "et Email LARUS Direct channels General info@larus.net Sales sales@larus.net Phone +1 715 449 8968 WhatsApp \u2197 Telegram \u2197 WeChat Facebo"
+      },
+      {
+        "address": "sourcing@larus.help",
+        "confidence": "highest",
+        "source_url": "https://larus.net/support-center/",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "rcing IPv4 portfolios, direct sales and sell-and-leaseback. sourcing@larus.help Before you send Three details that get your request moving."
+      },
+      {
+        "address": "support@larus.help",
+        "confidence": "highest",
+        "source_url": "https://larus.net/support-center/",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "iguration, service behaviour and technical troubleshooting. support@larus.help Network Operations Center Routing, reachability, network in"
+      }
+    ],
+    "role_emails": [
+      "abuse@larus.help",
+      "cs@larus.help",
+      "hr@larus.net",
+      "info@larus.net",
+      "lawenforcement@larus.help",
+      "lh@larus.net",
+      "noc@larus.help",
+      "sales@larus.help",
+      "sales@larus.net",
+      "sourcing@larus.help",
+      "support@larus.help"
+    ],
+    "email_candidates": [
+      {
+        "address": "a.larus@larus.net",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "About LARUS",
+        "person_title": "Founder",
+        "source_url": "https://larus.net/heng-lu/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "about.larus@larus.net",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "About LARUS",
+        "person_title": "Founder",
+        "source_url": "https://larus.net/heng-lu/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "about@larus.net",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "About LARUS",
+        "person_title": "Founder",
+        "source_url": "https://larus.net/heng-lu/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "about_larus@larus.net",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "About LARUS",
+        "person_title": "Founder",
+        "source_url": "https://larus.net/heng-lu/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "aboutl@larus.net",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "About LARUS",
+        "person_title": "Founder",
+        "source_url": "https://larus.net/heng-lu/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "gallery@larus.net",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Press Gallery",
+        "person_title": "Founder",
+        "source_url": "https://larus.net/heng-lu/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "heng@larus.net",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Lu Heng",
+        "person_title": "Founder",
+        "source_url": "https://larus.net/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "l.heng@larus.net",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Lu Heng",
+        "person_title": "Founder",
+        "source_url": "https://larus.net/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "larus@larus.net",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Why LARUS",
+        "person_title": "Founder",
+        "source_url": "https://larus.net/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "lu.heng@larus.net",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Lu Heng",
+        "person_title": "Founder",
+        "source_url": "https://larus.net/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "lu@larus.net",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Lu Heng",
+        "person_title": "Founder",
+        "source_url": "https://larus.net/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "lu_heng@larus.net",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Lu Heng",
+        "person_title": "Founder",
+        "source_url": "https://larus.net/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "luh@larus.net",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Lu Heng",
+        "person_title": "Founder",
+        "source_url": "https://larus.net/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "p.gallery@larus.net",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Press Gallery",
+        "person_title": "Founder",
+        "source_url": "https://larus.net/heng-lu/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "press.gallery@larus.net",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Press Gallery",
+        "person_title": "Founder",
+        "source_url": "https://larus.net/heng-lu/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "press@larus.net",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Press Gallery",
+        "person_title": "Founder",
+        "source_url": "https://larus.net/heng-lu/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "press_gallery@larus.net",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Press Gallery",
+        "person_title": "Founder",
+        "source_url": "https://larus.net/heng-lu/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "pressg@larus.net",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Press Gallery",
+        "person_title": "Founder",
+        "source_url": "https://larus.net/heng-lu/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "w.larus@larus.net",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Why LARUS",
+        "person_title": "Founder",
+        "source_url": "https://larus.net/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "why.larus@larus.net",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Why LARUS",
+        "person_title": "Founder",
+        "source_url": "https://larus.net/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "why@larus.net",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Why LARUS",
+        "person_title": "Founder",
+        "source_url": "https://larus.net/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "why_larus@larus.net",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Why LARUS",
+        "person_title": "Founder",
+        "source_url": "https://larus.net/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "whyl@larus.net",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Why LARUS",
+        "person_title": "Founder",
+        "source_url": "https://larus.net/",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_pages": [
+      {
+        "url": "https://larus.net/",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://larus.net/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://larus.net/about",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://larus.net/contact-us",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://larus.net/about-us",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://larus.net/our-team",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://larus.net/about-us/",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://larus.net/news/company/",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://larus.net/press-release/",
+        "page_type": "press",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://larus.net/media-contact/",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://larus.net/contact-us/",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://larus.net/support-center/",
+        "page_type": "support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://larus.net/law-enforcement-contact/",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://larus.net/rir-membership-management-service/",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://larus.net/ip-leasing-continuity-assurance/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://larus.net/network-partner/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://larus.net/solutions/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://larus.net/ipv4-leasing-for-isps/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://larus.net/solutions/hosting-providers/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://larus.net/solutions/data-centres/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://larus.net/ipv4-leasing-for-cloud-providers/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://larus.net/solutions/network-operators/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://larus.net/solutions/telecoms/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://larus.net/one/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://larus.net/sell-ip-addresses/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://larus.net/customers/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://larus.net/heng-lu/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://larus.net/job-opportunity/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://larus.net/ipv4/knowledge-base/index",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://larus.net/blog/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://larus.net/what-is-my-ip/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://larus.net/insights/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://larus.net/global-ipv4-pricing-market-statistics/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://larus.net/partnership-whitepaper/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://larus.net/cloudinnovation-shareholder-judgement/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://larus.net/a-fairer-internet-for-all/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://larus.net/infrastructure-service/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://larus.net/buy-ip-addresses/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://larus.net/ipv6-transition-competitive-edge/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://larus.net/help-domain/",
+        "page_type": "support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://larus.net/minispeaker/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://larus.net/ipv4/login/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://larus.net/cn/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://larus.net/fr/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://larus.net/ar/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://larus.net/es/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://larus.net/tr/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://larus.net/pt-pt/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://larus.net/pt-br/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://larus.net/ru/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [
+      {
+        "page_url": "https://larus.net/",
+        "action": "",
+        "method": "GET",
+        "fields": [
+          "email",
+          "message"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://larus.net/contact",
+        "action": "/api/public/forms/contact/",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://larus.net/contact",
+        "action": "",
+        "method": "GET",
+        "fields": [
+          "email",
+          "message"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://larus.net/about",
+        "action": "",
+        "method": "GET",
+        "fields": [
+          "email",
+          "message"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://larus.net/contact-us",
+        "action": "/api/public/forms/contact/",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://larus.net/contact-us",
+        "action": "",
+        "method": "GET",
+        "fields": [
+          "email",
+          "message"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://larus.net/about-us",
+        "action": "",
+        "method": "GET",
+        "fields": [
+          "email",
+          "message"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://larus.net/our-team",
+        "action": "",
+        "method": "GET",
+        "fields": [
+          "email",
+          "message"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://larus.net/about-us/",
+        "action": "",
+        "method": "GET",
+        "fields": [
+          "email",
+          "message"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://larus.net/news/company/",
+        "action": "",
+        "method": "GET",
+        "fields": [
+          "email",
+          "message"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://larus.net/press-release/",
+        "action": "",
+        "method": "GET",
+        "fields": [
+          "email",
+          "message"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://larus.net/media-contact/",
+        "action": "",
+        "method": "GET",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://larus.net/contact-us/",
+        "action": "/api/public/forms/contact/",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://larus.net/contact-us/",
+        "action": "",
+        "method": "GET",
+        "fields": [
+          "email",
+          "message"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://larus.net/support-center/",
+        "action": "",
+        "method": "GET",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://larus.net/law-enforcement-contact/",
+        "action": "/support-center/submit",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://larus.net/law-enforcement-contact/",
+        "action": "",
+        "method": "GET",
+        "fields": [
+          "email",
+          "message"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://larus.net/rir-membership-management-service/",
+        "action": "/contact/store",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://larus.net/rir-membership-management-service/",
+        "action": "",
+        "method": "GET",
+        "fields": [
+          "email",
+          "message"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://larus.net/ip-leasing-continuity-assurance/",
+        "action": "",
+        "method": "GET",
+        "fields": [
+          "email",
+          "message"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://larus.net/network-partner/",
+        "action": "",
+        "method": "GET",
+        "fields": [
+          "email",
+          "message"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://larus.net/solutions/",
+        "action": "",
+        "method": "GET",
+        "fields": [
+          "email",
+          "message"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://larus.net/ipv4-leasing-for-isps/",
+        "action": "",
+        "method": "GET",
+        "fields": [
+          "email",
+          "message"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://larus.net/solutions/hosting-providers/",
+        "action": "",
+        "method": "GET",
+        "fields": [
+          "email",
+          "message"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://larus.net/solutions/data-centres/",
+        "action": "",
+        "method": "GET",
+        "fields": [
+          "email",
+          "message"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://larus.net/ipv4-leasing-for-cloud-providers/",
+        "action": "",
+        "method": "GET",
+        "fields": [
+          "email",
+          "message"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://larus.net/solutions/network-operators/",
+        "action": "",
+        "method": "GET",
+        "fields": [
+          "email",
+          "message"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://larus.net/solutions/telecoms/",
+        "action": "",
+        "method": "GET",
+        "fields": [
+          "email",
+          "message"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://larus.net/one/",
+        "action": "",
+        "method": "GET",
+        "fields": [
+          "email",
+          "message"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://larus.net/sell-ip-addresses/",
+        "action": "/api/public/forms/contact/",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://larus.net/sell-ip-addresses/",
+        "action": "",
+        "method": "GET",
+        "fields": [
+          "email",
+          "message"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://larus.net/customers/",
+        "action": "",
+        "method": "GET",
+        "fields": [
+          "email",
+          "message"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://larus.net/heng-lu/",
+        "action": "",
+        "method": "GET",
+        "fields": [
+          "email",
+          "message"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://larus.net/job-opportunity/",
+        "action": "",
+        "method": "GET",
+        "fields": [
+          "email",
+          "message"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://larus.net/ipv4/knowledge-base/index",
+        "action": "",
+        "method": "GET",
+        "fields": [
+          "email",
+          "message"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://larus.net/blog/",
+        "action": "",
+        "method": "GET",
+        "fields": [
+          "email",
+          "message"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://larus.net/what-is-my-ip/",
+        "action": "",
+        "method": "GET",
+        "fields": [
+          "email",
+          "message"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://larus.net/insights/",
+        "action": "",
+        "method": "GET",
+        "fields": [
+          "email",
+          "message"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://larus.net/global-ipv4-pricing-market-statistics/",
+        "action": "",
+        "method": "GET",
+        "fields": [
+          "email",
+          "message"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://larus.net/partnership-whitepaper/",
+        "action": "",
+        "method": "GET",
+        "fields": [
+          "email",
+          "message"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://larus.net/cloudinnovation-shareholder-judgement/",
+        "action": "",
+        "method": "GET",
+        "fields": [
+          "email",
+          "message"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://larus.net/a-fairer-internet-for-all/",
+        "action": "",
+        "method": "GET",
+        "fields": [
+          "email",
+          "message"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://larus.net/infrastructure-service/",
+        "action": "",
+        "method": "GET",
+        "fields": [
+          "email",
+          "message"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://larus.net/buy-ip-addresses/",
+        "action": "",
+        "method": "GET",
+        "fields": [
+          "email",
+          "message"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://larus.net/ipv6-transition-competitive-edge/",
+        "action": "/contact/store",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://larus.net/ipv6-transition-competitive-edge/",
+        "action": "",
+        "method": "GET",
+        "fields": [
+          "email",
+          "message"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://larus.net/help-domain/",
+        "action": "/api/public/forms/contact/",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://larus.net/help-domain/",
+        "action": "",
+        "method": "GET",
+        "fields": [
+          "email",
+          "message"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://larus.net/minispeaker/",
+        "action": "",
+        "method": "GET",
+        "fields": [
+          "email",
+          "message"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://larus.net/ipv4/login/",
+        "action": "",
+        "method": "GET",
+        "fields": [
+          "email",
+          "message"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://larus.net/cn/",
+        "action": "",
+        "method": "GET",
+        "fields": [
+          "email",
+          "message"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://larus.net/fr/",
+        "action": "",
+        "method": "GET",
+        "fields": [
+          "email",
+          "message"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://larus.net/ar/",
+        "action": "",
+        "method": "GET",
+        "fields": [
+          "email",
+          "message"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://larus.net/es/",
+        "action": "",
+        "method": "GET",
+        "fields": [
+          "email",
+          "message"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://larus.net/tr/",
+        "action": "",
+        "method": "GET",
+        "fields": [
+          "email",
+          "message"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://larus.net/pt-pt/",
+        "action": "",
+        "method": "GET",
+        "fields": [
+          "email",
+          "message"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://larus.net/pt-br/",
+        "action": "",
+        "method": "GET",
+        "fields": [
+          "email",
+          "message"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://larus.net/ru/",
+        "action": "",
+        "method": "GET",
+        "fields": [
+          "email",
+          "message"
+        ],
+        "captcha_protected": false
+      }
+    ],
+    "company_summary": "Explore IPv4 solutions from LARUS Limited. Buy, sell or lease IPv4 addresses and contact our team to discuss your business needs.",
+    "source_urls": [
+      "https://larus.net/contact",
+      "https://larus.net/about",
+      "https://larus.net/contact-us",
+      "https://larus.net/about-us",
+      "https://larus.net/about-us/",
+      "https://larus.net/media-contact/",
+      "https://larus.net/contact-us/",
+      "https://larus.net/support-center/",
+      "https://larus.net/law-enforcement-contact/",
+      "https://larus.net/rir-membership-management-service/",
+      "https://larus.net/sell-ip-addresses/",
+      "https://larus.net/job-opportunity/",
+      "https://larus.net/ipv6-transition-competitive-edge/",
+      "https://larus.net/help-domain/",
+      "https://larus.net/minispeaker/"
+    ],
+    "reason": null,
+    "pages_fetched": 72,
+    "keenable_credits_used": 0,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "lumirank.ai",
+    "company_name": "Lumirank Ai",
+    "website": "https://lumirank.ai/",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [
+      {
+        "address": "contact@lumirank.ai",
+        "confidence": "highest",
+        "source_url": "https://lumirank.ai/contact",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "roadmap. We read everything that comes in. Email Email contact@lumirank.ai Social X @Lumirankai LinkedIn Lumirank Lumirank ."
+      }
+    ],
+    "role_emails": [
+      "contact@lumirank.ai"
+    ],
+    "email_candidates": [
+      {
+        "address": "chakraborty@lumirank.ai",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Souvic Chakraborty",
+        "person_title": "Founder",
+        "source_url": "https://lumirank.ai/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "e.sarkar@lumirank.ai",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Ethena Sarkar",
+        "person_title": "Head Of Growth",
+        "source_url": "https://lumirank.ai/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "ethena.sarkar@lumirank.ai",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Ethena Sarkar",
+        "person_title": "Head Of Growth",
+        "source_url": "https://lumirank.ai/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "ethena@lumirank.ai",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Ethena Sarkar",
+        "person_title": "Head Of Growth",
+        "source_url": "https://lumirank.ai/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "ethena_sarkar@lumirank.ai",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Ethena Sarkar",
+        "person_title": "Head Of Growth",
+        "source_url": "https://lumirank.ai/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "ethenas@lumirank.ai",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Ethena Sarkar",
+        "person_title": "Head Of Growth",
+        "source_url": "https://lumirank.ai/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "s.chakraborty@lumirank.ai",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Souvic Chakraborty",
+        "person_title": "Founder",
+        "source_url": "https://lumirank.ai/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "sarkar@lumirank.ai",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Ethena Sarkar",
+        "person_title": "Head Of Growth",
+        "source_url": "https://lumirank.ai/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "souvic.chakraborty@lumirank.ai",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Souvic Chakraborty",
+        "person_title": "Founder",
+        "source_url": "https://lumirank.ai/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "souvic@lumirank.ai",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Souvic Chakraborty",
+        "person_title": "Founder",
+        "source_url": "https://lumirank.ai/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "souvic_chakraborty@lumirank.ai",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Souvic Chakraborty",
+        "person_title": "Founder",
+        "source_url": "https://lumirank.ai/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "souvicc@lumirank.ai",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Souvic Chakraborty",
+        "person_title": "Founder",
+        "source_url": "https://lumirank.ai/",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_pages": [
+      {
+        "url": "https://lumirank.ai/",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://lumirank.ai/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://lumirank.ai/about",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://lumirank.ai/about/",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://lumirank.ai/contact/",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://lumirank.ai/#features",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://lumirank.ai/#engines",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://lumirank.ai/#how",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://lumirank.ai/pricing/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://lumirank.ai/blog/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://lumirank.ai/privacy/",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://lumirank.ai/terms/",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Lumirank tracks how ChatGPT, Gemini, Perplexity, Copilot, Google AI Mode and Google AI Overviews name your brand, measuring visibility, prominence and sentiment the same way for you and every rival you track.",
+    "source_urls": [
+      "https://lumirank.ai/contact",
+      "https://lumirank.ai/contact/",
+      "https://lumirank.ai/privacy/",
+      "https://lumirank.ai/terms/"
+    ],
+    "reason": "no_named_contacts",
+    "pages_fetched": 37,
+    "keenable_credits_used": 0,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "rayzia.com",
+    "company_name": "Rayzia",
+    "website": "https://rayzia.com/",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [
+      {
+        "address": "support@rayzia.com",
+        "confidence": "high",
+        "source_url": "https://rayzia.com/account/?next=%2Faccount%2F%23team#team",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": ""
+      },
+      {
+        "address": "tester@rayzia.local",
+        "confidence": "high",
+        "source_url": "https://rayzia.com/account/?next=%2Faccount%2F%23team#team",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": ""
+      }
+    ],
+    "role_emails": [
+      "support@rayzia.com",
+      "tester@rayzia.local"
+    ],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://rayzia.com/",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://rayzia.com/about",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://rayzia.com/help",
+        "page_type": "support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://rayzia.com/diagrams/org-company-chart/",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://rayzia.com/stock/sheets/contacts/",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://rayzia.com/stock/animate/obj-press/",
+        "page_type": "press",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://rayzia.com/account/?next=%2Faccount%2F%23team#team",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://rayzia.com/template/social-media/",
+        "page_type": "press",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://rayzia.com/about/",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://rayzia.com/generate/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://rayzia.com/template/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://rayzia.com/examples/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://rayzia.com/stock/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://rayzia.com/manual/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://rayzia.com/pricing/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://rayzia.com/th/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://rayzia.com/ja/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://rayzia.com/ko/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://rayzia.com/zh/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://rayzia.com/es/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://rayzia.com/pt/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://rayzia.com/account/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://rayzia.com/editor/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://rayzia.com/editor/?files=1",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://rayzia.com/app/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://rayzia.com/ai-generator/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://rayzia.com/design/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://rayzia.com/vector/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://rayzia.com/pixel/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://rayzia.com/online-whiteboard/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://rayzia.com/my-assets/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://rayzia.com/mcp/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://rayzia.com/mcp/live/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://rayzia.com/mcp/cloud/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://rayzia.com/editor/?demo=agent-marks",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://rayzia.com/editor/?mode=design",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://rayzia.com/editor/?mode=vector",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://rayzia.com/editor/?mode=pixel",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://rayzia.com/template/apparel-merch/botanical-cat-lady-tee/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://rayzia.com/template/background/art-deco-diagonal-in-teal-and-charcoal/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://rayzia.com/template/brand-kit/clayfield-earth-palette-brand-board/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://rayzia.com/template/business/amber-bean-co-business-card/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://rayzia.com/template/calendar-planner/bloom-habit-tracker/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://rayzia.com/template/card-invitation/anniversary-floral-scandinavian-card-invitation-1/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://rayzia.com/template/certificate/achievement-playful-minimalist-certificate-1/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://rayzia.com/template/clipart/fair-skies-deco-weather-emblem/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://rayzia.com/template/coloring-page/bloom-slowly-monoline-coloring-page/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://rayzia.com/template/cover-art/album-cover-bold-typographic-botanical-cover-art-1/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://rayzia.com/template/cut-file/bloom-mandala-layered-cut-file/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://rayzia.com/template/digital-web/blog-header-bold-gradient-art-deco-digital-web-1/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Draw with the Pen, type and layers, start from 807 templates, generate logos and icons and plan on a whiteboard, all in your browser.",
+    "source_urls": [
+      "https://rayzia.com/help",
+      "https://rayzia.com/account/?next=%2Faccount%2F%23team#team",
+      "https://rayzia.com/pricing/",
+      "https://rayzia.com/account/"
+    ],
+    "reason": "no_named_contacts",
+    "pages_fetched": 75,
+    "keenable_credits_used": 0,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "vitaslumber.com",
+    "company_name": "DREAMCOVE TECH PTE. LTD.",
+    "website": "https://www.vitaslumber.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "identity_domain_mismatch",
+    "pages_fetched": 1
+  },
+  {
+    "company_domain": "volchron.com",
+    "company_name": "VOLKAN DALICI",
+    "website": "https://volchron.com/",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "identity_domain_mismatch",
+    "pages_fetched": 1
+  },
+  {
+    "company_domain": "yaminlabs.com",
+    "company_name": "ASHER BENJAMIN FARLEY",
+    "website": "https://yaminlabs.com",
+    "status": "error",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "http_402",
+    "pages_fetched": 2
+  },
+  {
+    "company_domain": "yildirim.me",
+    "company_name": "Erman Eren",
+    "website": "https://yildirim.me/",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "identity_domain_mismatch",
+    "pages_fetched": 1
+  },
+  {
+    "company_domain": "zeli-bonaire.com",
+    "company_name": "Ephraim Alberto",
+    "website": "https://zeli-bonaire.com/today",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "identity_domain_mismatch",
+    "pages_fetched": 1
+  },
+  {
+    "company_domain": "zgzdoit.com",
+    "company_name": "\u5149\u5b97 \u5f20",
+    "website": "https://journalprint.zgzdoit.com/support",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "identity_domain_mismatch",
+    "pages_fetched": 1
+  },
+  {
+    "company_domain": "zolulearn.com",
+    "company_name": "Wystan Health Private Limited",
+    "website": "https://consult.zolulearn.com/",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "identity_domain_mismatch",
+    "pages_fetched": 1
+  },
+  {
+    "company_domain": "zumresoft.com",
+    "company_name": "ZUMRE SOFT YAZILIM HIZMETLERI LIMITED SIRKETI",
+    "website": "https://www.zumresoft.com/",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [
+      {
+        "address": "info@zumresoft.com",
+        "confidence": "medium",
+        "source_url": "https://www.zumresoft.com/",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": ""
+      }
+    ],
+    "role_emails": [
+      "info@zumresoft.com"
+    ],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://www.zumresoft.com/",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.zumresoft.com/kurumsal/zumre-soft-hakkinda",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.zumresoft.com/kurumsal/kvkk-aydinlatma-metni",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.zumresoft.com/cozumler/kurumsal-yazilim-ve-ar-ge-hizmetleri",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.zumresoft.com/hizmetler/guvenlik-kamera-sistemleri",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.zumresoft.com/hizmetler/yangin-ihbar-sistemleri",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.zumresoft.com/hizmetler/plaka-tanima-sistemi",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.zumresoft.com/hizmetler/ag-network-sistemleri",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.zumresoft.com/hizmetler/bariyer-gecis-sistemleri",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.zumresoft.com/hizmetler/gecis-kontrol-pdks-sistemleri",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.zumresoft.com/hizmetler/seslendirme-sistemleri",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.zumresoft.com/hizmetler/server-storage-sistemleri",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.zumresoft.com/hizmetler/turnike-gecis-sistemleri",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.zumresoft.com/hizmetler/telefon-santral-sistemleri",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.zumresoft.com/hizmetler/merkezi-uydu-sistemleri",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.zumresoft.com/hizmetler/arac-takip-sistemleri",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.zumresoft.com/hizmetler/hgs-hizli-gecis-sistemleri",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.zumresoft.com/hizmetler/akilli-ev-sistemleri",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.zumresoft.com/projeler/kurumsal-ve-sektorel-yazilim-projeleri",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.zumresoft.com/iletisim/proje-danismanligi-ve-teklif",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://zumresoft.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Z\u00fcmre Soft, Ankara Teknopark merkezli Ar-Ge yakla\u015f\u0131m\u0131yla ERP, \u00fcretim takip, kurumsal web ve dijital d\u00f6n\u00fc\u015f\u00fcm \u00e7\u00f6z\u00fcmleri geli\u015ftirir.",
+    "source_urls": [
+      "https://www.zumresoft.com/",
+      "https://www.zumresoft.com/kurumsal/zumre-soft-hakkinda",
+      "https://www.zumresoft.com/kurumsal/kvkk-aydinlatma-metni",
+      "https://www.zumresoft.com/cozumler/kurumsal-yazilim-ve-ar-ge-hizmetleri",
+      "https://www.zumresoft.com/hizmetler/guvenlik-kamera-sistemleri",
+      "https://www.zumresoft.com/hizmetler/yangin-ihbar-sistemleri",
+      "https://www.zumresoft.com/hizmetler/plaka-tanima-sistemi",
+      "https://www.zumresoft.com/hizmetler/ag-network-sistemleri",
+      "https://www.zumresoft.com/hizmetler/bariyer-gecis-sistemleri",
+      "https://www.zumresoft.com/hizmetler/gecis-kontrol-pdks-sistemleri",
+      "https://www.zumresoft.com/hizmetler/seslendirme-sistemleri",
+      "https://www.zumresoft.com/hizmetler/server-storage-sistemleri",
+      "https://www.zumresoft.com/hizmetler/turnike-gecis-sistemleri",
+      "https://www.zumresoft.com/hizmetler/telefon-santral-sistemleri",
+      "https://www.zumresoft.com/hizmetler/merkezi-uydu-sistemleri",
+      "https://www.zumresoft.com/hizmetler/arac-takip-sistemleri",
+      "https://www.zumresoft.com/hizmetler/hgs-hizli-gecis-sistemleri",
+      "https://www.zumresoft.com/hizmetler/akilli-ev-sistemleri",
+      "https://www.zumresoft.com/projeler/kurumsal-ve-sektorel-yazilim-projeleri",
+      "https://www.zumresoft.com/iletisim/proje-danismanligi-ve-teklif",
+      "https://zumresoft.com"
+    ],
+    "reason": "no_named_contacts",
+    "pages_fetched": 51,
+    "keenable_credits_used": 0,
+    "keenable_pages_checked": 0
+  }
+]
