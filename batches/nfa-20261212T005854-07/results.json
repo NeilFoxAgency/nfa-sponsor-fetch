@@ -1,0 +1,570 @@
+[
+  {
+    "company_domain": "brim-app-rho.vercel.app",
+    "company_name": "Trappist",
+    "website": "https://brim-app-rho.vercel.app",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "identity_domain_mismatch",
+    "pages_fetched": 1
+  },
+  {
+    "company_domain": "comparemylotto.com",
+    "company_name": "You Play We Play Limited",
+    "website": "http://www.comparemylotto.com",
+    "status": "error",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "challenge_page",
+    "pages_fetched": 2
+  },
+  {
+    "company_domain": "cutswitch.com",
+    "company_name": "CUTSWITCH",
+    "website": "https://cutswitch.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [
+      {
+        "address": "support@cutswitch.com",
+        "confidence": "highest",
+        "source_url": "https://cutswitch.com/terms?ui_language=en",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "gree to these Terms. 1. Contact Contact CutSwitch, LLC at support@cutswitch.com or through the support form . 2. Eligibility You must b"
+      }
+    ],
+    "role_emails": [
+      "support@cutswitch.com"
+    ],
+    "email_candidates": [
+      {
+        "address": "c.support@cutswitch.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Contact Support",
+        "person_title": "Owner",
+        "source_url": "https://cutswitch.com/privacy?ui_language=en",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "contact.support@cutswitch.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Contact Support",
+        "person_title": "Owner",
+        "source_url": "https://cutswitch.com/privacy?ui_language=en",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "contact@cutswitch.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Contact Support",
+        "person_title": "Owner",
+        "source_url": "https://cutswitch.com/privacy?ui_language=en",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "contact_support@cutswitch.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Contact Support",
+        "person_title": "Owner",
+        "source_url": "https://cutswitch.com/privacy?ui_language=en",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "contacts@cutswitch.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Contact Support",
+        "person_title": "Owner",
+        "source_url": "https://cutswitch.com/privacy?ui_language=en",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "support@cutswitch.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Contact Support",
+        "person_title": "Owner",
+        "source_url": "https://cutswitch.com/privacy?ui_language=en",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_pages": [
+      {
+        "url": "https://cutswitch.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://cutswitch.com/support",
+        "page_type": "support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://cutswitch.com/press",
+        "page_type": "press",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://cutswitch.com/en/support",
+        "page_type": "support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://cutswitch.com/en/support#language-coverage",
+        "page_type": "support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://cutswitch.com/en/press",
+        "page_type": "press",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://cutswitch.com/en",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://cutswitch.com/en/pricing",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://cutswitch.com/start?source=header&ui_language=en",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://cutswitch.com/start?source=hero&ui_language=en",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://cutswitch.com/en/tutorial#build-48-reels",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://cutswitch.com/multicam-interview-editor",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://cutswitch.com/en/demo",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://cutswitch.com/terms?ui_language=en",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://cutswitch.com/refunds?ui_language=en",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://cutswitch.com/en/download",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://cutswitch.com/en/affiliates",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://cutswitch.com/account?ui_language=en",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://cutswitch.com/privacy?ui_language=en",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://cutswitch.com/cookies?ui_language=en",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://cutswitch.com/security?ui_language=en",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://cutswitch.com/affiliate-terms?ui_language=en",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [
+      {
+        "page_url": "https://cutswitch.com/support",
+        "action": "",
+        "method": "GET",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://cutswitch.com/en/support",
+        "action": "",
+        "method": "GET",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://cutswitch.com/en/support#language-coverage",
+        "action": "",
+        "method": "GET",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      }
+    ],
+    "company_summary": "Automatically switch cameras for podcasts, interviews, panels, and roundtables on Mac. Export to Adobe Premiere Pro, CapCut, or Final Cut Pro, or save an MP4.",
+    "source_urls": [
+      "https://cutswitch.com/terms?ui_language=en",
+      "https://cutswitch.com/refunds?ui_language=en",
+      "https://cutswitch.com/privacy?ui_language=en"
+    ],
+    "reason": "no_named_contacts",
+    "pages_fetched": 48,
+    "keenable_credits_used": 0,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "ekproapps.com",
+    "company_name": "Thi Hoang",
+    "website": "http://www.ekproapps.com/CrVid",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "identity_domain_mismatch",
+    "pages_fetched": 1
+  },
+  {
+    "company_domain": "getnibblr.com",
+    "company_name": "NIBBLR",
+    "website": "https://getnibblr.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://getnibblr.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://getnibblr.com/support",
+        "page_type": "support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://getnibblr.com/",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://getnibblr.com/recipes",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://getnibblr.com/register",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://getnibblr.com/privacy",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://getnibblr.com/terms",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://getnibblr.com/delete-account",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://getnibblr.com/login",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "AI-powered recipe management \u2014 import, organize, and cook with confidence.",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 36,
+    "keenable_credits_used": 2,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "ifretless.com",
+    "company_name": "Blue Mangoo Consulting Company Limited",
+    "website": "http://ifretless.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "identity_domain_mismatch",
+    "pages_fetched": 1
+  },
+  {
+    "company_domain": "knownground.app",
+    "company_name": "Oliver Kawwass",
+    "website": "https://knownground.app/",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "identity_domain_mismatch",
+    "pages_fetched": 1
+  },
+  {
+    "company_domain": "lastshipstudios.com",
+    "company_name": "Marcus Romanelli Medrado",
+    "website": "http://lastshipstudios.com/?page=main#products",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "identity_domain_mismatch",
+    "pages_fetched": 1
+  },
+  {
+    "company_domain": "mattalansmith3-blip.github.io",
+    "company_name": "matthew smith",
+    "website": "https://mattalansmith3-blip.github.io/cushion-kings/",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 29,
+    "keenable_credits_used": 3,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "planetmatty.com",
+    "company_name": "PLANET MATTY",
+    "website": "https://planetmatty.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://planetmatty.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 29,
+    "keenable_credits_used": 3,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "sausheong.github.io",
+    "company_name": "Sau Sheong Chang",
+    "website": "https://sausheong.github.io/valix-website/",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://sausheong.github.io/valix-website/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://sausheong.github.io/valix-website/support",
+        "page_type": "support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://sausheong.github.io/valix-website/support.html",
+        "page_type": "support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://sausheong.github.io/valix-website/support.html#faq",
+        "page_type": "support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://sausheong.github.io/valix-website/support.html#contact",
+        "page_type": "support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://sausheong.github.io/valix-website/support.html#privacy",
+        "page_type": "support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://sausheong.github.io/valix-website/support.html#terms",
+        "page_type": "support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://sausheong.github.io/valix-website/support.html#disclaimer",
+        "page_type": "support",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Valix uses advanced computer vision to estimate heart rate and blood pressure using just your phone's camera. No sensors, no wearables required.",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 35,
+    "keenable_credits_used": 6,
+    "keenable_pages_checked": 3
+  },
+  {
+    "company_domain": "siqa.com",
+    "company_name": "SIQA",
+    "website": "https://siqa.com",
+    "status": "error",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "robots_disallowed",
+    "pages_fetched": 0
+  }
+]
