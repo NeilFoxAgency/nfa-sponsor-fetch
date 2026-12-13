@@ -1,0 +1,2799 @@
+[
+  {
+    "company_domain": "believe.com",
+    "company_name": "BELIEVE",
+    "website": "https://believe.com",
+    "status": "error",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "challenge_page",
+    "pages_fetched": 2
+  },
+  {
+    "company_domain": "bison.com",
+    "company_name": "BISON",
+    "website": "https://bison.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://bison.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://bison.com/site/en/index.php",
+        "page_type": "other",
+        "source_type": "archived",
+        "snapshot_date": "2024-07-31"
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Bison Bank launches its MiCA-compliant stablecoin for institutional cross-border payments",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 30,
+    "keenable_credits_used": 2,
+    "keenable_pages_checked": 3
+  },
+  {
+    "company_domain": "char.com",
+    "company_name": "CHAR\u014c",
+    "website": "https://char.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [
+      {
+        "address": "legal@char.com",
+        "confidence": "highest",
+        "source_url": "https://char.com/support",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "Legal. For questions about the Terms of Service , email legal@char.com . Blog Changelog Handbook Terms Privacy Support Fastrepl"
+      },
+      {
+        "address": "privacy@char.com",
+        "confidence": "highest",
+        "source_url": "https://char.com/support",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "account, see Section 12 of the Privacy Policy , or email privacy@char.com . Your account's security. If someone used your account"
+      },
+      {
+        "address": "security@char.com",
+        "confidence": "highest",
+        "source_url": "https://char.com/support",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "f someone used your account without your permission, email security@char.com . Legal. For questions about the Terms of Service , ema"
+      }
+    ],
+    "role_emails": [
+      "legal@char.com",
+      "privacy@char.com",
+      "security@char.com"
+    ],
+    "email_candidates": [
+      {
+        "address": "cloud@char.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Google Cloud",
+        "person_title": "Owner",
+        "source_url": "https://char.com/privacy",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "g.cloud@char.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Google Cloud",
+        "person_title": "Owner",
+        "source_url": "https://char.com/privacy",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "google.cloud@char.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Google Cloud",
+        "person_title": "Owner",
+        "source_url": "https://char.com/privacy",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "google@char.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Google Cloud",
+        "person_title": "Owner",
+        "source_url": "https://char.com/privacy",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "google_cloud@char.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Google Cloud",
+        "person_title": "Owner",
+        "source_url": "https://char.com/privacy",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "googlec@char.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Google Cloud",
+        "person_title": "Owner",
+        "source_url": "https://char.com/privacy",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_pages": [
+      {
+        "url": "https://char.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://char.com/support",
+        "page_type": "support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://char.com/",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://char.com/product/dictation",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://char.com/product/meeting-notes",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://char.com/product/palette",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://char.com/product/clipboard",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://char.com/product/bookmark-manager",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://char.com/manifesto",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://char.com/blog",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://char.com/changelog",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://char.com/terms",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://char.com/privacy",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Char is the AI notepad that gets things done. It brings context from meetings, messages, calendars, files, and tools into one place, then helps turn it into action.",
+    "source_urls": [
+      "https://char.com/support",
+      "https://char.com/terms",
+      "https://char.com/privacy"
+    ],
+    "reason": "no_named_contacts",
+    "pages_fetched": 40,
+    "keenable_credits_used": 0,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "etzot.com",
+    "company_name": "ETZOT",
+    "website": "https://etzot.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://etzot.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Etzot \u2014 \u05e1\u05d3\u05e0\u05ea \u05d0\u05d5\u05de\u05df \u05ea\u05dc\u05ea\u05be\u05de\u05de\u05d3\u05d9\u05ea \u05dc\u05e9\u05dc\u05d8\u05d9 \u05db\u05e0\u05d9\u05e1\u05d4 \u05de\u05e2\u05e5 \u05de\u05dc\u05d0, \u05de\u05d6\u05d5\u05d6\u05d5\u05ea \u05d5\u05d1\u05e8\u05db\u05ea \u05d4\u05d1\u05d9\u05ea \u05d1\u05d7\u05e8\u05d9\u05d8\u05d4 \u05de\u05d3\u05d5\u05d9\u05e7\u05ea.",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 29,
+    "keenable_credits_used": 2,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "getanimatch.com",
+    "company_name": "ANIMATCH",
+    "website": "https://getanimatch.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://getanimatch.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://getanimatch.com/",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://getanimatch.com/quiz",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://getanimatch.com/archetypes",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://getanimatch.com/#join",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://getanimatch.com/archetypes/kuudere-strategist",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://getanimatch.com/archetypes/genki-protagonist",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://getanimatch.com/archetypes/deredere-caretaker",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://getanimatch.com/archetypes/tsundere-romantic",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://getanimatch.com/archetypes/dandere-pilot",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://getanimatch.com/archetypes/genki-adventurer",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://getanimatch.com/privacy",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://getanimatch.com/terms",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "AniMatch is a dating app for anime fans that matches people on taste, not just photos. Take the Isekai quiz, find your archetype and join the closed beta.",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 41,
+    "keenable_credits_used": 2,
+    "keenable_pages_checked": 3
+  },
+  {
+    "company_domain": "getcalico.com",
+    "company_name": "CALICO",
+    "website": "https://getcalico.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [
+      {
+        "address": "contact@getcalico.com",
+        "confidence": "high",
+        "source_url": "https://getcalico.com/press",
+        "source_type": "archived",
+        "snapshot_date": "2026-08-10",
+        "context_snippet": "Us Brand Assets Brand Assets Brand Assets Press Press Press contact@getcalico.com contact@getcalico.com News News News getcalico.com/blog Soc"
+      },
+      {
+        "address": "support@getcalico.com",
+        "confidence": "high",
+        "source_url": "https://getcalico.com/press",
+        "source_type": "archived",
+        "snapshot_date": "2026-08-10",
+        "context_snippet": ""
+      }
+    ],
+    "role_emails": [
+      "contact@getcalico.com",
+      "support@getcalico.com"
+    ],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://getcalico.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://getcalico.com/contact-us",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://getcalico.com/press",
+        "page_type": "press",
+        "source_type": "archived",
+        "snapshot_date": "2026-08-10"
+      },
+      {
+        "url": "https://www.getcalico.com/contact-us?hsLang=en",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.getcalico.com/platform?hsLang=en",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.getcalico.com/mission?hsLang=en",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.getcalico.com/faqs?hsLang=en",
+        "page_type": "support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.getcalico.com/financial-planning?hsLang=en",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.getcalico.com/tou?hsLang=en",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.getcalico.com/privacy-policy?hsLang=en",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.getcalico.com/bookademo?hsLang=en",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Connect your enterprise to major crypto exchanges, blockchains, wallets, and DeFi positions. For compliance, financial planning, lending, and more.",
+    "source_urls": [
+      "https://getcalico.com/press",
+      "https://www.getcalico.com/faqs?hsLang=en"
+    ],
+    "reason": "no_named_contacts",
+    "pages_fetched": 36,
+    "keenable_credits_used": 0,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "keyadvisortools.com",
+    "company_name": "KEY ADVISOR TOOLS",
+    "website": "https://keyadvisortools.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [
+      {
+        "address": "support@keyadvisortools.com",
+        "confidence": "high",
+        "source_url": "https://keyadvisortools.com/subscribe/",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "Key Advisor Tools. Join our mailing list Send an email to: support@keyadvisortools.com Subject: Please add me to waiting list Include your first a"
+      }
+    ],
+    "role_emails": [
+      "support@keyadvisortools.com"
+    ],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://keyadvisortools.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://keyadvisortools.com/support",
+        "page_type": "support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://keyadvisortools.com/support/",
+        "page_type": "support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://keyadvisortools.com/support/?type=suggestion",
+        "page_type": "support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://keyadvisortools.com/practice-development/#social-media-overview",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://keyadvisortools.com/crm-features/#contact-management",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://keyadvisortools.com/social-media-builder/",
+        "page_type": "press",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://keyadvisortools.com/ask-kat/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://keyadvisortools.com/",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://keyadvisortools.com/crm-features/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://keyadvisortools.com/meeting-intelligence-overview/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://keyadvisortools.com/practice-development/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://keyadvisortools.com/training-videos/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://keyadvisortools.com/login/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://keyadvisortools.com/subscribe/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://keyadvisortools.com/ask-kat/#daily-intelligence",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://keyadvisortools.com/#kat-series65-home",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://keyadvisortools.com/#advisor-training-topics",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://keyadvisortools.com/risk-profile-ips-generator/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://keyadvisortools.com/privacy-policy/",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://keyadvisortools.com/beta-subscriber-agreement/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://keyadvisortools.com/practice-development/#client-newsletter-builder",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://keyadvisortools.com/#platform",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://keyadvisortools.com/?kat_shared_tasks_overview=1",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://keyadvisortools.com/create-account/?series65=1",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://keyadvisortools.com/#reports",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://keyadvisortools.com/crm-features/#shared-task-board",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://keyadvisortools.com/#fiduciary-planner",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://keyadvisortools.com/#kat-business-review",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://keyadvisortools.com/#kat-financial-calculators",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://keyadvisortools.com/#advisor-tool-inventory",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://keyadvisortools.com/practice-development/#growth-planner-overview",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://keyadvisortools.com/value-proposition-overcoming-objections/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://keyadvisortools.com/practice-development/#practice-tool-directory",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://keyadvisortools.com/client-newsletter-builder/",
+        "page_type": "press",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://keyadvisortools.com/firm-branding-overview/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://keyadvisortools.com/advisor-training-library/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://keyadvisortools.com/series-65-study-overview/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Explore financial advisor planning tools, firm-branded reports, meeting notes and practice development in the Key Advisor Tools Workstation.",
+    "source_urls": [
+      "https://keyadvisortools.com/subscribe/",
+      "https://keyadvisortools.com/create-account/?series65=1"
+    ],
+    "reason": "no_named_contacts",
+    "pages_fetched": 64,
+    "keenable_credits_used": 0,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "lumenpro.com",
+    "company_name": "LUMENPRO",
+    "website": "https://lumenpro.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [
+      {
+        "address": "service@lumenpro.com",
+        "confidence": "highest",
+        "source_url": "https://lumenpro.com",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "TS NOW CUSTOMER SUPPORT 833-Ask-Lano (833-275-5266) service@lumenpro.com \u00a9 Copyright 2022 LumenPro | Refund Policy | Privacy Po"
+      }
+    ],
+    "role_emails": [
+      "service@lumenpro.com"
+    ],
+    "email_candidates": [
+      {
+        "address": "drops@lumenpro.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Lanosterol Eye Drops",
+        "person_title": "Owner",
+        "source_url": "https://lumenpro.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "l.drops@lumenpro.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Lanosterol Eye Drops",
+        "person_title": "Owner",
+        "source_url": "https://lumenpro.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "lanosterol.drops@lumenpro.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Lanosterol Eye Drops",
+        "person_title": "Owner",
+        "source_url": "https://lumenpro.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "lanosterol@lumenpro.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Lanosterol Eye Drops",
+        "person_title": "Owner",
+        "source_url": "https://lumenpro.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "lanosterol_drops@lumenpro.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Lanosterol Eye Drops",
+        "person_title": "Owner",
+        "source_url": "https://lumenpro.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "lanosterold@lumenpro.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Lanosterol Eye Drops",
+        "person_title": "Owner",
+        "source_url": "https://lumenpro.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "mission@lumenpro.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Our Mission",
+        "person_title": "Owner",
+        "source_url": "https://lumenpro.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "o.mission@lumenpro.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Our Mission",
+        "person_title": "Owner",
+        "source_url": "https://lumenpro.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "our.mission@lumenpro.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Our Mission",
+        "person_title": "Owner",
+        "source_url": "https://lumenpro.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "our@lumenpro.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Our Mission",
+        "person_title": "Owner",
+        "source_url": "https://lumenpro.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "our_mission@lumenpro.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Our Mission",
+        "person_title": "Owner",
+        "source_url": "https://lumenpro.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "ourm@lumenpro.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Our Mission",
+        "person_title": "Owner",
+        "source_url": "https://lumenpro.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "p.referral@lumenpro.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Pet Referral",
+        "person_title": "Owner",
+        "source_url": "https://lumenpro.com/contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "pet.referral@lumenpro.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Pet Referral",
+        "person_title": "Owner",
+        "source_url": "https://lumenpro.com/contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "pet@lumenpro.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Pet Referral",
+        "person_title": "Owner",
+        "source_url": "https://lumenpro.com/contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "pet_referral@lumenpro.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Pet Referral",
+        "person_title": "Owner",
+        "source_url": "https://lumenpro.com/contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "petr@lumenpro.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Pet Referral",
+        "person_title": "Owner",
+        "source_url": "https://lumenpro.com/contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "referral@lumenpro.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Pet Referral",
+        "person_title": "Owner",
+        "source_url": "https://lumenpro.com/contact",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_pages": [
+      {
+        "url": "https://lumenpro.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://lumenpro.com/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://lumenpro.com/about",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://lumenpro.com/pages/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://lumenpro.com/support/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://lumenpro.com/about/technology/",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://lumenpro.com/about/",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://lumenpro.com/about/faqs/",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://lumenpro.com/about/testimonials/",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://lumenpro.com/contact/",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://lumenpro.com/",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://lumenpro.com/products/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://lumenpro.com/products/pet-cataracts-eye-drops-10ml/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://lumenpro.com/products/pet-cataracts-eye-drops-twin-pack/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://lumenpro.com/products/lumenpro-pet-cataracts-eye-drops-three-pack/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://lumenpro.com/author/ga_admin/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://lumenpro.com/products/eye-drops/pet-cataracts-eye-drops-10ml/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://lumenpro.com/products/eye-drops/pet-cataracts-eye-drops-twin-pack/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://lumenpro.com/products/eye-drops/lumenpro-pet-cataracts-eye-drops-three-pack/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://lumenpro.com/products",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://lumenpro.com/refund-and-refund-policy",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://lumenpro.com/privacy-policy",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [
+      {
+        "page_url": "https://lumenpro.com/contact",
+        "action": "/contact/",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://lumenpro.com/pages/contact",
+        "action": "/contact/",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://lumenpro.com/support/contact",
+        "action": "/contact/",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://lumenpro.com/contact/",
+        "action": "/contact/",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message"
+        ],
+        "captcha_protected": false
+      }
+    ],
+    "company_summary": "Treating Cataracts\r\nin Pets\r\nwithout Surgery     \r\nNatural Eye Care for Pets\u00a0 \r\n\r\nWith our patent-pending formula, lumenpro provides advanced vision support with lanosterol and an antioxidant to slow, halt and reverse the progression of cataracts. The Science of Lanosterol    \r\n\r\nOur Mission is to P",
+    "source_urls": [
+      "https://lumenpro.com",
+      "https://lumenpro.com/contact",
+      "https://lumenpro.com/about",
+      "https://lumenpro.com/pages/contact",
+      "https://lumenpro.com/support/contact",
+      "https://lumenpro.com/about/technology/",
+      "https://lumenpro.com/about/",
+      "https://lumenpro.com/about/faqs/",
+      "https://lumenpro.com/about/testimonials/",
+      "https://lumenpro.com/contact/",
+      "https://lumenpro.com/",
+      "https://lumenpro.com/products/",
+      "https://lumenpro.com/products/pet-cataracts-eye-drops-10ml/",
+      "https://lumenpro.com/products/pet-cataracts-eye-drops-twin-pack/",
+      "https://lumenpro.com/products/lumenpro-pet-cataracts-eye-drops-three-pack/",
+      "https://lumenpro.com/author/ga_admin/",
+      "https://lumenpro.com/products/eye-drops/pet-cataracts-eye-drops-10ml/",
+      "https://lumenpro.com/products/eye-drops/pet-cataracts-eye-drops-twin-pack/",
+      "https://lumenpro.com/products/eye-drops/lumenpro-pet-cataracts-eye-drops-three-pack/",
+      "https://lumenpro.com/products",
+      "https://lumenpro.com/refund-and-refund-policy",
+      "https://lumenpro.com/privacy-policy"
+    ],
+    "reason": "no_named_contacts",
+    "pages_fetched": 45,
+    "keenable_credits_used": 0,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "obsessionbows.com",
+    "company_name": "OBSESSION BOWS",
+    "website": "https://obsessionbows.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [
+      {
+        "address": "salesinfo@obsessionbows.com",
+        "confidence": "highest",
+        "source_url": "https://obsessionbows.com/pages/contact",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": ""
+      }
+    ],
+    "role_emails": [
+      "salesinfo@obsessionbows.com"
+    ],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://obsessionbows.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://obsessionbows.com/about",
+        "page_type": "about",
+        "source_type": "archived",
+        "snapshot_date": "2023-02-02"
+      },
+      {
+        "url": "https://obsessionbows.com/pages/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://obsessionbows.com/pages/2026-ata-catalog",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://obsessionbows.com/pages/ultramag-series",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://obsessionbows.com/collections/flite-series",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://obsessionbows.com/collections/2025-lineup",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://obsessionbows.com/collections/browse-all-bows",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://obsessionbows.com/pages/perfect-tune-perfect-timing",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://obsessionbows.com/collections/cams",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://obsessionbows.com/pages/customization",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://obsessionbows.com/pages/2026-dealer-locator",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://obsessionbows.com/pages/gallery",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://obsessionbows.com/customer_authentication/redirect?locale=en\u00aeion_country=US",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://obsessionbows.com/",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://obsessionbows.com/cart",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://obsessionbows.com/pages/store-locator",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://obsessionbows.com/pages/sniper-360",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://obsessionbows.com/pages/bone-ultramag",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://obsessionbows.com/pages/ultramag-nt",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://obsessionbows.com/pages/ultramag-360",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://obsessionbows.com/pages/2026-dealer-inquiry-form",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://obsessionbows.com/collections/bows",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://obsessionbows.com/collections/ob-tech",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://obsessionbows.com/pages/ata-signup",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://obsessionbows.com/pages/data-sharing-opt-out",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://obsessionbows.com/policies/privacy-policy",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [
+      {
+        "page_url": "https://obsessionbows.com/pages/contact",
+        "action": "",
+        "method": "GET",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://obsessionbows.com/pages/2026-dealer-inquiry-form",
+        "action": "",
+        "method": "GET",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://obsessionbows.com/pages/data-sharing-opt-out",
+        "action": "",
+        "method": "GET",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      }
+    ],
+    "company_summary": "Explore our extensive range of high-performance archery bows and accessories. Join the Obsession Bows family today!",
+    "source_urls": [
+      "https://obsessionbows.com/pages/contact",
+      "https://obsessionbows.com/pages/customization"
+    ],
+    "reason": "no_named_contacts",
+    "pages_fetched": 52,
+    "keenable_credits_used": 0,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "trypolymath.com",
+    "company_name": "POLYMATH",
+    "website": "https://trypolymath.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://trypolymath.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://trypolymath.com/",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "We use cookies to analyze website traffic and optimize your website experience. By accepting our use of cookies, your data will be aggregated with all other user data.",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 30,
+    "keenable_credits_used": 2,
+    "keenable_pages_checked": 1
+  },
+  {
+    "company_domain": "usus.com",
+    "company_name": "USUS",
+    "website": "https://usus.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://usus.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "usus.com is for sale on Spaceship. Secure checkout and quick transfer. See all purchase options. No hidden fees.",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 29,
+    "keenable_credits_used": 0,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "valeo.com",
+    "company_name": "VALEO",
+    "website": "https://valeo.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [
+      {
+        "address": "caroline.de-gezelle@valeo.com",
+        "confidence": "highest",
+        "source_url": "https://www.valeo.com/en/calendar-media-contacts/",
+        "source_type": "archived",
+        "snapshot_date": "2026-12-06",
+        "context_snippet": ""
+      },
+      {
+        "address": "clemence.le-roux@valeo.com",
+        "confidence": "highest",
+        "source_url": "https://www.valeo.com/en/calendar-media-contacts/",
+        "source_type": "archived",
+        "snapshot_date": "2026-12-06",
+        "context_snippet": ""
+      },
+      {
+        "address": "dora.khosrof@valeo.com",
+        "confidence": "highest",
+        "source_url": "https://www.valeo.com/en/calendar-media-contacts/",
+        "source_type": "archived",
+        "snapshot_date": "2026-12-06",
+        "context_snippet": ""
+      },
+      {
+        "address": "dpo.external@valeo.com",
+        "confidence": "highest",
+        "source_url": "https://www.valeo.com/en/ethics-and-compliance/",
+        "source_type": "archived",
+        "snapshot_date": "2026-12-06",
+        "context_snippet": "ficer can be reached for any request, question or claim at dpo.external@valeo.com (for external third parties). Communicating with integri"
+      },
+      {
+        "address": "florentina.deca@valeo.com",
+        "confidence": "highest",
+        "source_url": "https://www.valeo.com/en/calendar-media-contacts/",
+        "source_type": "archived",
+        "snapshot_date": "2026-12-06",
+        "context_snippet": ""
+      },
+      {
+        "address": "press-contact.mailbox@valeo.com",
+        "confidence": "highest",
+        "source_url": "https://www.valeo.com/en/calendar-media-contacts/",
+        "source_type": "archived",
+        "snapshot_date": "2026-12-06",
+        "context_snippet": "d you want to contact Valeo\u2019s press office? Contact us at press-contact.mailbox@valeo.com For any other inquiries, please complete our contact for"
+      },
+      {
+        "address": "valeo.conflict-minerals-compliance-management.mailbox@valeo.com",
+        "confidence": "highest",
+        "source_url": "https://www.valeo.com/en/purchasing-strategy/",
+        "source_type": "archived",
+        "snapshot_date": "2026-07-22",
+        "context_snippet": "RT ( Cobalt Reporting Template ) and return it to Valeo: valeo.conflict-minerals-compliance-management.mailbox@valeo.com * \u201cConflict Minerals\u201d refers to gold, t"
+      },
+      {
+        "address": "valeo.corporateaccess.mailbox@valeo.com",
+        "confidence": "highest",
+        "source_url": "https://www.valeo.com/en/calendar-and-contacts/",
+        "source_type": "archived",
+        "snapshot_date": "2026-07-16",
+        "context_snippet": ""
+      },
+      {
+        "address": "valeo.cybersecurity-assessment.mailbox@valeo.com",
+        "confidence": "highest",
+        "source_url": "https://www.valeo.com/en/purchasing-strategy/",
+        "source_type": "archived",
+        "snapshot_date": "2026-07-22",
+        "context_snippet": "dence with the self-assessment filled in, in a zip file to valeo.cybersecurity-assessment.mailbox@valeo.com Name the zip file as follows: [Name of the Company] "
+      }
+    ],
+    "role_emails": [
+      "caroline.de-gezelle@valeo.com",
+      "clemence.le-roux@valeo.com",
+      "dora.khosrof@valeo.com",
+      "dpo.external@valeo.com",
+      "florentina.deca@valeo.com",
+      "press-contact.mailbox@valeo.com",
+      "valeo.conflict-minerals-compliance-management.mailbox@valeo.com",
+      "valeo.corporateaccess.mailbox@valeo.com",
+      "valeo.cybersecurity-assessment.mailbox@valeo.com"
+    ],
+    "email_candidates": [
+      {
+        "address": "a.neiman@valeo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Abram Neiman",
+        "person_title": "Founder",
+        "source_url": "https://www.valeo.com/en/our-story/",
+        "source_type": "archived",
+        "snapshot_date": "2026-11-11"
+      },
+      {
+        "address": "abram.neiman@valeo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Abram Neiman",
+        "person_title": "Founder",
+        "source_url": "https://www.valeo.com/en/our-story/",
+        "source_type": "archived",
+        "snapshot_date": "2026-11-11"
+      },
+      {
+        "address": "abram@valeo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Abram Neiman",
+        "person_title": "Founder",
+        "source_url": "https://www.valeo.com/en/our-story/",
+        "source_type": "archived",
+        "snapshot_date": "2026-11-11"
+      },
+      {
+        "address": "abram_neiman@valeo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Abram Neiman",
+        "person_title": "Founder",
+        "source_url": "https://www.valeo.com/en/our-story/",
+        "source_type": "archived",
+        "snapshot_date": "2026-11-11"
+      },
+      {
+        "address": "abramn@valeo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Abram Neiman",
+        "person_title": "Founder",
+        "source_url": "https://www.valeo.com/en/our-story/",
+        "source_type": "archived",
+        "snapshot_date": "2026-11-11"
+      },
+      {
+        "address": "activity@valeo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Valeo Service Activity",
+        "person_title": "Ceo",
+        "source_url": "https://www.valeo.com/en/valeo-service/",
+        "source_type": "archived",
+        "snapshot_date": "2026-06-18"
+      },
+      {
+        "address": "aschenbroich@valeo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Jacques Aschenbroich",
+        "person_title": "Chief Executive Officer",
+        "source_url": "https://www.valeo.com/en/financial-and-legal-documents/",
+        "source_type": "archived",
+        "snapshot_date": "2026-11-26"
+      },
+      {
+        "address": "audit@valeo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Group Internal Audit",
+        "person_title": "President",
+        "source_url": "https://www.valeo.com/en/executive-committee/",
+        "source_type": "archived",
+        "snapshot_date": "2026-11-03"
+      },
+      {
+        "address": "c.ethics@valeo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Chief Ethics",
+        "person_title": "Ceo",
+        "source_url": "https://www.valeo.com/en/valeo-compliance-program-zero-tolerance/",
+        "source_type": "archived",
+        "snapshot_date": "2026-10-25"
+      },
+      {
+        "address": "c.governance@valeo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Corporate Governance",
+        "person_title": "Chief Executive Officer",
+        "source_url": "https://www.valeo.com/en/financial-and-legal-documents/",
+        "source_type": "archived",
+        "snapshot_date": "2026-11-26"
+      },
+      {
+        "address": "c.sales@valeo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Chief Sales",
+        "person_title": "Business Development",
+        "source_url": "https://www.valeo.com/en/executive-committee/",
+        "source_type": "archived",
+        "snapshot_date": "2026-11-03"
+      },
+      {
+        "address": "chief.ethics@valeo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Chief Ethics",
+        "person_title": "Ceo",
+        "source_url": "https://www.valeo.com/en/valeo-compliance-program-zero-tolerance/",
+        "source_type": "archived",
+        "snapshot_date": "2026-10-25"
+      },
+      {
+        "address": "chief.sales@valeo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Chief Sales",
+        "person_title": "Business Development",
+        "source_url": "https://www.valeo.com/en/executive-committee/",
+        "source_type": "archived",
+        "snapshot_date": "2026-11-03"
+      },
+      {
+        "address": "chief@valeo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Chief Ethics",
+        "person_title": "Ceo",
+        "source_url": "https://www.valeo.com/en/valeo-compliance-program-zero-tolerance/",
+        "source_type": "archived",
+        "snapshot_date": "2026-10-25"
+      },
+      {
+        "address": "chief_ethics@valeo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Chief Ethics",
+        "person_title": "Ceo",
+        "source_url": "https://www.valeo.com/en/valeo-compliance-program-zero-tolerance/",
+        "source_type": "archived",
+        "snapshot_date": "2026-10-25"
+      },
+      {
+        "address": "chief_sales@valeo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Chief Sales",
+        "person_title": "Business Development",
+        "source_url": "https://www.valeo.com/en/executive-committee/",
+        "source_type": "archived",
+        "snapshot_date": "2026-11-03"
+      },
+      {
+        "address": "chiefe@valeo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Chief Ethics",
+        "person_title": "Ceo",
+        "source_url": "https://www.valeo.com/en/valeo-compliance-program-zero-tolerance/",
+        "source_type": "archived",
+        "snapshot_date": "2026-10-25"
+      },
+      {
+        "address": "chiefs@valeo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Chief Sales",
+        "person_title": "Business Development",
+        "source_url": "https://www.valeo.com/en/executive-committee/",
+        "source_type": "archived",
+        "snapshot_date": "2026-11-03"
+      },
+      {
+        "address": "committee@valeo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "The Executive Committee",
+        "person_title": "Chief Executive Officer",
+        "source_url": "https://www.valeo.com/en/valeo-compliance-program-zero-tolerance/",
+        "source_type": "archived",
+        "snapshot_date": "2026-10-25"
+      },
+      {
+        "address": "corporate.governance@valeo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Corporate Governance",
+        "person_title": "Chief Executive Officer",
+        "source_url": "https://www.valeo.com/en/financial-and-legal-documents/",
+        "source_type": "archived",
+        "snapshot_date": "2026-11-26"
+      },
+      {
+        "address": "corporate@valeo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Corporate Governance",
+        "person_title": "Chief Executive Officer",
+        "source_url": "https://www.valeo.com/en/financial-and-legal-documents/",
+        "source_type": "archived",
+        "snapshot_date": "2026-11-26"
+      },
+      {
+        "address": "corporate_governance@valeo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Corporate Governance",
+        "person_title": "Chief Executive Officer",
+        "source_url": "https://www.valeo.com/en/financial-and-legal-documents/",
+        "source_type": "archived",
+        "snapshot_date": "2026-11-26"
+      },
+      {
+        "address": "corporateg@valeo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Corporate Governance",
+        "person_title": "Chief Executive Officer",
+        "source_url": "https://www.valeo.com/en/financial-and-legal-documents/",
+        "source_type": "archived",
+        "snapshot_date": "2026-11-26"
+      },
+      {
+        "address": "diversity@valeo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Valuing Diversity",
+        "person_title": "Chief Executive Officer",
+        "source_url": "https://www.valeo.com/en/corporate-citizenship-and-social-commitments/",
+        "source_type": "archived",
+        "snapshot_date": "2026-08-13"
+      },
+      {
+        "address": "division@valeo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Valeo Light Division",
+        "person_title": "Ceo",
+        "source_url": "https://www.valeo.com/en/light-division/",
+        "source_type": "archived",
+        "snapshot_date": "2026-12-06"
+      },
+      {
+        "address": "ethics@valeo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Chief Ethics",
+        "person_title": "Ceo",
+        "source_url": "https://www.valeo.com/en/valeo-compliance-program-zero-tolerance/",
+        "source_type": "archived",
+        "snapshot_date": "2026-10-25"
+      },
+      {
+        "address": "fieni@valeo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Walter Fieni",
+        "person_title": "Founder",
+        "source_url": "https://www.valeo.com/en/our-story/",
+        "source_type": "archived",
+        "snapshot_date": "2026-11-11"
+      },
+      {
+        "address": "frood@valeo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Herbert Frood",
+        "person_title": "Founder",
+        "source_url": "https://www.valeo.com/en/our-story/",
+        "source_type": "archived",
+        "snapshot_date": "2026-11-11"
+      },
+      {
+        "address": "g.audit@valeo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Group Internal Audit",
+        "person_title": "President",
+        "source_url": "https://www.valeo.com/en/executive-committee/",
+        "source_type": "archived",
+        "snapshot_date": "2026-11-03"
+      },
+      {
+        "address": "g.projects@valeo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Group Projects",
+        "person_title": "President",
+        "source_url": "https://www.valeo.com/en/executive-committee/",
+        "source_type": "archived",
+        "snapshot_date": "2026-11-03"
+      },
+      {
+        "address": "g.vice@valeo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Group Vice",
+        "person_title": "President",
+        "source_url": "https://www.valeo.com/en/calendar-and-contacts/",
+        "source_type": "archived",
+        "snapshot_date": "2026-07-16"
+      },
+      {
+        "address": "governance@valeo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Corporate Governance",
+        "person_title": "Chief Executive Officer",
+        "source_url": "https://www.valeo.com/en/financial-and-legal-documents/",
+        "source_type": "archived",
+        "snapshot_date": "2026-11-26"
+      },
+      {
+        "address": "group.audit@valeo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Group Internal Audit",
+        "person_title": "President",
+        "source_url": "https://www.valeo.com/en/executive-committee/",
+        "source_type": "archived",
+        "snapshot_date": "2026-11-03"
+      },
+      {
+        "address": "group.projects@valeo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Group Projects",
+        "person_title": "President",
+        "source_url": "https://www.valeo.com/en/executive-committee/",
+        "source_type": "archived",
+        "snapshot_date": "2026-11-03"
+      },
+      {
+        "address": "group.vice@valeo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Group Vice",
+        "person_title": "President",
+        "source_url": "https://www.valeo.com/en/calendar-and-contacts/",
+        "source_type": "archived",
+        "snapshot_date": "2026-07-16"
+      },
+      {
+        "address": "group@valeo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Group Vice",
+        "person_title": "President",
+        "source_url": "https://www.valeo.com/en/calendar-and-contacts/",
+        "source_type": "archived",
+        "snapshot_date": "2026-07-16"
+      },
+      {
+        "address": "group_audit@valeo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Group Internal Audit",
+        "person_title": "President",
+        "source_url": "https://www.valeo.com/en/executive-committee/",
+        "source_type": "archived",
+        "snapshot_date": "2026-11-03"
+      },
+      {
+        "address": "group_projects@valeo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Group Projects",
+        "person_title": "President",
+        "source_url": "https://www.valeo.com/en/executive-committee/",
+        "source_type": "archived",
+        "snapshot_date": "2026-11-03"
+      },
+      {
+        "address": "group_vice@valeo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Group Vice",
+        "person_title": "President",
+        "source_url": "https://www.valeo.com/en/calendar-and-contacts/",
+        "source_type": "archived",
+        "snapshot_date": "2026-07-16"
+      },
+      {
+        "address": "groupa@valeo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Group Internal Audit",
+        "person_title": "President",
+        "source_url": "https://www.valeo.com/en/executive-committee/",
+        "source_type": "archived",
+        "snapshot_date": "2026-11-03"
+      },
+      {
+        "address": "groupp@valeo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Group Projects",
+        "person_title": "President",
+        "source_url": "https://www.valeo.com/en/executive-committee/",
+        "source_type": "archived",
+        "snapshot_date": "2026-11-03"
+      },
+      {
+        "address": "groupv@valeo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Group Vice",
+        "person_title": "President",
+        "source_url": "https://www.valeo.com/en/calendar-and-contacts/",
+        "source_type": "archived",
+        "snapshot_date": "2026-07-16"
+      },
+      {
+        "address": "h.frood@valeo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Herbert Frood",
+        "person_title": "Founder",
+        "source_url": "https://www.valeo.com/en/our-story/",
+        "source_type": "archived",
+        "snapshot_date": "2026-11-11"
+      },
+      {
+        "address": "herbert.frood@valeo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Herbert Frood",
+        "person_title": "Founder",
+        "source_url": "https://www.valeo.com/en/our-story/",
+        "source_type": "archived",
+        "snapshot_date": "2026-11-11"
+      },
+      {
+        "address": "herbert@valeo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Herbert Frood",
+        "person_title": "Founder",
+        "source_url": "https://www.valeo.com/en/our-story/",
+        "source_type": "archived",
+        "snapshot_date": "2026-11-11"
+      },
+      {
+        "address": "herbert_frood@valeo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Herbert Frood",
+        "person_title": "Founder",
+        "source_url": "https://www.valeo.com/en/our-story/",
+        "source_type": "archived",
+        "snapshot_date": "2026-11-11"
+      },
+      {
+        "address": "herbertf@valeo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Herbert Frood",
+        "person_title": "Founder",
+        "source_url": "https://www.valeo.com/en/our-story/",
+        "source_type": "archived",
+        "snapshot_date": "2026-11-11"
+      },
+      {
+        "address": "j.aschenbroich@valeo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Jacques Aschenbroich",
+        "person_title": "Chief Executive Officer",
+        "source_url": "https://www.valeo.com/en/financial-and-legal-documents/",
+        "source_type": "archived",
+        "snapshot_date": "2026-11-26"
+      },
+      {
+        "address": "jacques.aschenbroich@valeo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Jacques Aschenbroich",
+        "person_title": "Chief Executive Officer",
+        "source_url": "https://www.valeo.com/en/financial-and-legal-documents/",
+        "source_type": "archived",
+        "snapshot_date": "2026-11-26"
+      },
+      {
+        "address": "jacques@valeo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Jacques Aschenbroich",
+        "person_title": "Chief Executive Officer",
+        "source_url": "https://www.valeo.com/en/financial-and-legal-documents/",
+        "source_type": "archived",
+        "snapshot_date": "2026-11-26"
+      },
+      {
+        "address": "jacques_aschenbroich@valeo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Jacques Aschenbroich",
+        "person_title": "Chief Executive Officer",
+        "source_url": "https://www.valeo.com/en/financial-and-legal-documents/",
+        "source_type": "archived",
+        "snapshot_date": "2026-11-26"
+      },
+      {
+        "address": "jacquesa@valeo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Jacques Aschenbroich",
+        "person_title": "Chief Executive Officer",
+        "source_url": "https://www.valeo.com/en/financial-and-legal-documents/",
+        "source_type": "archived",
+        "snapshot_date": "2026-11-26"
+      },
+      {
+        "address": "l.terrasse@valeo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Luc Terrasse",
+        "person_title": "Ceo",
+        "source_url": "https://www.valeo.com/en/press-releases/",
+        "source_type": "archived",
+        "snapshot_date": "2026-11-19"
+      },
+      {
+        "address": "luc.terrasse@valeo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Luc Terrasse",
+        "person_title": "Ceo",
+        "source_url": "https://www.valeo.com/en/press-releases/",
+        "source_type": "archived",
+        "snapshot_date": "2026-11-19"
+      },
+      {
+        "address": "luc@valeo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Luc Terrasse",
+        "person_title": "Ceo",
+        "source_url": "https://www.valeo.com/en/press-releases/",
+        "source_type": "archived",
+        "snapshot_date": "2026-11-19"
+      },
+      {
+        "address": "luc_terrasse@valeo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Luc Terrasse",
+        "person_title": "Ceo",
+        "source_url": "https://www.valeo.com/en/press-releases/",
+        "source_type": "archived",
+        "snapshot_date": "2026-11-19"
+      },
+      {
+        "address": "luct@valeo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Luc Terrasse",
+        "person_title": "Ceo",
+        "source_url": "https://www.valeo.com/en/press-releases/",
+        "source_type": "archived",
+        "snapshot_date": "2026-11-19"
+      },
+      {
+        "address": "neiman@valeo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Abram Neiman",
+        "person_title": "Founder",
+        "source_url": "https://www.valeo.com/en/our-story/",
+        "source_type": "archived",
+        "snapshot_date": "2026-11-11"
+      },
+      {
+        "address": "p.show@valeo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Paris Auto Show",
+        "person_title": "Ceo",
+        "source_url": "https://www.valeo.com/en/paris-motor-show-2026-valeo-mobility-innovation/",
+        "source_type": "archived",
+        "snapshot_date": "2026-12-09"
+      },
+      {
+        "address": "paris.show@valeo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Paris Auto Show",
+        "person_title": "Ceo",
+        "source_url": "https://www.valeo.com/en/paris-motor-show-2026-valeo-mobility-innovation/",
+        "source_type": "archived",
+        "snapshot_date": "2026-12-09"
+      },
+      {
+        "address": "paris@valeo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Paris Auto Show",
+        "person_title": "Ceo",
+        "source_url": "https://www.valeo.com/en/paris-motor-show-2026-valeo-mobility-innovation/",
+        "source_type": "archived",
+        "snapshot_date": "2026-12-09"
+      },
+      {
+        "address": "paris_show@valeo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Paris Auto Show",
+        "person_title": "Ceo",
+        "source_url": "https://www.valeo.com/en/paris-motor-show-2026-valeo-mobility-innovation/",
+        "source_type": "archived",
+        "snapshot_date": "2026-12-09"
+      },
+      {
+        "address": "pariss@valeo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Paris Auto Show",
+        "person_title": "Ceo",
+        "source_url": "https://www.valeo.com/en/paris-motor-show-2026-valeo-mobility-innovation/",
+        "source_type": "archived",
+        "snapshot_date": "2026-12-09"
+      },
+      {
+        "address": "projects@valeo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Group Projects",
+        "person_title": "President",
+        "source_url": "https://www.valeo.com/en/executive-committee/",
+        "source_type": "archived",
+        "snapshot_date": "2026-11-03"
+      },
+      {
+        "address": "sales@valeo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Chief Sales",
+        "person_title": "Business Development",
+        "source_url": "https://www.valeo.com/en/executive-committee/",
+        "source_type": "archived",
+        "snapshot_date": "2026-11-03"
+      },
+      {
+        "address": "show@valeo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Paris Auto Show",
+        "person_title": "Ceo",
+        "source_url": "https://www.valeo.com/en/paris-motor-show-2026-valeo-mobility-innovation/",
+        "source_type": "archived",
+        "snapshot_date": "2026-12-09"
+      },
+      {
+        "address": "t.committee@valeo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "The Executive Committee",
+        "person_title": "Chief Executive Officer",
+        "source_url": "https://www.valeo.com/en/valeo-compliance-program-zero-tolerance/",
+        "source_type": "archived",
+        "snapshot_date": "2026-10-25"
+      },
+      {
+        "address": "terrasse@valeo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Luc Terrasse",
+        "person_title": "Ceo",
+        "source_url": "https://www.valeo.com/en/press-releases/",
+        "source_type": "archived",
+        "snapshot_date": "2026-11-19"
+      },
+      {
+        "address": "the.committee@valeo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "The Executive Committee",
+        "person_title": "Chief Executive Officer",
+        "source_url": "https://www.valeo.com/en/valeo-compliance-program-zero-tolerance/",
+        "source_type": "archived",
+        "snapshot_date": "2026-10-25"
+      },
+      {
+        "address": "the@valeo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "The Executive Committee",
+        "person_title": "Chief Executive Officer",
+        "source_url": "https://www.valeo.com/en/valeo-compliance-program-zero-tolerance/",
+        "source_type": "archived",
+        "snapshot_date": "2026-10-25"
+      },
+      {
+        "address": "the_committee@valeo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "The Executive Committee",
+        "person_title": "Chief Executive Officer",
+        "source_url": "https://www.valeo.com/en/valeo-compliance-program-zero-tolerance/",
+        "source_type": "archived",
+        "snapshot_date": "2026-10-25"
+      },
+      {
+        "address": "thec@valeo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "The Executive Committee",
+        "person_title": "Chief Executive Officer",
+        "source_url": "https://www.valeo.com/en/valeo-compliance-program-zero-tolerance/",
+        "source_type": "archived",
+        "snapshot_date": "2026-10-25"
+      },
+      {
+        "address": "v.activity@valeo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Valeo Service Activity",
+        "person_title": "Ceo",
+        "source_url": "https://www.valeo.com/en/valeo-service/",
+        "source_type": "archived",
+        "snapshot_date": "2026-06-18"
+      },
+      {
+        "address": "v.diversity@valeo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Valuing Diversity",
+        "person_title": "Chief Executive Officer",
+        "source_url": "https://www.valeo.com/en/corporate-citizenship-and-social-commitments/",
+        "source_type": "archived",
+        "snapshot_date": "2026-08-13"
+      },
+      {
+        "address": "v.division@valeo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Valeo Light Division",
+        "person_title": "Ceo",
+        "source_url": "https://www.valeo.com/en/light-division/",
+        "source_type": "archived",
+        "snapshot_date": "2026-12-06"
+      },
+      {
+        "address": "valeo.activity@valeo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Valeo Service Activity",
+        "person_title": "Ceo",
+        "source_url": "https://www.valeo.com/en/valeo-service/",
+        "source_type": "archived",
+        "snapshot_date": "2026-06-18"
+      },
+      {
+        "address": "valeo.division@valeo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Valeo Light Division",
+        "person_title": "Ceo",
+        "source_url": "https://www.valeo.com/en/light-division/",
+        "source_type": "archived",
+        "snapshot_date": "2026-12-06"
+      },
+      {
+        "address": "valeo@valeo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Valeo Light Division",
+        "person_title": "Ceo",
+        "source_url": "https://www.valeo.com/en/light-division/",
+        "source_type": "archived",
+        "snapshot_date": "2026-12-06"
+      },
+      {
+        "address": "valeo_activity@valeo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Valeo Service Activity",
+        "person_title": "Ceo",
+        "source_url": "https://www.valeo.com/en/valeo-service/",
+        "source_type": "archived",
+        "snapshot_date": "2026-06-18"
+      },
+      {
+        "address": "valeo_division@valeo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Valeo Light Division",
+        "person_title": "Ceo",
+        "source_url": "https://www.valeo.com/en/light-division/",
+        "source_type": "archived",
+        "snapshot_date": "2026-12-06"
+      },
+      {
+        "address": "valeoa@valeo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Valeo Service Activity",
+        "person_title": "Ceo",
+        "source_url": "https://www.valeo.com/en/valeo-service/",
+        "source_type": "archived",
+        "snapshot_date": "2026-06-18"
+      },
+      {
+        "address": "valeod@valeo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Valeo Light Division",
+        "person_title": "Ceo",
+        "source_url": "https://www.valeo.com/en/light-division/",
+        "source_type": "archived",
+        "snapshot_date": "2026-12-06"
+      },
+      {
+        "address": "valuing.diversity@valeo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Valuing Diversity",
+        "person_title": "Chief Executive Officer",
+        "source_url": "https://www.valeo.com/en/corporate-citizenship-and-social-commitments/",
+        "source_type": "archived",
+        "snapshot_date": "2026-08-13"
+      },
+      {
+        "address": "valuing@valeo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Valuing Diversity",
+        "person_title": "Chief Executive Officer",
+        "source_url": "https://www.valeo.com/en/corporate-citizenship-and-social-commitments/",
+        "source_type": "archived",
+        "snapshot_date": "2026-08-13"
+      },
+      {
+        "address": "valuing_diversity@valeo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Valuing Diversity",
+        "person_title": "Chief Executive Officer",
+        "source_url": "https://www.valeo.com/en/corporate-citizenship-and-social-commitments/",
+        "source_type": "archived",
+        "snapshot_date": "2026-08-13"
+      },
+      {
+        "address": "valuingd@valeo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Valuing Diversity",
+        "person_title": "Chief Executive Officer",
+        "source_url": "https://www.valeo.com/en/corporate-citizenship-and-social-commitments/",
+        "source_type": "archived",
+        "snapshot_date": "2026-08-13"
+      },
+      {
+        "address": "vice@valeo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Group Vice",
+        "person_title": "President",
+        "source_url": "https://www.valeo.com/en/calendar-and-contacts/",
+        "source_type": "archived",
+        "snapshot_date": "2026-07-16"
+      },
+      {
+        "address": "w.fieni@valeo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Walter Fieni",
+        "person_title": "Founder",
+        "source_url": "https://www.valeo.com/en/our-story/",
+        "source_type": "archived",
+        "snapshot_date": "2026-11-11"
+      },
+      {
+        "address": "walter.fieni@valeo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Walter Fieni",
+        "person_title": "Founder",
+        "source_url": "https://www.valeo.com/en/our-story/",
+        "source_type": "archived",
+        "snapshot_date": "2026-11-11"
+      },
+      {
+        "address": "walter@valeo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Walter Fieni",
+        "person_title": "Founder",
+        "source_url": "https://www.valeo.com/en/our-story/",
+        "source_type": "archived",
+        "snapshot_date": "2026-11-11"
+      },
+      {
+        "address": "walter_fieni@valeo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Walter Fieni",
+        "person_title": "Founder",
+        "source_url": "https://www.valeo.com/en/our-story/",
+        "source_type": "archived",
+        "snapshot_date": "2026-11-11"
+      },
+      {
+        "address": "walterf@valeo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Walter Fieni",
+        "person_title": "Founder",
+        "source_url": "https://www.valeo.com/en/our-story/",
+        "source_type": "archived",
+        "snapshot_date": "2026-11-11"
+      }
+    ],
+    "contact_pages": [
+      {
+        "url": "https://valeo.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://valeo.com/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.valeo.com/en/our-people-stories/",
+        "page_type": "team",
+        "source_type": "archived",
+        "snapshot_date": "2026-10-19"
+      },
+      {
+        "url": "https://www.valeo.com/en/calendar-and-contacts/",
+        "page_type": "contact",
+        "source_type": "archived",
+        "snapshot_date": "2026-07-16"
+      },
+      {
+        "url": "https://www.valeo.com/en/calendar-media-contacts/",
+        "page_type": "contact",
+        "source_type": "archived",
+        "snapshot_date": "2026-12-06"
+      },
+      {
+        "url": "https://www.valeo.com/en/press-releases/",
+        "page_type": "press",
+        "source_type": "archived",
+        "snapshot_date": "2026-11-19"
+      },
+      {
+        "url": "https://www.valeo.com/en/press-kits/",
+        "page_type": "press",
+        "source_type": "archived",
+        "snapshot_date": "2026-08-14"
+      },
+      {
+        "url": "https://www.valeo.com/en/contact/",
+        "page_type": "contact",
+        "source_type": "archived",
+        "snapshot_date": "2026-10-19"
+      },
+      {
+        "url": "https://www.valeo.com/en/share-and-capital-structure/",
+        "page_type": "other",
+        "source_type": "archived",
+        "snapshot_date": "2026-08-20"
+      },
+      {
+        "url": "https://www.valeo.com/en/",
+        "page_type": "other",
+        "source_type": "archived",
+        "snapshot_date": "2026-12-08"
+      },
+      {
+        "url": "https://www.valeo.com/fr/",
+        "page_type": "other",
+        "source_type": "archived",
+        "snapshot_date": "2026-11-15"
+      },
+      {
+        "url": "https://www.valeo.com/en/mission-and-key-figures/",
+        "page_type": "other",
+        "source_type": "archived",
+        "snapshot_date": "2026-10-22"
+      },
+      {
+        "url": "https://www.valeo.com/en/our-strategy/",
+        "page_type": "other",
+        "source_type": "archived",
+        "snapshot_date": "2026-10-14"
+      },
+      {
+        "url": "https://www.valeo.com/en/sales-strategy/",
+        "page_type": "other",
+        "source_type": "archived",
+        "snapshot_date": "2026-12-06"
+      },
+      {
+        "url": "https://www.valeo.com/en/corporate-governance/",
+        "page_type": "other",
+        "source_type": "archived",
+        "snapshot_date": "2026-07-15"
+      },
+      {
+        "url": "https://www.valeo.com/en/financial-and-legal-documents/",
+        "page_type": "legal",
+        "source_type": "archived",
+        "snapshot_date": "2026-11-26"
+      },
+      {
+        "url": "https://www.valeo.com/en/light-division/",
+        "page_type": "other",
+        "source_type": "archived",
+        "snapshot_date": "2026-12-06"
+      },
+      {
+        "url": "https://www.valeo.com/en/valeo-service/",
+        "page_type": "other",
+        "source_type": "archived",
+        "snapshot_date": "2026-06-18"
+      },
+      {
+        "url": "https://www.valeo.com/en/heavy-commercial-vehicles/",
+        "page_type": "other",
+        "source_type": "archived",
+        "snapshot_date": "2026-12-06"
+      },
+      {
+        "url": "https://www.valeo.com/en/valeo-around-the-world/",
+        "page_type": "other",
+        "source_type": "archived",
+        "snapshot_date": "2026-11-11"
+      },
+      {
+        "url": "https://www.valeo.com/en/our-story/",
+        "page_type": "about",
+        "source_type": "archived",
+        "snapshot_date": "2026-11-11"
+      },
+      {
+        "url": "https://www.valeo.com/en/corporate-citizenship-and-social-commitments/",
+        "page_type": "other",
+        "source_type": "archived",
+        "snapshot_date": "2026-08-13"
+      },
+      {
+        "url": "https://www.valeo.com/en/non-financial-performance/",
+        "page_type": "other",
+        "source_type": "archived",
+        "snapshot_date": "2026-09-02"
+      },
+      {
+        "url": "https://www.valeo.com/en/ethics-and-compliance/",
+        "page_type": "other",
+        "source_type": "archived",
+        "snapshot_date": "2026-12-06"
+      },
+      {
+        "url": "https://www.valeo.com/en/code-of-business-ethics/",
+        "page_type": "other",
+        "source_type": "archived",
+        "snapshot_date": "2026-11-26"
+      },
+      {
+        "url": "https://www.valeo.com/en/business-partners-code-of-conduct/",
+        "page_type": "other",
+        "source_type": "archived",
+        "snapshot_date": "2026-12-04"
+      },
+      {
+        "url": "https://www.valeo.com/en/valeo-compliance-program-zero-tolerance/",
+        "page_type": "other",
+        "source_type": "archived",
+        "snapshot_date": "2026-10-25"
+      },
+      {
+        "url": "https://www.valeo.com/en/whistleblowing-procedure/",
+        "page_type": "other",
+        "source_type": "archived",
+        "snapshot_date": "2026-12-09"
+      },
+      {
+        "url": "https://www.valeo.com/en/web-valeo-data-protection-statement-and-privacy-notices/",
+        "page_type": "legal",
+        "source_type": "archived",
+        "snapshot_date": "2026-09-29"
+      },
+      {
+        "url": "https://www.valeo.com/en/research-development/",
+        "page_type": "other",
+        "source_type": "archived",
+        "snapshot_date": "2026-11-11"
+      },
+      {
+        "url": "https://www.valeo.com/en/future-mobility/",
+        "page_type": "other",
+        "source_type": "archived",
+        "snapshot_date": "2026-06-24"
+      },
+      {
+        "url": "https://www.valeo.com/en/valeo-ai/",
+        "page_type": "other",
+        "source_type": "archived",
+        "snapshot_date": "2026-11-20"
+      },
+      {
+        "url": "https://www.valeo.com/en/valeo-answer/",
+        "page_type": "other",
+        "source_type": "archived",
+        "snapshot_date": "2026-12-02"
+      },
+      {
+        "url": "https://www.valeo.com/en/valeo-answer-software-services/",
+        "page_type": "other",
+        "source_type": "archived",
+        "snapshot_date": "2026-07-15"
+      },
+      {
+        "url": "https://www.valeo.com/en/valeo-answer-apps/",
+        "page_type": "other",
+        "source_type": "archived",
+        "snapshot_date": "2026-12-06"
+      },
+      {
+        "url": "https://www.valeo.com/en/valeo-answer-vos-middleware/",
+        "page_type": "other",
+        "source_type": "archived",
+        "snapshot_date": "2026-08-13"
+      },
+      {
+        "url": "https://www.valeo.com/en/valeo-scala-lidar/",
+        "page_type": "other",
+        "source_type": "archived",
+        "snapshot_date": "2026-10-28"
+      },
+      {
+        "url": "https://www.valeo.com/en/picturebeam-monolithic-adaptive-headlights/",
+        "page_type": "other",
+        "source_type": "archived",
+        "snapshot_date": "2026-11-28"
+      },
+      {
+        "url": "https://www.valeo.com/en/interior-cocoon/",
+        "page_type": "other",
+        "source_type": "archived",
+        "snapshot_date": "2026-09-29"
+      },
+      {
+        "url": "https://www.valeo.com/en/360-light-projection-on-the-ground/",
+        "page_type": "other",
+        "source_type": "archived",
+        "snapshot_date": "2026-08-01"
+      },
+      {
+        "url": "https://www.valeo.com/en/sensor-and-camera-cleaning-system-for-cars/",
+        "page_type": "other",
+        "source_type": "archived",
+        "snapshot_date": "2026-11-12"
+      },
+      {
+        "url": "https://www.valeo.com/en/careers/",
+        "page_type": "other",
+        "source_type": "archived",
+        "snapshot_date": "2026-09-29"
+      },
+      {
+        "url": "https://www.valeo.com/en/debt-and-rating/",
+        "page_type": "other",
+        "source_type": "archived",
+        "snapshot_date": "2026-12-05"
+      },
+      {
+        "url": "https://www.valeo.com/en/regulated-information/",
+        "page_type": "other",
+        "source_type": "archived",
+        "snapshot_date": "2026-12-03"
+      },
+      {
+        "url": "https://www.valeo.com/en/paris-motor-show-2026-valeo-mobility-innovation/",
+        "page_type": "other",
+        "source_type": "archived",
+        "snapshot_date": "2026-12-09"
+      },
+      {
+        "url": "https://www.valeo.com/en/purchasing-strategy/",
+        "page_type": "other",
+        "source_type": "archived",
+        "snapshot_date": "2026-07-22"
+      },
+      {
+        "url": "https://www.valeo.com/en/executive-committee/",
+        "page_type": "other",
+        "source_type": "archived",
+        "snapshot_date": "2026-11-03"
+      },
+      {
+        "url": "https://www.valeo.com/en/brain-division/",
+        "page_type": "other",
+        "source_type": "archived",
+        "snapshot_date": "2026-10-22"
+      },
+      {
+        "url": "https://www.valeo.com/en/decarbonizing-mobility/",
+        "page_type": "other",
+        "source_type": "archived",
+        "snapshot_date": "2026-09-29"
+      },
+      {
+        "url": "https://www.valeo.com/en/open-innovation-ecosystem/",
+        "page_type": "other",
+        "source_type": "archived",
+        "snapshot_date": "2026-07-04"
+      }
+    ],
+    "contact_forms": [
+      {
+        "page_url": "https://www.valeo.com/en/valeo-answer/",
+        "action": "/en/valeo-answer/#wpcf7-f395610-o1",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": true
+      },
+      {
+        "page_url": "https://www.valeo.com/en/valeo-answer-apps/",
+        "action": "/en/valeo-answer-apps/#wpcf7-f395610-o1",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": true
+      },
+      {
+        "page_url": "https://www.valeo.com/en/valeo-answer-vos-middleware/",
+        "action": "/en/valeo-answer-vos-middleware/#wpcf7-f395610-o1",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": true
+      }
+    ],
+    "company_summary": "As a technology company and partner to all automakers and new mobility players, Valeo is innovating to make mobility cleaner, safer and smarter.",
+    "source_urls": [
+      "https://www.valeo.com/en/calendar-and-contacts/",
+      "https://www.valeo.com/en/calendar-media-contacts/",
+      "https://www.valeo.com/en/ethics-and-compliance/",
+      "https://www.valeo.com/en/valeo-compliance-program-zero-tolerance/",
+      "https://www.valeo.com/en/web-valeo-data-protection-statement-and-privacy-notices/",
+      "https://www.valeo.com/en/purchasing-strategy/"
+    ],
+    "reason": "no_named_contacts",
+    "pages_fetched": 110,
+    "keenable_credits_used": 0,
+    "keenable_pages_checked": 0
+  }
+]
