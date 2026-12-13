@@ -1,0 +1,2258 @@
+[
+  {
+    "company_domain": "arcade.com",
+    "company_name": "ARCADE",
+    "website": "https://arcade.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [
+      {
+        "address": "contact@arcade.com",
+        "confidence": "high",
+        "source_url": "https://arcade.com/news/arcade-q1-update-team-built-foundations-ready-opening-for-publishing-partnerships",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": ""
+      },
+      {
+        "address": "privacy@arcade.com",
+        "confidence": "medium",
+        "source_url": "https://arcade.com/privacy-policy",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": ""
+      }
+    ],
+    "role_emails": [
+      "contact@arcade.com",
+      "privacy@arcade.com"
+    ],
+    "email_candidates": [
+      {
+        "address": "a.appointed@arcade.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Alexandre Salem Appointed",
+        "person_title": "President",
+        "source_url": "https://arcade.com/news/arcade-q1-update-team-built-foundations-ready-opening-for-publishing-partnerships",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "a.salem@arcade.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Alexandre Salem",
+        "person_title": "President",
+        "source_url": "https://arcade.com/about-us",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "agent@arcade.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Designated Agent",
+        "person_title": "Owner",
+        "source_url": "https://arcade.com/terms-of-service",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "alexandre.appointed@arcade.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Alexandre Salem Appointed",
+        "person_title": "President",
+        "source_url": "https://arcade.com/news/arcade-q1-update-team-built-foundations-ready-opening-for-publishing-partnerships",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "alexandre.salem@arcade.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Alexandre Salem",
+        "person_title": "President",
+        "source_url": "https://arcade.com/about-us",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "alexandre@arcade.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Alexandre Salem",
+        "person_title": "President",
+        "source_url": "https://arcade.com/about-us",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "alexandre_appointed@arcade.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Alexandre Salem Appointed",
+        "person_title": "President",
+        "source_url": "https://arcade.com/news/arcade-q1-update-team-built-foundations-ready-opening-for-publishing-partnerships",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "alexandre_salem@arcade.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Alexandre Salem",
+        "person_title": "President",
+        "source_url": "https://arcade.com/about-us",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "alexandrea@arcade.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Alexandre Salem Appointed",
+        "person_title": "President",
+        "source_url": "https://arcade.com/news/arcade-q1-update-team-built-foundations-ready-opening-for-publishing-partnerships",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "alexandres@arcade.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Alexandre Salem",
+        "person_title": "President",
+        "source_url": "https://arcade.com/about-us",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "appointed@arcade.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Alexandre Salem Appointed",
+        "person_title": "President",
+        "source_url": "https://arcade.com/news/arcade-q1-update-team-built-foundations-ready-opening-for-publishing-partnerships",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "d.agent@arcade.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Designated Agent",
+        "person_title": "Owner",
+        "source_url": "https://arcade.com/terms-of-service",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "designated.agent@arcade.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Designated Agent",
+        "person_title": "Owner",
+        "source_url": "https://arcade.com/terms-of-service",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "designated@arcade.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Designated Agent",
+        "person_title": "Owner",
+        "source_url": "https://arcade.com/terms-of-service",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "designated_agent@arcade.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Designated Agent",
+        "person_title": "Owner",
+        "source_url": "https://arcade.com/terms-of-service",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "designateda@arcade.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Designated Agent",
+        "person_title": "Owner",
+        "source_url": "https://arcade.com/terms-of-service",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "hiring@arcade.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Opens Hiring",
+        "person_title": "Business Development",
+        "source_url": "https://arcade.com/news/arcade-q1-update-team-built-foundations-ready-opening-for-publishing-partnerships",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "jaiswal@arcade.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Varun Jaiswal",
+        "person_title": "Business Development",
+        "source_url": "https://arcade.com/about-us",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "k.roles@arcade.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Key Roles",
+        "person_title": "Business Development",
+        "source_url": "https://arcade.com/news/arcade-q1-update-team-built-foundations-ready-opening-for-publishing-partnerships",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "key.roles@arcade.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Key Roles",
+        "person_title": "Business Development",
+        "source_url": "https://arcade.com/news/arcade-q1-update-team-built-foundations-ready-opening-for-publishing-partnerships",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "key@arcade.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Key Roles",
+        "person_title": "Business Development",
+        "source_url": "https://arcade.com/news/arcade-q1-update-team-built-foundations-ready-opening-for-publishing-partnerships",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "key_roles@arcade.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Key Roles",
+        "person_title": "Business Development",
+        "source_url": "https://arcade.com/news/arcade-q1-update-team-built-foundations-ready-opening-for-publishing-partnerships",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "keyr@arcade.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Key Roles",
+        "person_title": "Business Development",
+        "source_url": "https://arcade.com/news/arcade-q1-update-team-built-foundations-ready-opening-for-publishing-partnerships",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "material@arcade.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Subject Material",
+        "person_title": "Owner",
+        "source_url": "https://arcade.com/terms-of-service",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "n.unity@arcade.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Native Unity",
+        "person_title": "Owner",
+        "source_url": "https://arcade.com/careers",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "native.unity@arcade.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Native Unity",
+        "person_title": "Owner",
+        "source_url": "https://arcade.com/careers",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "native@arcade.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Native Unity",
+        "person_title": "Owner",
+        "source_url": "https://arcade.com/careers",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "native_unity@arcade.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Native Unity",
+        "person_title": "Owner",
+        "source_url": "https://arcade.com/careers",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "nativeu@arcade.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Native Unity",
+        "person_title": "Owner",
+        "source_url": "https://arcade.com/careers",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "o.hiring@arcade.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Opens Hiring",
+        "person_title": "Business Development",
+        "source_url": "https://arcade.com/news/arcade-q1-update-team-built-foundations-ready-opening-for-publishing-partnerships",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "opens.hiring@arcade.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Opens Hiring",
+        "person_title": "Business Development",
+        "source_url": "https://arcade.com/news/arcade-q1-update-team-built-foundations-ready-opening-for-publishing-partnerships",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "opens@arcade.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Opens Hiring",
+        "person_title": "Business Development",
+        "source_url": "https://arcade.com/news/arcade-q1-update-team-built-foundations-ready-opening-for-publishing-partnerships",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "opens_hiring@arcade.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Opens Hiring",
+        "person_title": "Business Development",
+        "source_url": "https://arcade.com/news/arcade-q1-update-team-built-foundations-ready-opening-for-publishing-partnerships",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "opensh@arcade.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Opens Hiring",
+        "person_title": "Business Development",
+        "source_url": "https://arcade.com/news/arcade-q1-update-team-built-foundations-ready-opening-for-publishing-partnerships",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "roles@arcade.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Key Roles",
+        "person_title": "Business Development",
+        "source_url": "https://arcade.com/news/arcade-q1-update-team-built-foundations-ready-opening-for-publishing-partnerships",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "s.material@arcade.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Subject Material",
+        "person_title": "Owner",
+        "source_url": "https://arcade.com/terms-of-service",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "salem@arcade.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Alexandre Salem",
+        "person_title": "President",
+        "source_url": "https://arcade.com/about-us",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "subject.material@arcade.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Subject Material",
+        "person_title": "Owner",
+        "source_url": "https://arcade.com/terms-of-service",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "subject@arcade.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Subject Material",
+        "person_title": "Owner",
+        "source_url": "https://arcade.com/terms-of-service",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "subject_material@arcade.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Subject Material",
+        "person_title": "Owner",
+        "source_url": "https://arcade.com/terms-of-service",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "subjectm@arcade.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Subject Material",
+        "person_title": "Owner",
+        "source_url": "https://arcade.com/terms-of-service",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "unity@arcade.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Native Unity",
+        "person_title": "Owner",
+        "source_url": "https://arcade.com/careers",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "v.jaiswal@arcade.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Varun Jaiswal",
+        "person_title": "Business Development",
+        "source_url": "https://arcade.com/about-us",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "varun.jaiswal@arcade.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Varun Jaiswal",
+        "person_title": "Business Development",
+        "source_url": "https://arcade.com/about-us",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "varun@arcade.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Varun Jaiswal",
+        "person_title": "Business Development",
+        "source_url": "https://arcade.com/about-us",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "varun_jaiswal@arcade.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Varun Jaiswal",
+        "person_title": "Business Development",
+        "source_url": "https://arcade.com/about-us",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "varunj@arcade.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Varun Jaiswal",
+        "person_title": "Business Development",
+        "source_url": "https://arcade.com/about-us",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_pages": [
+      {
+        "url": "https://arcade.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://arcade.com/contact-us",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://arcade.com/about-us",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://arcade.com/news/arcade-q1-update-team-built-foundations-ready-opening-for-publishing-partnerships",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://arcade.com/",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://arcade.com/games",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://arcade.com/publishing",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://arcade.com/careers",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://arcade.com/news",
+        "page_type": "press",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://arcade.com/privacy-policy",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://arcade.com/terms-of-service",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://arcade.com/opt-out",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://arcade.com/preferences",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [
+      {
+        "page_url": "https://arcade.com/contact-us",
+        "action": "",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      }
+    ],
+    "company_summary": "Arcade is a global game publisher helping studios grow through world-class user acquisition, standout ad creatives and data-driven product strategy.",
+    "source_urls": [
+      "https://arcade.com/news/arcade-q1-update-team-built-foundations-ready-opening-for-publishing-partnerships",
+      "https://arcade.com/publishing",
+      "https://arcade.com/privacy-policy",
+      "https://arcade.com/terms-of-service"
+    ],
+    "reason": "no_named_contacts",
+    "pages_fetched": 38,
+    "keenable_credits_used": 0,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "ayahuasca-ayllu.com",
+    "company_name": "KAJI, INC.",
+    "website": "https://www.ayahuasca-ayllu.com/en/greatmasters",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "identity_domain_mismatch",
+    "pages_fetched": 1
+  },
+  {
+    "company_domain": "bahaproductions.com",
+    "company_name": "BAHA PRODUCTIONS",
+    "website": "https://bahaproductions.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [
+      {
+        "address": "baha@bahaproductions.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Christian Baha",
+        "person_title": "Founder",
+        "source_url": "https://bahaproductions.com/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "c.baha@bahaproductions.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Christian Baha",
+        "person_title": "Founder",
+        "source_url": "https://bahaproductions.com/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "christian.baha@bahaproductions.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Christian Baha",
+        "person_title": "Founder",
+        "source_url": "https://bahaproductions.com/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "christian@bahaproductions.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Christian Baha",
+        "person_title": "Founder",
+        "source_url": "https://bahaproductions.com/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "christian_baha@bahaproductions.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Christian Baha",
+        "person_title": "Founder",
+        "source_url": "https://bahaproductions.com/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "christianb@bahaproductions.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Christian Baha",
+        "person_title": "Founder",
+        "source_url": "https://bahaproductions.com/about",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_pages": [
+      {
+        "url": "https://bahaproductions.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://bahaproductions.com/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://bahaproductions.com/about",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://bahaproductions.com/",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://bahaproductions.com/film",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://bahaproductions.com/news",
+        "page_type": "press",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [
+      {
+        "page_url": "https://bahaproductions.com/contact",
+        "action": "/api/get-discovered",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      }
+    ],
+    "company_summary": "Baha Productions is a film and television production company founded by entrepreneur and investor Christian Baha, producer of I Play Rocky.",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 33,
+    "keenable_credits_used": 6,
+    "keenable_pages_checked": 3
+  },
+  {
+    "company_domain": "toocountry.com",
+    "company_name": "TOO COUNTRY",
+    "website": "https://toocountry.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://toocountry.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://toocountry.com/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://toocountry.com/about",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://toocountry.com/contact/",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://toocountry.com/about/",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://toocountry.com/shop/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://toocountry.com/",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://toocountry.com/category/trucks-gear/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://toocountry.com/category/hunting/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://toocountry.com/category/fishing/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://toocountry.com/category/ranch-farm-life/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://toocountry.com/category/music-barn-parties/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://toocountry.com/category/recipes-cookouts/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://toocountry.com/category/western-style/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://toocountry.com/daily/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://toocountry.com/seasons/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://toocountry.com/meet-the-crew/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://toocountry.com/western-wear-guide-cowboy-boots-hats-belts/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://toocountry.com/cowboy-boot-leathers-exotic-skins-comfort-guide/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://toocountry.com/ranch-luxe-dress-up-country-without-losing-the-dirt/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://toocountry.com/daily/2026-12-12/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://toocountry.com/daily/2026-12-12/#item-1",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://toocountry.com/daily/2026-12-12/#item-2",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://toocountry.com/daily/2026-12-12/#item-3",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://toocountry.com/daily/2026-12-12/#item-4",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://toocountry.com/blog/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://toocountry.com/best-pocket-knife-farm-ranch-work/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://toocountry.com/deer-season-opening-day-checklist/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://toocountry.com/truck-emergency-kit-checklist/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://toocountry.com/photo-credits/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://toocountry.com/affiliate-disclosure/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://toocountry.com/meet-the-crew/#lucy",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://toocountry.com/meet-the-crew/#buck",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://toocountry.com/meet-the-crew/#clayton",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://toocountry.com/meet-the-crew/#josie",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://toocountry.com/meet-the-crew/#sassafras",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://toocountry.com/meet-the-crew/#major",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://toocountry.com/meet-the-crew/#tuck",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://toocountry.com/meet-the-crew/#ma-hattie",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://toocountry.com/meet-the-crew/#gus",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://toocountry.com/meet-the-crew/#dewey",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://toocountry.com/privacy/",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [
+      {
+        "page_url": "https://toocountry.com/contact",
+        "action": "mailto:hello@mooassets.com",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://toocountry.com/contact/",
+        "action": "mailto:hello@mooassets.com",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      }
+    ],
+    "company_summary": "Trucks, gear, hunting, fishing, ranch life, barn parties and cookouts, taken too far\u2122. Guides, gear picks, merch and the TOO COUNTRY\u2122 crew.",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 69,
+    "keenable_credits_used": 3,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "totalfinishingsolutions.com",
+    "company_name": "TOTAL FINISHING SOLUTIONS",
+    "website": "https://totalfinishingsolutions.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [
+      {
+        "address": "crowder@totalfinishingsolutions.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Sarah Crowder",
+        "person_title": "President",
+        "source_url": "https://totalfinishingsolutions.com/about-us",
+        "source_type": "archived",
+        "snapshot_date": "2025-06-18"
+      },
+      {
+        "address": "s.crowder@totalfinishingsolutions.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Sarah Crowder",
+        "person_title": "President",
+        "source_url": "https://totalfinishingsolutions.com/about-us",
+        "source_type": "archived",
+        "snapshot_date": "2025-06-18"
+      },
+      {
+        "address": "sarah.crowder@totalfinishingsolutions.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Sarah Crowder",
+        "person_title": "President",
+        "source_url": "https://totalfinishingsolutions.com/about-us",
+        "source_type": "archived",
+        "snapshot_date": "2025-06-18"
+      },
+      {
+        "address": "sarah@totalfinishingsolutions.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Sarah Crowder",
+        "person_title": "President",
+        "source_url": "https://totalfinishingsolutions.com/about-us",
+        "source_type": "archived",
+        "snapshot_date": "2025-06-18"
+      },
+      {
+        "address": "sarah_crowder@totalfinishingsolutions.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Sarah Crowder",
+        "person_title": "President",
+        "source_url": "https://totalfinishingsolutions.com/about-us",
+        "source_type": "archived",
+        "snapshot_date": "2025-06-18"
+      },
+      {
+        "address": "sarahc@totalfinishingsolutions.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Sarah Crowder",
+        "person_title": "President",
+        "source_url": "https://totalfinishingsolutions.com/about-us",
+        "source_type": "archived",
+        "snapshot_date": "2025-06-18"
+      }
+    ],
+    "contact_pages": [
+      {
+        "url": "https://totalfinishingsolutions.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://totalfinishingsolutions.com/contact-us",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://totalfinishingsolutions.com/about-us",
+        "page_type": "about",
+        "source_type": "archived",
+        "snapshot_date": "2025-06-18"
+      },
+      {
+        "url": "https://totalfinishingsolutions.com/financing-and-leasing",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://totalfinishingsolutions.com/",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://totalfinishingsolutions.com/consumables-for-flatlines",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://totalfinishingsolutions.com/flatline-%26-panel-systems",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://totalfinishingsolutions.com/vd-dynamic-spray-machine",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://totalfinishingsolutions.com/vd-cobra-cnc-type-sprayer",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://totalfinishingsolutions.com/handling-%26-conveyance",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://totalfinishingsolutions.com/conveyors",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://totalfinishingsolutions.com/impregnating-flow-coating",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://totalfinishingsolutions.com/autonomus-carts",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://totalfinishingsolutions.com/robotic-finishing",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://totalfinishingsolutions.com/vacuum-coaters",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://totalfinishingsolutions.com/booth-types%2Ftestimonials",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://totalfinishingsolutions.com/industrial-open-booths",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://totalfinishingsolutions.com/crossflow-booths",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://totalfinishingsolutions.com/downdraft-by-usi-italia",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://totalfinishingsolutions.com/quadraft-downflo-booths-1",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://totalfinishingsolutions.com/side-downflo-booths",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://totalfinishingsolutions.com/powder-coating-booths",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://totalfinishingsolutions.com/paint-mix-rooms-%26-storage",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://totalfinishingsolutions.com/abrasive-blast-%26-recovery",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://totalfinishingsolutions.com/filters-%26-drying-racks",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://totalfinishingsolutions.com/oven-technologies",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://totalfinishingsolutions.com/electric-ir-ovens",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://totalfinishingsolutions.com/gas-ir-ovens",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://totalfinishingsolutions.com/convection-gas-ovens",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://totalfinishingsolutions.com/equipment-repair",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://totalfinishingsolutions.com/powder-coating-systems-1",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://totalfinishingsolutions.com/powder-spray-equipment",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://totalfinishingsolutions.com/mb-robotech",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://totalfinishingsolutions.com/the-tfs-lab",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://totalfinishingsolutions.com/ultra-sonic-cleaning",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://totalfinishingsolutions.com/used-finishing-systems",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://totalfinishingsolutions.com/venders-and-partners-1",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://totalfinishingsolutions.com/m/account",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://totalfinishingsolutions.com/handling-%26-conveyance#e92c8bcc-9a23-47e8-9357-15f9e623858f",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://totalfinishingsolutions.com/handling-%26-conveyance#55466886-5482-4e9b-960c-bd5e49956bbc",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "http://www.totalfinishingsolutions.com/vd-dynamic-spray-machine",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://totalfinishingsolutions.com/robotic-finishing#b5f3743d-cb9e-4440-ada4-f9592b5c8932",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Total Finishing Solutions - Paint Spray Booths, Finishing Systems, Paint Pumps, Spray Equipment, Automation, Robotics, Flatline,, Ovens and Conveyors.",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 70,
+    "keenable_credits_used": 6,
+    "keenable_pages_checked": 3
+  },
+  {
+    "company_domain": "trotsgeaux.com",
+    "company_name": "TROTSGEAUX",
+    "website": "https://trotsgeaux.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://trotsgeaux.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://trotsgeaux.com/revenue-assessment",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://trotsgeaux.com/ai-workflow-testing",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://trotsgeaux.com/start-an-llc/louisiana",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://trotsgeaux.com/industries/hvac",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://trotsgeaux.com/industries/services",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://trotsgeaux.com/industries/professional",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://trotsgeaux.com/industries/healthcare",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://trotsgeaux.com/education/lesson-planning",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://trotsgeaux.com/education/tools",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://trotsgeaux.com/industries/education",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://trotsgeaux.com/industries/data-centers",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://trotsgeaux.com/industries/technology",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://trotsgeaux.com/industries/law",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://trotsgeaux.com/industries/fleet",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://trotsgeaux.com/industries/shipping",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://trotsgeaux.com/.well-known/agent-card.json",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://trotsgeaux.com/industries/restaurant",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://trotsgeaux.com/banking/tools",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://trotsgeaux.com/industries/banking",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://trotsgeaux.com/",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://trotsgeaux.com/startup/draft/terms",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://trotsgeaux.com/privacy",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://trotsgeaux.com/ai-agents",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [
+      {
+        "page_url": "https://trotsgeaux.com",
+        "action": "/web-inquiry",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://trotsgeaux.com/",
+        "action": "/web-inquiry",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      }
+    ],
+    "company_summary": "Start a U.S. LLC with a state-by-state checklist, filing preparation for $0 extra, and a printable bank packet. Explore AI pilots for lead follow-up, appointment booking, and revenue protection testing.",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 52,
+    "keenable_credits_used": 2,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "trustodiant.com",
+    "company_name": "TRUSTODIANT",
+    "website": "https://trustodiant.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://trustodiant.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://trustodiant.com/about",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://trustodiant.com/about/",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://trustodiant.com/",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://trustodiant.com/how-it-works/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://trustodiant.com/for-software-companies/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://trustodiant.com/for-firms/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://trustodiant.com/privacy/",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://trustodiant.com/terms/",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://trustodiant.com/accessibility/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Trustodiant witnesses records from outside the platforms that keep them, so anyone with permission can check that nothing has changed.",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 38,
+    "keenable_credits_used": 2,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "trywattson.com",
+    "company_name": "WATTSON",
+    "website": "https://trywattson.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://trywattson.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://trywattson.com/",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://trywattson.com/#come-funziona",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://trywattson.com/#funzioni",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://trywattson.com/#prezzi",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://trywattson.com/prova",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://trywattson.com/developers",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://trywattson.com/#domande-frequenti",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://trywattson.com/simulatore-luce-gas",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://trywattson.com/software-agenzie-energia",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://trywattson.com/guide/come-leggere-bolletta-luce-gas",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Dalla bolletta alla proposta PDF: estrai i dati con AI, confronta i tuoi listini luce e gas e gestisci clienti e rete vendita. Scopri Wattson e prova la demo.",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 39,
+    "keenable_credits_used": 2,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "unadongames.com",
+    "company_name": "Shota Hori",
+    "website": "https://unadongames.com/flkb/en/index.html",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "identity_domain_mismatch",
+    "pages_fetched": 1
+  },
+  {
+    "company_domain": "veveka.co",
+    "company_name": "VEVE-KA",
+    "website": "https://veveka.co",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://veveka.co",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://veveka.co/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://veveka.co/support",
+        "page_type": "support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://veveka.co/about",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://veveka.co/team",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://veveka.co/contact-us",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://veveka.co/contactus",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://veveka.co/about-us",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://veveka.co/our-team",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://veveka.co/meet-the-team",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://veveka.co/leadership",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://veveka.co/founders",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://veveka.co/people",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://veveka.co/staff",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://veveka.co/press",
+        "page_type": "press",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://veveka.co/media",
+        "page_type": "press",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://veveka.co/help",
+        "page_type": "support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://veveka.co/company",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://veveka.co/who-we-are",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://veveka.co/our-story",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://veveka.co/our-mission",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://veveka.co/get-in-touch",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://veveka.co/reach-us",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://veveka.co/enquiries",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://veveka.co/impressum",
+        "page_type": "press",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://veveka.co/pages/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://veveka.co/pages/contact-us",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://veveka.co/support/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://veveka.co/terms-and-conditions/",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Chapter 1. Tailoring and layers by Karen Blanchard. Launching March 31, 2027.",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 31,
+    "keenable_credits_used": 3,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "waxwane.com",
+    "company_name": "WAX & WANE",
+    "website": "https://waxwane.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://waxwane.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://waxwane.com/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://waxwane.com/cart",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://waxwane.com/",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://waxwane.com/nocturna",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://waxwane.com/portfolio",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [
+      {
+        "page_url": "https://waxwane.com/contact",
+        "action": "",
+        "method": "GET",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      }
+    ],
+    "company_summary": "Official website of recording artist and record producer Waxwane.",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 34,
+    "keenable_credits_used": 6,
+    "keenable_pages_checked": 3
+  },
+  {
+    "company_domain": "wearesensi.com",
+    "company_name": "Sensi group LLC",
+    "website": "https://zona.wearesensi.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [
+      {
+        "address": "info@wearesensi.com",
+        "confidence": "highest",
+        "source_url": "https://zona.wearesensi.com",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "fund policy shipping policy accessibility statement Contact info@wearesensi.com +1 341-345-8846 Subscribe to our newsletter be the first to"
+      }
+    ],
+    "role_emails": [
+      "info@wearesensi.com"
+    ],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://zona.wearesensi.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://zona.wearesensi.com/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://zona.wearesensi.com/support",
+        "page_type": "support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://zona.wearesensi.com/about",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://zona.wearesensi.com/team",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://zona.wearesensi.com/contact-us",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://zona.wearesensi.com/contactus",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://zona.wearesensi.com/about-us",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://zona.wearesensi.com/our-team",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://zona.wearesensi.com/meet-the-team",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://zona.wearesensi.com/leadership",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://zona.wearesensi.com/founders",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://zona.wearesensi.com/people",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://zona.wearesensi.com/staff",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://zona.wearesensi.com/press",
+        "page_type": "press",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://zona.wearesensi.com/media",
+        "page_type": "press",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://zona.wearesensi.com/help",
+        "page_type": "support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://zona.wearesensi.com/company",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://zona.wearesensi.com/who-we-are",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://zona.wearesensi.com/our-story",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://zona.wearesensi.com/our-mission",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://zona.wearesensi.com/get-in-touch",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://zona.wearesensi.com/reach-us",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://zona.wearesensi.com/enquiries",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://zona.wearesensi.com/impressum",
+        "page_type": "press",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://zona.wearesensi.com/pages/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://zona.wearesensi.com/pages/contact-us",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://zona.wearesensi.com/support/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://zona.wearesensi.com/shop",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://zona.wearesensi.com/producto/sensi-box",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://zona.wearesensi.com/producto/blankets",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://zona.wearesensi.com/shop?q=cobija",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://zona.wearesensi.com/producto/hoodie-sensorial?color=Negro&tejido=Heavy%20Cotton",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://zona.wearesensi.com/shop?q=hoodie",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Descubre la SENSI Box: pulsera de vibraci\u00f3n, almohadilla t\u00e9rmica, herramientas de enfoque y audios guiados para calmar el estr\u00e9s y regular tus emociones.",
+    "source_urls": [
+      "https://zona.wearesensi.com",
+      "https://zona.wearesensi.com/about-us",
+      "https://zona.wearesensi.com/shop",
+      "https://zona.wearesensi.com/producto/sensi-box",
+      "https://zona.wearesensi.com/producto/blankets",
+      "https://zona.wearesensi.com/shop?q=cobija",
+      "https://zona.wearesensi.com/producto/hoodie-sensorial?color=Negro&tejido=Heavy%20Cotton",
+      "https://zona.wearesensi.com/shop?q=hoodie"
+    ],
+    "reason": "no_named_contacts",
+    "pages_fetched": 34,
+    "keenable_credits_used": 0,
+    "keenable_pages_checked": 0
+  }
+]
