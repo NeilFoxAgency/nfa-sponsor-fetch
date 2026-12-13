@@ -1,0 +1,2604 @@
+[
+  {
+    "company_domain": "aisatsu.co",
+    "company_name": "Typeness",
+    "website": "https://aisatsu.co/typeness/",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "identity_domain_mismatch",
+    "pages_fetched": 1
+  },
+  {
+    "company_domain": "clemii.com",
+    "company_name": "Clemii",
+    "website": "https://clemii.com/",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [
+      {
+        "address": "5@c.rkl",
+        "confidence": "high",
+        "source_url": "https://clemii.com/download?from=%2F",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "a\"\u0013$\ufffdq\ufffd\ufffd]\ufffd\ufffd\ufffdY&\ufffdW|#\ufffd\u07f8\ufffd\ufffd\ufffd\u000e\ufffd AF\ufffd\ufffd f*E\ufffd\ufffd\ufffd2\ufffd\ufffd9Nnf:\ufffd\ufffd\u0486k \ufffd\ufffdr\ufffd4B\ufffd\ufffd\ufffd\ufffd\ufffdW\ufffdkZ\b\ufffd\ufffd\ufffd\ufffdmi)\ufffdH\ufffd\ufffd=\u000e\ufffd\ufffd\ufffd\ufffdk4\ufffd3\ufffd\ufffd \ufffd\ufffd\ufffd\u0010b\ufffd\ufffd?\ufffd\u0019%\u0007`I~\"?\ufffdYgn\ufffdo\ufffd\u07e2\u0006\ufffd\ufffd\ufffd\ufffd\ufffd>(\u0012\ufffd\ufffdA"
+      },
+      {
+        "address": "b@l.kj",
+        "confidence": "high",
+        "source_url": "https://clemii.com/download?from=%2F",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "\ufffd\ufffd\u0013\ufffd\u0018\u0507u\ufffd\ufffd\ufffd:\u0572\u06d5\ufffd\ufffd\ufffd\ufffd\ufffd\ufffdz)\u0005D\u0016\ufffd\ufffd\u0011<\ufffdl\ufffd\ufffd\ufffdK\u001a`\u007f'\ufffd\ufffdZ\ufffdIg\ufffd\ufffd\u02cabf\ufffd.\ufffd\ufffd~\ufffdv\ufffd9~o\ufffd\ufffd\ufffd\u0007<`\u0007h\ufffd\ufffd\ufffdp\ufffdu\ufffd\ufffd\ufffd\ufffd-)hf\ufffdL\ufffd\ufffd\ufffd\ufffd\ufffdt\ufffd\ufffd$Z\ufffd\ufffd\ufffd \ufffd\ufffd6\ufffdg!}G:\u0006kl \ufffdq43\ufffd%\ufffd\ufffd\ufffd\ufffd\ufffd\ub30b\ufffd\u0014}"
+      },
+      {
+        "address": "hello@clemii.com",
+        "confidence": "medium",
+        "source_url": "https://clemii.com/",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": ""
+      }
+    ],
+    "role_emails": [
+      "5@c.rkl",
+      "b@l.kj",
+      "hello@clemii.com"
+    ],
+    "email_candidates": [
+      {
+        "address": "c.kressmann@clemii.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Clemens Kressmann",
+        "person_title": "Founder",
+        "source_url": "https://clemii.com/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "clemens.kressmann@clemii.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Clemens Kressmann",
+        "person_title": "Founder",
+        "source_url": "https://clemii.com/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "clemens@clemii.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Clemens Kressmann",
+        "person_title": "Founder",
+        "source_url": "https://clemii.com/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "clemens_kressmann@clemii.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Clemens Kressmann",
+        "person_title": "Founder",
+        "source_url": "https://clemii.com/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "clemensk@clemii.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Clemens Kressmann",
+        "person_title": "Founder",
+        "source_url": "https://clemii.com/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "kressmann@clemii.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Clemens Kressmann",
+        "person_title": "Founder",
+        "source_url": "https://clemii.com/about",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_pages": [
+      {
+        "url": "https://clemii.com/",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://clemii.com/about",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://clemii.com/impressum",
+        "page_type": "press",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://clemii.com/download?from=%2F",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://clemii.com/verified-messages",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://clemii.com/releases",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://clemii.com/de",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://clemii.com/blog",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://clemii.com/blog/editorial-policy",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://clemii.com/datenschutz",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Free, open-source voice dictation for Mac. Write across your apps with local AI, personal writing styles and a beta assistant. Built for Apple silicon.",
+    "source_urls": [
+      "https://clemii.com/",
+      "https://clemii.com/about",
+      "https://clemii.com/impressum",
+      "https://clemii.com/download?from=%2F",
+      "https://clemii.com/verified-messages",
+      "https://clemii.com/releases",
+      "https://clemii.com/de",
+      "https://clemii.com/blog",
+      "https://clemii.com/blog/editorial-policy",
+      "https://clemii.com/datenschutz"
+    ],
+    "reason": "no_named_contacts",
+    "pages_fetched": 36,
+    "keenable_credits_used": 0,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "histolumo.com",
+    "company_name": "Histolumo",
+    "website": "https://www.histolumo.com/",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [
+      {
+        "address": "support@histolumo.com",
+        "confidence": "highest",
+        "source_url": "https://www.histolumo.com/support",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "say hello? We'd love to hear from you. Drop us a line at support@histolumo.com and we'll get back to you as soon as we can. \u2190 Back to Ho"
+      }
+    ],
+    "role_emails": [
+      "support@histolumo.com"
+    ],
+    "email_candidates": [
+      {
+        "address": "death@histolumo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "The Death",
+        "person_title": "Founder",
+        "source_url": "https://www.histolumo.com/history",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "f.king@histolumo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "First King",
+        "person_title": "Founder",
+        "source_url": "https://www.histolumo.com/characters",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "first.king@histolumo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "First King",
+        "person_title": "Founder",
+        "source_url": "https://www.histolumo.com/characters",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "first@histolumo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "First King",
+        "person_title": "Founder",
+        "source_url": "https://www.histolumo.com/characters",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "first_king@histolumo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "First King",
+        "person_title": "Founder",
+        "source_url": "https://www.histolumo.com/characters",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "firstk@histolumo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "First King",
+        "person_title": "Founder",
+        "source_url": "https://www.histolumo.com/characters",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "king@histolumo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "First King",
+        "person_title": "Founder",
+        "source_url": "https://www.histolumo.com/characters",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "rome@histolumo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "When Rome",
+        "person_title": "Founder",
+        "source_url": "https://www.histolumo.com/history",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "t.death@histolumo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "The Death",
+        "person_title": "Founder",
+        "source_url": "https://www.histolumo.com/history",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "the.death@histolumo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "The Death",
+        "person_title": "Founder",
+        "source_url": "https://www.histolumo.com/history",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "the@histolumo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "The Death",
+        "person_title": "Founder",
+        "source_url": "https://www.histolumo.com/history",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "the_death@histolumo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "The Death",
+        "person_title": "Founder",
+        "source_url": "https://www.histolumo.com/history",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "thed@histolumo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "The Death",
+        "person_title": "Founder",
+        "source_url": "https://www.histolumo.com/history",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "w.rome@histolumo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "When Rome",
+        "person_title": "Founder",
+        "source_url": "https://www.histolumo.com/history",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "when.rome@histolumo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "When Rome",
+        "person_title": "Founder",
+        "source_url": "https://www.histolumo.com/history",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "when@histolumo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "When Rome",
+        "person_title": "Founder",
+        "source_url": "https://www.histolumo.com/history",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "when_rome@histolumo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "When Rome",
+        "person_title": "Founder",
+        "source_url": "https://www.histolumo.com/history",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "whenr@histolumo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "When Rome",
+        "person_title": "Founder",
+        "source_url": "https://www.histolumo.com/history",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_pages": [
+      {
+        "url": "https://www.histolumo.com/",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.histolumo.com/support",
+        "page_type": "support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.histolumo.com/history",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.histolumo.com/characters",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.histolumo.com/terms",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.histolumo.com/privacy",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "The learn history app for adults. Lumo, an immortal wolf, tells Ancient Rome, Egypt and the Greek myths of the Trojan War as dramatic audio stories with quizzes.",
+    "source_urls": [
+      "https://www.histolumo.com/support",
+      "https://www.histolumo.com/terms",
+      "https://www.histolumo.com/privacy"
+    ],
+    "reason": "no_named_contacts",
+    "pages_fetched": 32,
+    "keenable_credits_used": 0,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "juw12.github.io",
+    "company_name": "Teduh",
+    "website": "https://juw12.github.io/teduh/",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "identity_domain_mismatch",
+    "pages_fetched": 1
+  },
+  {
+    "company_domain": "kaeso.app",
+    "company_name": "Kaeso",
+    "website": "https://kaeso.app/",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [
+      {
+        "address": "mail@kaeso.app",
+        "confidence": "highest",
+        "source_url": "https://kaeso.app/",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "2026 Devin Oldenburg (Logicplanes). Kaeso is MIT licensed. mail@kaeso.app English Deutsch \u7b80\u4f53\u4e2d\u6587"
+      }
+    ],
+    "role_emails": [
+      "mail@kaeso.app"
+    ],
+    "email_candidates": [
+      {
+        "address": "a.okafor@kaeso.app",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Ada Okafor",
+        "person_title": "Owner",
+        "source_url": "https://kaeso.app/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "ada.okafor@kaeso.app",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Ada Okafor",
+        "person_title": "Owner",
+        "source_url": "https://kaeso.app/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "ada@kaeso.app",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Ada Okafor",
+        "person_title": "Owner",
+        "source_url": "https://kaeso.app/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "ada_okafor@kaeso.app",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Ada Okafor",
+        "person_title": "Owner",
+        "source_url": "https://kaeso.app/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "adao@kaeso.app",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Ada Okafor",
+        "person_title": "Owner",
+        "source_url": "https://kaeso.app/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "d.logicplanes@kaeso.app",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Devin Oldenburg (Logicplanes)",
+        "person_title": "Founder",
+        "source_url": "https://kaeso.app/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "devin.logicplanes@kaeso.app",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Devin Oldenburg (Logicplanes)",
+        "person_title": "Founder",
+        "source_url": "https://kaeso.app/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "devin@kaeso.app",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Devin Oldenburg (Logicplanes)",
+        "person_title": "Founder",
+        "source_url": "https://kaeso.app/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "devin_logicplanes@kaeso.app",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Devin Oldenburg (Logicplanes)",
+        "person_title": "Founder",
+        "source_url": "https://kaeso.app/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "devinl@kaeso.app",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Devin Oldenburg (Logicplanes)",
+        "person_title": "Founder",
+        "source_url": "https://kaeso.app/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "logicplanes@kaeso.app",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Devin Oldenburg (Logicplanes)",
+        "person_title": "Founder",
+        "source_url": "https://kaeso.app/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "okafor@kaeso.app",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Ada Okafor",
+        "person_title": "Owner",
+        "source_url": "https://kaeso.app/",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_pages": [
+      {
+        "url": "https://kaeso.app/",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://kaeso.app/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://kaeso.app/impressum",
+        "page_type": "press",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://kaeso.app/orgs/northwind/projects/support",
+        "page_type": "support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://kaeso.app/pricing",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://kaeso.app/gateway",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://kaeso.app/console",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://kaeso.app/providers",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://kaeso.app/security",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://kaeso.app/desktop",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://kaeso.app/download",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://kaeso.app/compare",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://kaeso.app/benchmarks",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://kaeso.app/benchmarks/method",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://kaeso.app/benchmarks/releases",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://kaeso.app/compare/litellm",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://kaeso.app/compare/bifrost",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://kaeso.app/compare/portkey",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://kaeso.app/compare/helicone",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://kaeso.app/compare/kong-ai-gateway",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://kaeso.app/compare/agent-router",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://kaeso.app/compare/openrouter",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://kaeso.app/compare/cloudflare-ai-gateway",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://kaeso.app/articles",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://kaeso.app/changelog",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://kaeso.app/articles/kaeso-0-9-0",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://kaeso.app/articles/kaeso-0-8-1",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://kaeso.app/articles/kaeso-0-8-0",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://kaeso.app/articles/choose-a-kaeso-desktop-installer",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://kaeso.app/orgs/northwind",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://kaeso.app/orgs/northwind/analytics",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://kaeso.app/orgs/northwind/projects",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://kaeso.app/orgs/northwind/providers",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://kaeso.app/orgs/northwind/mcp-servers",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://kaeso.app/orgs/northwind/projects/checkout",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://kaeso.app/orgs/northwind/projects/search",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://kaeso.app/orgs/northwind/projects/research",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://kaeso.app/orgs/northwind/projects/internal",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://kaeso.app/settings/orgs/northwind/members",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://kaeso.app/settings/orgs/northwind/audit-log",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://kaeso.app/orgs/northwind/projects/checkout/models",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://kaeso.app/articles/what-kaeso-0-8-0-benchmark-measured",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://kaeso.app/datenschutz",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://kaeso.app/de",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://kaeso.app/zh-CN",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [
+      {
+        "page_url": "https://kaeso.app/contact",
+        "action": "",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      }
+    ],
+    "company_summary": "Kaeso is an open-source AI gateway you run yourself, so applications talk to one API while you keep provider keys, routing and usage under your control.",
+    "source_urls": [
+      "https://kaeso.app/",
+      "https://kaeso.app/contact",
+      "https://kaeso.app/impressum",
+      "https://kaeso.app/orgs/northwind/projects/support",
+      "https://kaeso.app/pricing",
+      "https://kaeso.app/gateway",
+      "https://kaeso.app/console",
+      "https://kaeso.app/providers",
+      "https://kaeso.app/security",
+      "https://kaeso.app/desktop",
+      "https://kaeso.app/download",
+      "https://kaeso.app/compare",
+      "https://kaeso.app/benchmarks",
+      "https://kaeso.app/benchmarks/method",
+      "https://kaeso.app/benchmarks/releases",
+      "https://kaeso.app/compare/litellm",
+      "https://kaeso.app/compare/bifrost",
+      "https://kaeso.app/compare/portkey",
+      "https://kaeso.app/compare/helicone",
+      "https://kaeso.app/compare/kong-ai-gateway",
+      "https://kaeso.app/compare/agent-router",
+      "https://kaeso.app/compare/openrouter",
+      "https://kaeso.app/compare/cloudflare-ai-gateway",
+      "https://kaeso.app/articles",
+      "https://kaeso.app/changelog",
+      "https://kaeso.app/articles/kaeso-0-9-0",
+      "https://kaeso.app/articles/kaeso-0-8-1",
+      "https://kaeso.app/articles/kaeso-0-8-0",
+      "https://kaeso.app/articles/choose-a-kaeso-desktop-installer",
+      "https://kaeso.app/orgs/northwind",
+      "https://kaeso.app/orgs/northwind/analytics",
+      "https://kaeso.app/orgs/northwind/projects",
+      "https://kaeso.app/orgs/northwind/providers",
+      "https://kaeso.app/orgs/northwind/mcp-servers",
+      "https://kaeso.app/orgs/northwind/projects/checkout",
+      "https://kaeso.app/orgs/northwind/projects/search",
+      "https://kaeso.app/orgs/northwind/projects/research",
+      "https://kaeso.app/orgs/northwind/projects/internal",
+      "https://kaeso.app/settings/orgs/northwind/members",
+      "https://kaeso.app/settings/orgs/northwind/audit-log",
+      "https://kaeso.app/orgs/northwind/projects/checkout/models",
+      "https://kaeso.app/articles/what-kaeso-0-8-0-benchmark-measured",
+      "https://kaeso.app/datenschutz",
+      "https://kaeso.app/de",
+      "https://kaeso.app/zh-CN"
+    ],
+    "reason": "no_named_contacts",
+    "pages_fetched": 70,
+    "keenable_credits_used": 0,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "lifepeekai.com",
+    "company_name": "LIFEPEEK AI",
+    "website": "https://lifepeekai.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [
+      {
+        "address": "info@lifepeekai.com",
+        "confidence": "highest",
+        "source_url": "https://lifepeekai.com",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "bout LifePeekAI apps and books? We'd love to hear from you. info@lifepeekai.com Email LifePeekAI Stay in the loop Choose which LifePeekAI e"
+      }
+    ],
+    "role_emails": [
+      "info@lifepeekai.com"
+    ],
+    "email_candidates": [
+      {
+        "address": "lori@lifepeekai.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Michelle Lori",
+        "person_title": "Founder",
+        "source_url": "https://lifepeekai.com/about-us",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "m.lori@lifepeekai.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Michelle Lori",
+        "person_title": "Founder",
+        "source_url": "https://lifepeekai.com/about-us",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "michelle.lori@lifepeekai.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Michelle Lori",
+        "person_title": "Founder",
+        "source_url": "https://lifepeekai.com/about-us",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "michelle@lifepeekai.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Michelle Lori",
+        "person_title": "Founder",
+        "source_url": "https://lifepeekai.com/about-us",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "michelle_lori@lifepeekai.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Michelle Lori",
+        "person_title": "Founder",
+        "source_url": "https://lifepeekai.com/about-us",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "michellel@lifepeekai.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Michelle Lori",
+        "person_title": "Founder",
+        "source_url": "https://lifepeekai.com/about-us",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_pages": [
+      {
+        "url": "https://lifepeekai.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://lifepeekai.com/about-us",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.lifepeekai.com/about-us",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.lifepeekai.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.lifepeekai.com/flippeek",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.lifepeekai.com/lifepeek-pets",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.lifepeekai.com/ai-agents",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.lifepeekai.com/books",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.lifepeekai.com/carepeek",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.lifepeekai.com/shop",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.lifepeekai.com/follow-us",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.lifepeekai.com/terms",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.lifepeekai.com/flippeek-nda",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.lifepeekai.com/book-online",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.lifepeekai.com/flippeek-beta",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.lifepeekai.com/lifepeek-pets#Watch%20LifePeek%20Pets",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.lifepeekai.com/free-pet-profile",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.lifepeekai.com/custom-pet-videos",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.lifepeekai.com/books#comp-mwgpdfvw",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.lifepeekai.com/product-page/ai-agent-foundations-for-beginners-guide-workbook-sections-1-4",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.lifepeekai.com/booking-calendar/free-discovery-call-done-for-you-ai-agents",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.lifepeekai.com/email-signup-privacy",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.lifepeekai.com/privacy",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [
+      {
+        "page_url": "https://www.lifepeekai.com/flippeek-beta",
+        "action": "",
+        "method": "GET",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      }
+    ],
+    "company_summary": "Explore LifePeekAI digital books, pet care resources and practical apps, including FlipPeek reseller tools and CarePeek continuity-of-care tools in development.",
+    "source_urls": [
+      "https://lifepeekai.com",
+      "https://lifepeekai.com/about-us",
+      "https://www.lifepeekai.com/about-us",
+      "https://www.lifepeekai.com",
+      "https://www.lifepeekai.com/flippeek",
+      "https://www.lifepeekai.com/lifepeek-pets",
+      "https://www.lifepeekai.com/ai-agents",
+      "https://www.lifepeekai.com/books",
+      "https://www.lifepeekai.com/carepeek",
+      "https://www.lifepeekai.com/shop",
+      "https://www.lifepeekai.com/follow-us",
+      "https://www.lifepeekai.com/terms",
+      "https://www.lifepeekai.com/flippeek-nda",
+      "https://www.lifepeekai.com/book-online",
+      "https://www.lifepeekai.com/flippeek-beta",
+      "https://www.lifepeekai.com/lifepeek-pets#Watch%20LifePeek%20Pets",
+      "https://www.lifepeekai.com/free-pet-profile",
+      "https://www.lifepeekai.com/custom-pet-videos",
+      "https://www.lifepeekai.com/books#comp-mwgpdfvw",
+      "https://www.lifepeekai.com/product-page/ai-agent-foundations-for-beginners-guide-workbook-sections-1-4",
+      "https://www.lifepeekai.com/booking-calendar/free-discovery-call-done-for-you-ai-agents",
+      "https://www.lifepeekai.com/email-signup-privacy",
+      "https://www.lifepeekai.com/privacy"
+    ],
+    "reason": "no_named_contacts",
+    "pages_fetched": 49,
+    "keenable_credits_used": 0,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "lograker.app",
+    "company_name": "Lograker",
+    "website": "https://lograker.app/",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://lograker.app/",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://lograker.app/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://lograker.app/about",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://lograker.app/press",
+        "page_type": "press",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://lograker.app/docs/sources-ssh#connection-management",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://lograker.app/buy/teams",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://lograker.app/docs/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://lograker.app/changelog",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://lograker.app/blog/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://lograker.app/download",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://lograker.app/docs/sources-ssh",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://lograker.app/docs/streams-journald",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://lograker.app/docs/sources-local",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://lograker.app/docs/streams-folder",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://lograker.app/docs/streams-unified-log",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://lograker.app/docs/sources-ec2",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://lograker.app/docs/sources-ecs",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://lograker.app/docs/sources-lambda",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://lograker.app/docs/sources-aws",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://lograker.app/docs/sources-s3",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://lograker.app/docs/streams-s3#format",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://lograker.app/docs/sources-gcp-firebase",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://lograker.app/docs/streams-gcp#resource",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://lograker.app/docs/sources-supabase",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://lograker.app/features#trace",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://lograker.app/docs/monitors",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://lograker.app/docs/settings-mcp#allowing-agents",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://lograker.app/docs/apple-tv",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://lograker.app/privacy",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://lograker.app/features",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://lograker.app/docs/shortcuts",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://lograker.app/docs/shortcuts#ask-siri",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://lograker.app/docs/shortcuts#all-actions",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://lograker.app/docs/shortcuts#spotlight",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://lograker.app/docs/shortcuts#suggestions",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://lograker.app/docs/monitors#widget",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://lograker.app/docs/monitors#notifications",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://lograker.app/docs/sources-local#quick-add",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://lograker.app/docs/settings-general#launch-at-login",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://lograker.app/docs/icloud-sync",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://lograker.app/docs/icloud-sync#how-credentials-are-protected",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://lograker.app/docs/settings-general#appearance",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://lograker.app/docs/settings-accessibility#reduce-motion",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://lograker.app/account",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://lograker.app/buy/yearly",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://lograker.app/buy/lifetime",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://lograker.app/terms",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "A fast, native macOS log viewer. Live-tail SSH, local files, Amazon EC2, Amazon ECS, AWS Lambda, Amazon CloudWatch, Amazon S3, Supabase, and Firebase logs. Built-in SSH terminal and MCP server for AI agents.",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 73,
+    "keenable_credits_used": 5,
+    "keenable_pages_checked": 3
+  },
+  {
+    "company_domain": "verostocks.com",
+    "company_name": "Vero",
+    "website": "https://www.verostocks.com/",
+    "status": "found",
+    "contacts": [
+      {
+        "name": "Oliver Yuann",
+        "title": "Founder",
+        "email": "oliveryuann@verostocks.com",
+        "source_url": "https://www.verostocks.com/about"
+      }
+    ],
+    "people": [
+      {
+        "name": "Oliver Yuann",
+        "title": "Founder",
+        "email": "oliveryuann@verostocks.com",
+        "source_url": "https://www.verostocks.com/about"
+      }
+    ],
+    "emails": [
+      {
+        "address": "billing@verostocks.com",
+        "confidence": "highest",
+        "source_url": "https://www.verostocks.com/contact",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "acy@verostocks.com Billing Invoices, refunds, plan changes. billing@verostocks.com Before you write, the FAQ may already answer it. Read the F"
+      },
+      {
+        "address": "bugs@verostocks.com",
+        "confidence": "highest",
+        "source_url": "https://www.verostocks.com/contact",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "ts Found something broken? Include a screenshot if you can. bugs@verostocks.com Privacy & security Data requests, deletion, vulnerability d"
+      },
+      {
+        "address": "hello@verostocks.com",
+        "confidence": "highest",
+        "source_url": "https://www.verostocks.com/",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "rms of Use . Prices are end of day, never live. Support: hello@verostocks.com \u00a9 2026 Vero Cookies and tracking Vero always uses essenti"
+      },
+      {
+        "address": "oliveryuann@verostocks.com",
+        "confidence": "highest",
+        "source_url": "https://www.verostocks.com/about",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "shapes what Vero becomes. Oliver Yuann , Founder Say hi : oliveryuann@verostocks.com One calm place to understand the stocks you own. Vero reads"
+      },
+      {
+        "address": "privacy@verostocks.com",
+        "confidence": "highest",
+        "source_url": "https://www.verostocks.com/contact",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "security Data requests, deletion, vulnerability disclosure. privacy@verostocks.com Billing Invoices, refunds, plan changes. billing@verostocks"
+      },
+      {
+        "address": "mailto:oliveryuann@verostocks.com",
+        "confidence": "high",
+        "source_url": "https://www.verostocks.com/about",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": ""
+      }
+    ],
+    "role_emails": [
+      "billing@verostocks.com",
+      "bugs@verostocks.com",
+      "hello@verostocks.com",
+      "mailto:oliveryuann@verostocks.com",
+      "privacy@verostocks.com"
+    ],
+    "email_candidates": [
+      {
+        "address": "a.yuann@verostocks.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "About Oliver Yuann",
+        "person_title": "Founder",
+        "source_url": "https://www.verostocks.com/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "about.yuann@verostocks.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "About Oliver Yuann",
+        "person_title": "Founder",
+        "source_url": "https://www.verostocks.com/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "about@verostocks.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "About Oliver Yuann",
+        "person_title": "Founder",
+        "source_url": "https://www.verostocks.com/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "about_yuann@verostocks.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "About Oliver Yuann",
+        "person_title": "Founder",
+        "source_url": "https://www.verostocks.com/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "abouty@verostocks.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "About Oliver Yuann",
+        "person_title": "Founder",
+        "source_url": "https://www.verostocks.com/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "f.yuann@verostocks.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Founder: Oliver Yuann",
+        "person_title": "Founder",
+        "source_url": "https://www.verostocks.com/sitemap",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "founder.yuann@verostocks.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Founder: Oliver Yuann",
+        "person_title": "Founder",
+        "source_url": "https://www.verostocks.com/sitemap",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "founder@verostocks.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Founder: Oliver Yuann",
+        "person_title": "Founder",
+        "source_url": "https://www.verostocks.com/sitemap",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "founder_yuann@verostocks.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Founder: Oliver Yuann",
+        "person_title": "Founder",
+        "source_url": "https://www.verostocks.com/sitemap",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "foundery@verostocks.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Founder: Oliver Yuann",
+        "person_title": "Founder",
+        "source_url": "https://www.verostocks.com/sitemap",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "m.vero@verostocks.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "More about Vero",
+        "person_title": "Founder",
+        "source_url": "https://www.verostocks.com/how-vero-works",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "more.vero@verostocks.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "More about Vero",
+        "person_title": "Founder",
+        "source_url": "https://www.verostocks.com/how-vero-works",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "more@verostocks.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "More about Vero",
+        "person_title": "Founder",
+        "source_url": "https://www.verostocks.com/how-vero-works",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "more_vero@verostocks.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "More about Vero",
+        "person_title": "Founder",
+        "source_url": "https://www.verostocks.com/how-vero-works",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "morev@verostocks.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "More about Vero",
+        "person_title": "Founder",
+        "source_url": "https://www.verostocks.com/how-vero-works",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "o.yuann@verostocks.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Oliver Yuann",
+        "person_title": "Founder",
+        "source_url": "https://www.verostocks.com/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "oliver.yuann@verostocks.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Oliver Yuann",
+        "person_title": "Founder",
+        "source_url": "https://www.verostocks.com/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "oliver@verostocks.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Oliver Yuann",
+        "person_title": "Founder",
+        "source_url": "https://www.verostocks.com/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "oliver_yuann@verostocks.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Oliver Yuann",
+        "person_title": "Founder",
+        "source_url": "https://www.verostocks.com/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "olivery@verostocks.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Oliver Yuann",
+        "person_title": "Founder",
+        "source_url": "https://www.verostocks.com/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "vero@verostocks.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "More about Vero",
+        "person_title": "Founder",
+        "source_url": "https://www.verostocks.com/how-vero-works",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "yuann@verostocks.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Oliver Yuann",
+        "person_title": "Founder",
+        "source_url": "https://www.verostocks.com/",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_pages": [
+      {
+        "url": "https://www.verostocks.com/",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.verostocks.com/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.verostocks.com/about",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.verostocks.com/company/INTC",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.verostocks.com/company/NFLX",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.verostocks.com/company/V",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.verostocks.com/company/AAPL",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.verostocks.com/company/AMZN",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.verostocks.com/company/KO",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.verostocks.com/how-vero-works",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.verostocks.com/models",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.verostocks.com/pricing",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.verostocks.com/blog",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.verostocks.com/download",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.verostocks.com/auth?mode=signin",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.verostocks.com/auth?mode=signup",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.verostocks.com/watchlist",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.verostocks.com/alerts",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.verostocks.com/data-sources",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.verostocks.com/agents",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.verostocks.com/how-vero-works#accuracy",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.verostocks.com/resources",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.verostocks.com/ai-investing-assistant",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.verostocks.com/stock-alerts",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.verostocks.com/ai-stock-news-summary",
+        "page_type": "press",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.verostocks.com/sec-filing-summaries",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.verostocks.com/investment-thesis-tracker",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.verostocks.com/earnings-analysis",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.verostocks.com/stocks",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.verostocks.com/faq",
+        "page_type": "support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.verostocks.com/learn",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.verostocks.com/sitemap",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.verostocks.com/careers",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.verostocks.com/terms",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.verostocks.com/privacy",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.verostocks.com/cookies",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.verostocks.com/disclaimer",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [
+      {
+        "page_url": "https://www.verostocks.com/contact",
+        "action": "",
+        "method": "GET",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      }
+    ],
+    "company_summary": "Company research, SEC filings, earnings dates, scored news and alerts, your investment thesis and an AI investing copilot in one place. Free plan, no card.",
+    "source_urls": [
+      "https://www.verostocks.com/",
+      "https://www.verostocks.com/contact",
+      "https://www.verostocks.com/about",
+      "https://www.verostocks.com/company/INTC",
+      "https://www.verostocks.com/company/NFLX",
+      "https://www.verostocks.com/company/V",
+      "https://www.verostocks.com/company/AAPL",
+      "https://www.verostocks.com/company/AMZN",
+      "https://www.verostocks.com/company/KO",
+      "https://www.verostocks.com/how-vero-works",
+      "https://www.verostocks.com/models",
+      "https://www.verostocks.com/pricing",
+      "https://www.verostocks.com/blog",
+      "https://www.verostocks.com/download",
+      "https://www.verostocks.com/auth?mode=signin",
+      "https://www.verostocks.com/auth?mode=signup",
+      "https://www.verostocks.com/watchlist",
+      "https://www.verostocks.com/alerts",
+      "https://www.verostocks.com/data-sources",
+      "https://www.verostocks.com/agents",
+      "https://www.verostocks.com/how-vero-works#accuracy",
+      "https://www.verostocks.com/resources",
+      "https://www.verostocks.com/ai-investing-assistant",
+      "https://www.verostocks.com/stock-alerts",
+      "https://www.verostocks.com/ai-stock-news-summary",
+      "https://www.verostocks.com/sec-filing-summaries",
+      "https://www.verostocks.com/investment-thesis-tracker",
+      "https://www.verostocks.com/earnings-analysis",
+      "https://www.verostocks.com/stocks",
+      "https://www.verostocks.com/faq",
+      "https://www.verostocks.com/learn",
+      "https://www.verostocks.com/sitemap",
+      "https://www.verostocks.com/careers",
+      "https://www.verostocks.com/terms",
+      "https://www.verostocks.com/privacy",
+      "https://www.verostocks.com/cookies",
+      "https://www.verostocks.com/disclaimer"
+    ],
+    "reason": null,
+    "pages_fetched": 62,
+    "keenable_credits_used": 0,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "whop.site",
+    "company_name": "50% commission for affiliates!",
+    "website": "https://whop.site",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "identity_domain_mismatch",
+    "pages_fetched": 2
+  },
+  {
+    "company_domain": "whounfollowed.co",
+    "company_name": "I built a tool that tells you who unfollowed you on Instagram (free, no login)",
+    "website": "https://whounfollowed.co",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [
+      {
+        "address": "hello@whounfollowed.co",
+        "confidence": "highest",
+        "source_url": "https://whounfollowed.co/contact",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "al ) Your email Message Send message Prefer email directly? hello@whounfollowed.co Copy email address or open in mail app Bug reports : Ackno"
+      }
+    ],
+    "role_emails": [
+      "hello@whounfollowed.co"
+    ],
+    "email_candidates": [
+      {
+        "address": "a.kilic@whounfollowed.co",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Alan Kilic",
+        "person_title": null,
+        "source_url": "https://whounfollowed.co/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "alan.kilic@whounfollowed.co",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Alan Kilic",
+        "person_title": null,
+        "source_url": "https://whounfollowed.co/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "alan@whounfollowed.co",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Alan Kilic",
+        "person_title": null,
+        "source_url": "https://whounfollowed.co/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "alan_kilic@whounfollowed.co",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Alan Kilic",
+        "person_title": null,
+        "source_url": "https://whounfollowed.co/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "alank@whounfollowed.co",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Alan Kilic",
+        "person_title": null,
+        "source_url": "https://whounfollowed.co/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "kilic@whounfollowed.co",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Alan Kilic",
+        "person_title": null,
+        "source_url": "https://whounfollowed.co/about",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_pages": [
+      {
+        "url": "https://whounfollowed.co",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://whounfollowed.co/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://whounfollowed.co/about",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://whounfollowed.co/",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://whounfollowed.co/how-to-export",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://whounfollowed.co/privacy",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://whounfollowed.co/#coach",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://whounfollowed.co/pricing",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://whounfollowed.co/instagram",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://whounfollowed.co/threads",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://whounfollowed.co/tiktok",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://whounfollowed.co/instagram-coach",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://whounfollowed.co/instagram-updates",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://whounfollowed.co/compare",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://whounfollowed.co/what-is-whounfollowed",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://whounfollowed.co/blog",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://whounfollowed.co/es",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://whounfollowed.co/pt",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://whounfollowed.co/app",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://whounfollowed.co/app/results?sample=1&from=home",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://whounfollowed.co/app/results?sample=1&from=pricing",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://whounfollowed.co/blog/how-to-see-who-unfollowed-you-on-instagram",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://whounfollowed.co/blog/who-doesnt-follow-you-back-on-instagram",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://whounfollowed.co/blog/best-app-to-see-who-unfollowed-me-on-instagram-without-password",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://whounfollowed.co/blog/how-to-download-your-instagram-data",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://whounfollowed.co/blog/why-did-i-lose-followers-overnight-on-instagram",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://whounfollowed.co/blog/how-to-see-who-unfollowed-you-on-threads",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://whounfollowed.co/research/instagram-unfollower-apps",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://whounfollowed.co/terms",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://whounfollowed.co/cookies",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://whounfollowed.co/refund",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://whounfollowed.co/accessibility",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://whounfollowed.co/changelog",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [
+      {
+        "page_url": "https://whounfollowed.co/contact",
+        "action": "",
+        "method": "GET",
+        "fields": [
+          "email",
+          "message"
+        ],
+        "captcha_protected": false
+      }
+    ],
+    "company_summary": "Free Instagram unfollower checker. See who unfollowed you and who doesn't follow you back, from your official data export. No password, no login.",
+    "source_urls": [
+      "https://whounfollowed.co/contact",
+      "https://whounfollowed.co/about",
+      "https://whounfollowed.co/privacy",
+      "https://whounfollowed.co/terms",
+      "https://whounfollowed.co/refund",
+      "https://whounfollowed.co/accessibility"
+    ],
+    "reason": "no_named_contacts",
+    "pages_fetched": 58,
+    "keenable_credits_used": 0,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "wormsgonewild.com",
+    "company_name": "WORMS GONE WILD",
+    "website": "https://wormsgonewild.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://wormsgonewild.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://wormsgonewild.com/",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Sign up for our email list for updates, promotions, and more.",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 30,
+    "keenable_credits_used": 3,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "yearincards.com",
+    "company_name": "I built a free tool to create a year in review card (Year in Cards)",
+    "website": "https://yearincards.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [
+      {
+        "address": "hello@yearincards.com",
+        "confidence": "highest",
+        "source_url": "https://yearincards.com/privacy/",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "by Glenn Svendsen in Oslo, Norway. Questions and requests: hello@yearincards.com . What we keep Your greeting: the text, numbers, pla"
+      }
+    ],
+    "role_emails": [
+      "hello@yearincards.com"
+    ],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://yearincards.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://yearincards.com/",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://yearincards.com/no/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://yearincards.com/group-card/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://yearincards.com/farewell-card/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://yearincards.com/christmas-card/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://yearincards.com/new-year-card/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://yearincards.com/birthday-card/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://yearincards.com/wedding-card/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://yearincards.com/baby-announcement/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://yearincards.com/christening-card/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://yearincards.com/congratulations-card/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://yearincards.com/thank-you-card/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://yearincards.com/summer-card/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://yearincards.com/year-in-review/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://yearincards.com/christmas-greeting/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://yearincards.com/christmas-card-messages/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://yearincards.com/privacy/",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://yearincards.com/terms/",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Turn a year, a birthday or a big day into a short story of photos, videos, places and your own voice, with music. Made in your browser, sent as one link.",
+    "source_urls": [
+      "https://yearincards.com/privacy/",
+      "https://yearincards.com/terms/"
+    ],
+    "reason": "no_named_contacts",
+    "pages_fetched": 46,
+    "keenable_credits_used": 0,
+    "keenable_pages_checked": 0
+  }
+]
