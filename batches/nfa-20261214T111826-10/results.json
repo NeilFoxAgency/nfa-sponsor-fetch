@@ -1,0 +1,772 @@
+[
+  {
+    "company_domain": "3takes.com",
+    "company_name": "3 TAKES",
+    "website": "https://3takes.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://3takes.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://3takes.com/",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Sign up for our email list for updates, promotions, and more.",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 30,
+    "keenable_credits_used": 3,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "aganai.com",
+    "company_name": "AGANAI",
+    "website": "https://aganai.com",
+    "status": "error",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "robots_disallowed",
+    "pages_fetched": 0
+  },
+  {
+    "company_domain": "apiagne.com",
+    "company_name": "APIAGNE",
+    "website": "https://apiagne.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [
+      {
+        "address": "bd@apiagne.com",
+        "confidence": "highest",
+        "source_url": "https://apiagne.com/contact",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "pecialists Clear next steps, without sales pressure Email bd@apiagne.com Toll free 1-888-777-6631 Headquarters 717 Green Valley Rd,"
+      },
+      {
+        "address": "info@apiagne.com",
+        "confidence": "highest",
+        "source_url": "https://apiagne.com",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "ne Engagement stories Virtual event Contact Legal Connect info@apiagne.com 1-888-777-6631 Greensboro, North Carolina Support: apiagne"
+      }
+    ],
+    "role_emails": [
+      "bd@apiagne.com",
+      "info@apiagne.com"
+    ],
+    "email_candidates": [
+      {
+        "address": "d.works@apiagne.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Derivative Works",
+        "person_title": "Owner",
+        "source_url": "https://apiagne.com/legal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "derivative.works@apiagne.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Derivative Works",
+        "person_title": "Owner",
+        "source_url": "https://apiagne.com/legal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "derivative@apiagne.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Derivative Works",
+        "person_title": "Owner",
+        "source_url": "https://apiagne.com/legal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "derivative_works@apiagne.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Derivative Works",
+        "person_title": "Owner",
+        "source_url": "https://apiagne.com/legal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "derivativew@apiagne.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Derivative Works",
+        "person_title": "Owner",
+        "source_url": "https://apiagne.com/legal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "entity@apiagne.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Legal Entity",
+        "person_title": "Owner",
+        "source_url": "https://apiagne.com/legal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "l.entity@apiagne.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Legal Entity",
+        "person_title": "Owner",
+        "source_url": "https://apiagne.com/legal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "legal.entity@apiagne.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Legal Entity",
+        "person_title": "Owner",
+        "source_url": "https://apiagne.com/legal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "legal@apiagne.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Legal Entity",
+        "person_title": "Owner",
+        "source_url": "https://apiagne.com/legal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "legal_entity@apiagne.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Legal Entity",
+        "person_title": "Owner",
+        "source_url": "https://apiagne.com/legal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "legale@apiagne.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Legal Entity",
+        "person_title": "Owner",
+        "source_url": "https://apiagne.com/legal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "works@apiagne.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Derivative Works",
+        "person_title": "Owner",
+        "source_url": "https://apiagne.com/legal",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_pages": [
+      {
+        "url": "https://apiagne.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://apiagne.com/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://apiagne.com/about",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://apiagne.com/",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://apiagne.com/services",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://apiagne.com/outcomes",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://apiagne.com/products",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://apiagne.com/partners",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://apiagne.com/apps",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://apiagne.com/event",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://apiagne.com/services#apiagne-one",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://apiagne.com/services#observability",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://apiagne.com/services#cybersecurity",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://apiagne.com/services#automation",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://apiagne.com/services#cloud",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://apiagne.com/services#itsm",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://apiagne.com/partners/apply",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://apiagne.com/services#managed",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://apiagne.com/pricing",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://apiagne.com/legal",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [
+      {
+        "page_url": "https://apiagne.com/contact",
+        "action": "/contact",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://apiagne.com/partners/apply",
+        "action": "/partners/apply",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      }
+    ],
+    "company_summary": "Apiagne One collects, searches and alerts on your machine data on your own servers. Apiagne UTM is the gateway that protects your network.",
+    "source_urls": [
+      "https://apiagne.com",
+      "https://apiagne.com/contact",
+      "https://apiagne.com/about",
+      "https://apiagne.com/",
+      "https://apiagne.com/services",
+      "https://apiagne.com/outcomes",
+      "https://apiagne.com/products",
+      "https://apiagne.com/partners",
+      "https://apiagne.com/apps",
+      "https://apiagne.com/event",
+      "https://apiagne.com/services#apiagne-one",
+      "https://apiagne.com/services#observability",
+      "https://apiagne.com/services#cybersecurity",
+      "https://apiagne.com/services#automation",
+      "https://apiagne.com/services#cloud",
+      "https://apiagne.com/services#itsm",
+      "https://apiagne.com/partners/apply",
+      "https://apiagne.com/services#managed",
+      "https://apiagne.com/pricing",
+      "https://apiagne.com/legal"
+    ],
+    "reason": "no_named_contacts",
+    "pages_fetched": 45,
+    "keenable_credits_used": 0,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "batoulapps.com",
+    "company_name": "Batoul Apps",
+    "website": "http://batoulapps.com/",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "http://batoulapps.com/",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "http://batoulapps.com/contact",
+        "page_type": "contact",
+        "source_type": "archived",
+        "snapshot_date": "2018-09-08"
+      },
+      {
+        "url": "http://batoulapps.com/privacy",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [
+      {
+        "page_url": "http://batoulapps.com/contact",
+        "action": "/contact/contact.php",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      }
+    ],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 30,
+    "keenable_credits_used": 4,
+    "keenable_pages_checked": 1
+  },
+  {
+    "company_domain": "truecaddieapp.com",
+    "company_name": "Thomas Dickson",
+    "website": "https://truecaddieapp.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "identity_domain_mismatch",
+    "pages_fetched": 1
+  },
+  {
+    "company_domain": "ullimieum.com",
+    "company_name": "ULLIMIEUM",
+    "website": "https://ullimieum.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://ullimieum.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://ullimieum.com/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://ullimieum.com/support",
+        "page_type": "support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://ullimieum.com/about",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://ullimieum.com/team",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://ullimieum.com/contact-us",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://ullimieum.com/contactus",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://ullimieum.com/about-us",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://ullimieum.com/our-team",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://ullimieum.com/meet-the-team",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://ullimieum.com/leadership",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://ullimieum.com/founders",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://ullimieum.com/people",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://ullimieum.com/staff",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://ullimieum.com/press",
+        "page_type": "press",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://ullimieum.com/media",
+        "page_type": "press",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://ullimieum.com/help",
+        "page_type": "support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://ullimieum.com/company",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://ullimieum.com/who-we-are",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://ullimieum.com/our-story",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://ullimieum.com/our-mission",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://ullimieum.com/get-in-touch",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://ullimieum.com/reach-us",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://ullimieum.com/enquiries",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://ullimieum.com/impressum",
+        "page_type": "press",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://ullimieum.com/pages/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://ullimieum.com/pages/contact-us",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://ullimieum.com/support/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Ullimieum is an independent research and governance institute focused on human-AI interaction, AI safety, and AI security.",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 32,
+    "keenable_credits_used": 2,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "videotophotosequence.com",
+    "company_name": "The NFC Mint LLC",
+    "website": "https://videotophotosequence.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "identity_domain_mismatch",
+    "pages_fetched": 1
+  },
+  {
+    "company_domain": "waneelab.com",
+    "company_name": "Youngwan Choi",
+    "website": "https://waneelab.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "identity_domain_mismatch",
+    "pages_fetched": 1
+  },
+  {
+    "company_domain": "whalepassing.com",
+    "company_name": "WHALEPASSING",
+    "website": "https://whalepassing.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [
+      {
+        "address": "info@whalepassing.com",
+        "confidence": "highest",
+        "source_url": "https://whalepassing.com",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "WhalePassing Disposable cups and lids. info@whalepassing.com \u00a9 WhalePassing"
+      }
+    ],
+    "role_emails": [
+      "info@whalepassing.com"
+    ],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://whalepassing.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [
+      "https://whalepassing.com"
+    ],
+    "reason": "no_named_contacts",
+    "pages_fetched": 28,
+    "keenable_credits_used": 0,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "willowpointstudio.com",
+    "company_name": "WILLOWPOINT STUDIO",
+    "website": "https://willowpointstudio.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://willowpointstudio.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Custom embroidered linen houseplant wraps. Elegant, personalized gifts for weddings, baby showers, and holidays.",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 29,
+    "keenable_credits_used": 3,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "workoutdataexporter.web.app",
+    "company_name": "Cognitive Commerce LLC",
+    "website": "https://workoutdataexporter.web.app",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "identity_domain_mismatch",
+    "pages_fetched": 1
+  },
+  {
+    "company_domain": "youvegonetohamiltonbeach.com",
+    "company_name": "YOU'VE GONE TO HAMILTON BEACH",
+    "website": "https://youvegonetohamiltonbeach.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://youvegonetohamiltonbeach.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Shop coffee makers, toaster ovens, blenders, slow cookers and more from Hamilton Beach, a trusted name in kitchens since 1910. You've Gone to Hamilton Beach.",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 61,
+    "keenable_credits_used": 3,
+    "keenable_pages_checked": 0
+  }
+]
