@@ -1,0 +1,1381 @@
+[
+  {
+    "company_domain": "26branding.com",
+    "company_name": "26 Branding Agency Inc.",
+    "website": "https://26branding.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [
+      {
+        "address": "hello@26branding.com",
+        "confidence": "high",
+        "source_url": "https://26branding.com",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": ""
+      },
+      {
+        "address": "proservices@26branding.com",
+        "confidence": "high",
+        "source_url": "https://26branding.com",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": ""
+      }
+    ],
+    "role_emails": [
+      "hello@26branding.com",
+      "proservices@26branding.com"
+    ],
+    "email_candidates": [
+      {
+        "address": "j.khoury@26branding.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Jad El Khoury",
+        "person_title": "Founder",
+        "source_url": "https://26branding.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "jad.khoury@26branding.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Jad El Khoury",
+        "person_title": "Founder",
+        "source_url": "https://26branding.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "jad@26branding.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Jad El Khoury",
+        "person_title": "Founder",
+        "source_url": "https://26branding.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "jad_khoury@26branding.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Jad El Khoury",
+        "person_title": "Founder",
+        "source_url": "https://26branding.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "jadk@26branding.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Jad El Khoury",
+        "person_title": "Founder",
+        "source_url": "https://26branding.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "khoury@26branding.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Jad El Khoury",
+        "person_title": "Founder",
+        "source_url": "https://26branding.com",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_pages": [
+      {
+        "url": "https://26branding.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://26branding.com/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://26branding.com/support",
+        "page_type": "support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://26branding.com/about",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://26branding.com/team",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://26branding.com/contact-us",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://26branding.com/contactus",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://26branding.com/about-us",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://26branding.com/our-team",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://26branding.com/meet-the-team",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://26branding.com/leadership",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://26branding.com/founders",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://26branding.com/people",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://26branding.com/staff",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://26branding.com/press",
+        "page_type": "press",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://26branding.com/media",
+        "page_type": "press",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://26branding.com/help",
+        "page_type": "support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://26branding.com/company",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://26branding.com/who-we-are",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://26branding.com/our-story",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://26branding.com/our-mission",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://26branding.com/get-in-touch",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://26branding.com/reach-us",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://26branding.com/enquiries",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://26branding.com/impressum",
+        "page_type": "press",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://26branding.com/pages/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://26branding.com/pages/contact-us",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://26branding.com/support/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://26branding.com/about/",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://26branding.com/contact/",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://26branding.com/services/social-media/",
+        "page_type": "press",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://26branding.com/about/#ecosystem",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://26branding.com/",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://26branding.com/services/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://26branding.com/portfolio/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://26branding.com/pricing/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://26branding.com/certifications/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://26branding.com/get-started/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://26branding.com/get-started/?pkg=starter",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://26branding.com/get-started/?pkg=core",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://26branding.com/get-started/?pkg=premium",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://26branding.com/services/branding/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://26branding.com/services/web-apps/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://26branding.com/services/marketing/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://26branding.com/legal/privacy/",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://26branding.com/legal/terms/",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://26branding.com/legal/disclaimer/",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "One supplier for brand, web, voice, and back-office automation. Pre-qualified Government of Canada supplier. Bilingual Quebec operations.",
+    "source_urls": [
+      "https://26branding.com",
+      "https://26branding.com/contact",
+      "https://26branding.com/support",
+      "https://26branding.com/about",
+      "https://26branding.com/team",
+      "https://26branding.com/contact-us",
+      "https://26branding.com/contactus",
+      "https://26branding.com/about-us",
+      "https://26branding.com/our-team",
+      "https://26branding.com/meet-the-team",
+      "https://26branding.com/leadership",
+      "https://26branding.com/founders",
+      "https://26branding.com/people",
+      "https://26branding.com/staff",
+      "https://26branding.com/press",
+      "https://26branding.com/media",
+      "https://26branding.com/help",
+      "https://26branding.com/company",
+      "https://26branding.com/who-we-are",
+      "https://26branding.com/our-story",
+      "https://26branding.com/our-mission",
+      "https://26branding.com/get-in-touch",
+      "https://26branding.com/reach-us",
+      "https://26branding.com/enquiries",
+      "https://26branding.com/impressum",
+      "https://26branding.com/pages/contact",
+      "https://26branding.com/pages/contact-us",
+      "https://26branding.com/support/contact",
+      "https://26branding.com/about/",
+      "https://26branding.com/contact/",
+      "https://26branding.com/services/social-media/",
+      "https://26branding.com/about/#ecosystem",
+      "https://26branding.com/",
+      "https://26branding.com/services/",
+      "https://26branding.com/portfolio/",
+      "https://26branding.com/pricing/",
+      "https://26branding.com/certifications/",
+      "https://26branding.com/get-started/",
+      "https://26branding.com/get-started/?pkg=starter",
+      "https://26branding.com/get-started/?pkg=core",
+      "https://26branding.com/get-started/?pkg=premium",
+      "https://26branding.com/services/branding/",
+      "https://26branding.com/services/web-apps/",
+      "https://26branding.com/services/marketing/",
+      "https://26branding.com/legal/privacy/",
+      "https://26branding.com/legal/terms/",
+      "https://26branding.com/legal/disclaimer/"
+    ],
+    "reason": "no_named_contacts",
+    "pages_fetched": 47,
+    "keenable_credits_used": 0,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "3pnorth.com",
+    "company_name": "stooj s.r.l.",
+    "website": "https://3pnorth.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "identity_domain_mismatch",
+    "pages_fetched": 1
+  },
+  {
+    "company_domain": "cedarcypress.com",
+    "company_name": "CEDAR & CYPRESS",
+    "website": "https://cedarcypress.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [
+      {
+        "address": "info@cedarcypress.com",
+        "confidence": "highest",
+        "source_url": "https://cedarcypress.com/contact-us",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "(833) 362-2552 (Office) (630) 333-5169 (Mobile) Email: info@cedarcypress.com Hours Monday - Saturday: 9am - 5pm Sunday: Closed Send Mess"
+      }
+    ],
+    "role_emails": [
+      "info@cedarcypress.com"
+    ],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://cedarcypress.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://cedarcypress.com/about",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://cedarcypress.com/contact-us",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://cedarcypress.com/",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://cedarcypress.com/services",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://cedarcypress.com/gallery",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Call today to schedule your FREE in-home estimate!",
+    "source_urls": [
+      "https://cedarcypress.com/contact-us"
+    ],
+    "reason": "no_named_contacts",
+    "pages_fetched": 31,
+    "keenable_credits_used": 0,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "crystalagent.com",
+    "company_name": "CRYSTALAGENT",
+    "website": "https://crystalagent.com",
+    "status": "error",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "robots_disallowed",
+    "pages_fetched": 0
+  },
+  {
+    "company_domain": "djcleanr.com",
+    "company_name": "DJ CLEANR",
+    "website": "https://djcleanr.com",
+    "status": "error",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "tls_error",
+    "pages_fetched": 2
+  },
+  {
+    "company_domain": "firechronicle.com",
+    "company_name": "FIRECHRONICLE",
+    "website": "https://firechronicle.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://firechronicle.com",
+        "page_type": "home",
+        "source_type": "archived",
+        "snapshot_date": "2026-11-30"
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "FireChronicle: fire incident records and NERIS-ready reporting for volunteer, combination and career departments. Coming soon.",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 29,
+    "keenable_credits_used": 2,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "furnfolk.com",
+    "company_name": "FURNFOLK",
+    "website": "https://furnfolk.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [
+      {
+        "address": "sale@furnfolk.com",
+        "confidence": "highest",
+        "source_url": "https://furnfolk.com",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "e Questions or orders: sale@furnfolk.com \u00b7 +1 512 652 8659 Menu Shop Collections About Tra"
+      }
+    ],
+    "role_emails": [
+      "sale@furnfolk.com"
+    ],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://furnfolk.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://furnfolk.com/privacy",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://furnfolk.com/shipping-returns",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [
+      {
+        "page_url": "https://furnfolk.com",
+        "action": "",
+        "method": "GET",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      }
+    ],
+    "company_summary": "Furnfolk furniture: sideboards, cabinets, wardrobes, TV stands, bathroom and pet furniture. Room for everyday living.",
+    "source_urls": [
+      "https://furnfolk.com",
+      "https://furnfolk.com/privacy",
+      "https://furnfolk.com/shipping-returns"
+    ],
+    "reason": "no_named_contacts",
+    "pages_fetched": 30,
+    "keenable_credits_used": 0,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "mibellavida.com",
+    "company_name": "MI BELLA VIDA",
+    "website": "https://mibellavida.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [
+      {
+        "address": "info@mibellavida.com",
+        "confidence": "high",
+        "source_url": "https://mibellavida.com",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "hoices Contact us \ud83d\udc8c Email: info@mibellavida.com \ud83d\udcf1 Phone: +34 623 02 16 10 Payment methods A"
+      }
+    ],
+    "role_emails": [
+      "info@mibellavida.com"
+    ],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://mibellavida.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mibellavida.com/about",
+        "page_type": "about",
+        "source_type": "archived",
+        "snapshot_date": "2018-08-29"
+      },
+      {
+        "url": "https://mibellavida.com/en-us/pages/contacto",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mibellavida.com/en-us",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mibellavida.com/en-us/collections/all",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mibellavida.com/en-us/collections/nuestra-seleccion",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mibellavida.com/en-us/collections/cuidado-facial",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mibellavida.com/en-us/collections/dispositivos-de-masaje",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mibellavida.com/en-us/collections/cuidado-corporal",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mibellavida.com/en-us/collections/cuidado-capilar",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mibellavida.com/en-us/collections/accesorios-de-belleza",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mibellavida.com/en-us/collections/hogar",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mibellavida.com/en-us/collections/iluminacion-y-lamparas",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mibellavida.com/en-us/collections/decoracion-navidena",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mibellavida.com/en-us/collections/tecnologia-y-gadgets",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mibellavida.com/en-us/collections/moda",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mibellavida.com/en-us/collections/bebe-navidad",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mibellavida.com/en-us/collections/funny-gifts",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mibellavida.com/en-us/pages/sobre-nosotros",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mibellavida.com/customer_authentication/redirect?locale=en\u00aeion_country=US",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mibellavida.com/en-us/cart",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mibellavida.com/en-us/products/lampara-tulipanes-led",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mibellavida.com/en-us/products/masajeador-anticelulitico-electrico-con-ventosas",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mibellavida.com/en-us/products/masajeador-electrico-de-cintura",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mibellavida.com/en-us/products/peine-alisador-con-pantalla-digital-que-no-dana-el-cabello",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mibellavida.com/en-us/products/cortina-led-inteligente-con-app-dibuja-tu-navidad",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mibellavida.com/en-us/products/banda-rotuliana-de-silicona",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mibellavida.com/en-us/products/lampara-noche-reloj-cargador-inalambrico",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mibellavida.com/en-us/products/lampara-espiral-luna-cargador-inalambrico",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mibellavida.com/en-us/pages/terminos-del-servicio",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mibellavida.com/en-us/pages/politica-de-reembolso",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mibellavida.com/en-us/pages/politica-de-privacidad",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mibellavida.com/en-us/pages/data-sharing-opt-out",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [
+      {
+        "page_url": "https://mibellavida.com/en-us/pages/contacto",
+        "action": "/en-us/contact#ContactForm",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      }
+    ],
+    "company_summary": "Elevate your beauty routine with MiBellaVida. Facial care, self-care devices and premium skincare for women who take care of themselves.",
+    "source_urls": [
+      "https://mibellavida.com",
+      "https://mibellavida.com/en-us/pages/contacto",
+      "https://mibellavida.com/en-us",
+      "https://mibellavida.com/en-us/collections/all",
+      "https://mibellavida.com/en-us/collections/nuestra-seleccion",
+      "https://mibellavida.com/en-us/collections/cuidado-facial",
+      "https://mibellavida.com/en-us/collections/dispositivos-de-masaje",
+      "https://mibellavida.com/en-us/collections/cuidado-corporal",
+      "https://mibellavida.com/en-us/collections/cuidado-capilar",
+      "https://mibellavida.com/en-us/collections/accesorios-de-belleza",
+      "https://mibellavida.com/en-us/collections/hogar",
+      "https://mibellavida.com/en-us/collections/iluminacion-y-lamparas",
+      "https://mibellavida.com/en-us/collections/decoracion-navidena",
+      "https://mibellavida.com/en-us/collections/tecnologia-y-gadgets",
+      "https://mibellavida.com/en-us/collections/moda",
+      "https://mibellavida.com/en-us/collections/bebe-navidad",
+      "https://mibellavida.com/en-us/collections/funny-gifts",
+      "https://mibellavida.com/en-us/pages/sobre-nosotros",
+      "https://mibellavida.com/en-us/cart",
+      "https://mibellavida.com/en-us/products/lampara-tulipanes-led",
+      "https://mibellavida.com/en-us/products/masajeador-anticelulitico-electrico-con-ventosas",
+      "https://mibellavida.com/en-us/products/masajeador-electrico-de-cintura",
+      "https://mibellavida.com/en-us/products/peine-alisador-con-pantalla-digital-que-no-dana-el-cabello",
+      "https://mibellavida.com/en-us/products/cortina-led-inteligente-con-app-dibuja-tu-navidad",
+      "https://mibellavida.com/en-us/products/banda-rotuliana-de-silicona",
+      "https://mibellavida.com/en-us/products/lampara-noche-reloj-cargador-inalambrico",
+      "https://mibellavida.com/en-us/products/lampara-espiral-luna-cargador-inalambrico",
+      "https://mibellavida.com/en-us/pages/terminos-del-servicio",
+      "https://mibellavida.com/en-us/pages/politica-de-reembolso",
+      "https://mibellavida.com/en-us/pages/politica-de-privacidad",
+      "https://mibellavida.com/en-us/pages/data-sharing-opt-out"
+    ],
+    "reason": "no_named_contacts",
+    "pages_fetched": 59,
+    "keenable_credits_used": 0,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "planz.com",
+    "company_name": "PLANZ",
+    "website": "https://planz.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [
+      {
+        "address": "support@planz.com",
+        "confidence": "high",
+        "source_url": "https://planz.com/policies/privacy",
+        "source_type": "keenable",
+        "snapshot_date": null,
+        "context_snippet": ""
+      }
+    ],
+    "role_emails": [
+      "support@planz.com"
+    ],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://planz.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://planz.com/intros/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://planz.com/friendspend/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://planz.com/broadcast/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://planz.com/concierge/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://planz.com/policies/privacy",
+        "page_type": "legal",
+        "source_type": "keenable",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://planz.com/policies/terms",
+        "page_type": "legal",
+        "source_type": "keenable",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Do more with your friends. Meet new people who share your interests.",
+    "source_urls": [
+      "https://planz.com/policies/privacy",
+      "https://planz.com/policies/terms"
+    ],
+    "reason": "no_named_contacts",
+    "pages_fetched": 32,
+    "keenable_credits_used": 5,
+    "keenable_pages_checked": 3
+  },
+  {
+    "company_domain": "protector71.com",
+    "company_name": "PROTECTOR71",
+    "website": "https://protector71.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://protector71.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://protector71.com/p71-prelaunch/support.html",
+        "page_type": "support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://protector71.com/p71-prelaunch/defenders.html",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://protector71.com/p71-prelaunch/plans.html",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://protector71.com/legal/subscription",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Rogue AI protection for your Windows PC. See how the PROTECTOR71 Defenders and independent safeguards work together.",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 33,
+    "keenable_credits_used": 2,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "sorryihaveplanz.com",
+    "company_name": "SORRY, I HAVE PLANZ",
+    "website": "https://sorryihaveplanz.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [
+      {
+        "address": "hello@sorryihaveplanz.com",
+        "confidence": "highest",
+        "source_url": "https://sorryihaveplanz.com",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "h For general enquiries, partnerships, or press, write to hello@sorryihaveplanz.com . We read everything that comes in and reply to what we can"
+      },
+      {
+        "address": "privacy@sorryihaveplanz.com",
+        "confidence": "highest",
+        "source_url": "https://sorryihaveplanz.com/privacy",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "e app under Settings \u2192 Support \u2192 Contact support, or email privacy@sorryihaveplanz.com or hello@sorryihaveplanz.com . Sorry, I have Planz LLC A"
+      }
+    ],
+    "role_emails": [
+      "hello@sorryihaveplanz.com",
+      "privacy@sorryihaveplanz.com"
+    ],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://sorryihaveplanz.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://sorryihaveplanz.com/support",
+        "page_type": "support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://sorryihaveplanz.com/",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://sorryihaveplanz.com/privacy",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://sorryihaveplanz.com/terms",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [
+      {
+        "page_url": "https://sorryihaveplanz.com/support",
+        "action": "",
+        "method": "GET",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      }
+    ],
+    "company_summary": "An app designed to help people connect, make plans, and spend more time together in the real world.",
+    "source_urls": [
+      "https://sorryihaveplanz.com",
+      "https://sorryihaveplanz.com/support",
+      "https://sorryihaveplanz.com/",
+      "https://sorryihaveplanz.com/privacy",
+      "https://sorryihaveplanz.com/terms"
+    ],
+    "reason": "no_named_contacts",
+    "pages_fetched": 31,
+    "keenable_credits_used": 0,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "trailhome.com",
+    "company_name": "TRAILHOME",
+    "website": "https://trailhome.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [
+      {
+        "address": "hello@trailhome.com",
+        "confidence": "high",
+        "source_url": "https://trailhome.com",
+        "source_type": "keenable",
+        "snapshot_date": null,
+        "context_snippet": ""
+      }
+    ],
+    "role_emails": [
+      "hello@trailhome.com"
+    ],
+    "email_candidates": [
+      {
+        "address": "h.remschel@trailhome.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Hart Remschel",
+        "person_title": "Founder",
+        "source_url": "https://trailhome.com/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "hart.remschel@trailhome.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Hart Remschel",
+        "person_title": "Founder",
+        "source_url": "https://trailhome.com/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "hart@trailhome.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Hart Remschel",
+        "person_title": "Founder",
+        "source_url": "https://trailhome.com/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "hart_remschel@trailhome.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Hart Remschel",
+        "person_title": "Founder",
+        "source_url": "https://trailhome.com/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "hartr@trailhome.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Hart Remschel",
+        "person_title": "Founder",
+        "source_url": "https://trailhome.com/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "r.regiment@trailhome.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Ranger Regiment",
+        "person_title": "Founder",
+        "source_url": "https://trailhome.com/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "ranger.regiment@trailhome.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Ranger Regiment",
+        "person_title": "Founder",
+        "source_url": "https://trailhome.com/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "ranger@trailhome.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Ranger Regiment",
+        "person_title": "Founder",
+        "source_url": "https://trailhome.com/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "ranger_regiment@trailhome.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Ranger Regiment",
+        "person_title": "Founder",
+        "source_url": "https://trailhome.com/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "rangerr@trailhome.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Ranger Regiment",
+        "person_title": "Founder",
+        "source_url": "https://trailhome.com/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "regiment@trailhome.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Ranger Regiment",
+        "person_title": "Founder",
+        "source_url": "https://trailhome.com/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "remschel@trailhome.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Hart Remschel",
+        "person_title": "Founder",
+        "source_url": "https://trailhome.com/about",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_pages": [
+      {
+        "url": "https://trailhome.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://trailhome.com/about",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://trailhome.com/trails",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://trailhome.com/how-it-works",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://trailhome.com/account",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://trailhome.com/plan",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://trailhome.com/start",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://trailhome.com/demo",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://trailhome.com/satellite",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://trailhome.com/guides/trip-plan",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://trailhome.com/guides/hunting-alone-safety",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://trailhome.com/guides/overdue",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://trailhome.com/guides",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://trailhome.com/privacy",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://trailhome.com/terms",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://trailhome.com",
+        "page_type": "home",
+        "source_type": "keenable",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Share a trip plan, check in from the trail (even by iPhone satellite text), and if you're overdue your family gets your last location and a 911 script.",
+    "source_urls": [
+      "https://trailhome.com"
+    ],
+    "reason": "no_named_contacts",
+    "pages_fetched": 41,
+    "keenable_credits_used": 3,
+    "keenable_pages_checked": 1
+  }
+]
