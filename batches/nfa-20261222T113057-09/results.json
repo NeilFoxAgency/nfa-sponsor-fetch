@@ -1,0 +1,1190 @@
+[
+  {
+    "company_domain": "mutatingfunc.github.io",
+    "company_name": "Jamie Froggatt",
+    "website": "https://mutatingfunc.github.io/",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "identity_domain_mismatch",
+    "pages_fetched": 1
+  },
+  {
+    "company_domain": "nooish.co",
+    "company_name": "NOOISH",
+    "website": "https://nooish.co",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [
+      {
+        "address": "hello@nooish.co",
+        "confidence": "highest",
+        "source_url": "https://nooish.co",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "hipping on every order. Arrives damaged or not right? Email hello@nooish.co and we'll fix it. No forms. Kosher pareve \u00b7 cRc Vegetarian"
+      },
+      {
+        "address": "sarah@nooish.co",
+        "confidence": "highest",
+        "source_url": "https://nooish.co/policies/refund-policy",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": ""
+      },
+      {
+        "address": "orders@nooish.co",
+        "confidence": "high",
+        "source_url": "https://nooish.co/pages/purchase-wholesale",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "crolling) Please fill out the form below or email us at orders@nooish.co and we will get back to you within a day or two."
+      },
+      {
+        "address": "pricematch@nooish.co",
+        "confidence": "high",
+        "source_url": "https://nooish.co",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "nd if you find a cheaper option with delivery, email us at pricematch@nooish.co for a 10% discount. Making matzo ball soup tak"
+      }
+    ],
+    "role_emails": [
+      "hello@nooish.co",
+      "orders@nooish.co",
+      "pricematch@nooish.co",
+      "sarah@nooish.co"
+    ],
+    "email_candidates": [
+      {
+        "address": "dell@nooish.co",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Jake Dell",
+        "person_title": "Owner",
+        "source_url": "https://nooish.co/pages/fress-takes",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "foods@nooish.co",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Sababa Foods",
+        "person_title": "Founder",
+        "source_url": "https://nooish.co/pages/fress-takes",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "j.dell@nooish.co",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Jake Dell",
+        "person_title": "Owner",
+        "source_url": "https://nooish.co/pages/fress-takes",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "jake.dell@nooish.co",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Jake Dell",
+        "person_title": "Owner",
+        "source_url": "https://nooish.co/pages/fress-takes",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "jake@nooish.co",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Jake Dell",
+        "person_title": "Owner",
+        "source_url": "https://nooish.co/pages/fress-takes",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "jake_dell@nooish.co",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Jake Dell",
+        "person_title": "Owner",
+        "source_url": "https://nooish.co/pages/fress-takes",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "jaked@nooish.co",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Jake Dell",
+        "person_title": "Owner",
+        "source_url": "https://nooish.co/pages/fress-takes",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "n.york@nooish.co",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "New York",
+        "person_title": "Owner",
+        "source_url": "https://nooish.co/pages/fress-takes",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "nathan@nooish.co",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Sarah Nathan",
+        "person_title": "Founder",
+        "source_url": "https://nooish.co",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "new.york@nooish.co",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "New York",
+        "person_title": "Owner",
+        "source_url": "https://nooish.co/pages/fress-takes",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "new@nooish.co",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "New York",
+        "person_title": "Owner",
+        "source_url": "https://nooish.co/pages/fress-takes",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "new_york@nooish.co",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "New York",
+        "person_title": "Owner",
+        "source_url": "https://nooish.co/pages/fress-takes",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "newy@nooish.co",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "New York",
+        "person_title": "Owner",
+        "source_url": "https://nooish.co/pages/fress-takes",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "s.foods@nooish.co",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Sababa Foods",
+        "person_title": "Founder",
+        "source_url": "https://nooish.co/pages/fress-takes",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "s.nathan@nooish.co",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Sarah Nathan",
+        "person_title": "Founder",
+        "source_url": "https://nooish.co",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "s.sauce@nooish.co",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Saturday Sauce",
+        "person_title": "Founder",
+        "source_url": "https://nooish.co/pages/fress-takes",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "sababa.foods@nooish.co",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Sababa Foods",
+        "person_title": "Founder",
+        "source_url": "https://nooish.co/pages/fress-takes",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "sababa@nooish.co",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Sababa Foods",
+        "person_title": "Founder",
+        "source_url": "https://nooish.co/pages/fress-takes",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "sababa_foods@nooish.co",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Sababa Foods",
+        "person_title": "Founder",
+        "source_url": "https://nooish.co/pages/fress-takes",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "sababaf@nooish.co",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Sababa Foods",
+        "person_title": "Founder",
+        "source_url": "https://nooish.co/pages/fress-takes",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "sarah.nathan@nooish.co",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Sarah Nathan",
+        "person_title": "Founder",
+        "source_url": "https://nooish.co",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "sarah@nooish.co",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Sarah Nathan",
+        "person_title": "Founder",
+        "source_url": "https://nooish.co",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "sarah_nathan@nooish.co",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Sarah Nathan",
+        "person_title": "Founder",
+        "source_url": "https://nooish.co",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "sarahn@nooish.co",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Sarah Nathan",
+        "person_title": "Founder",
+        "source_url": "https://nooish.co",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "saturday.sauce@nooish.co",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Saturday Sauce",
+        "person_title": "Founder",
+        "source_url": "https://nooish.co/pages/fress-takes",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "saturday@nooish.co",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Saturday Sauce",
+        "person_title": "Founder",
+        "source_url": "https://nooish.co/pages/fress-takes",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "saturday_sauce@nooish.co",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Saturday Sauce",
+        "person_title": "Founder",
+        "source_url": "https://nooish.co/pages/fress-takes",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "saturdays@nooish.co",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Saturday Sauce",
+        "person_title": "Founder",
+        "source_url": "https://nooish.co/pages/fress-takes",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "sauce@nooish.co",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Saturday Sauce",
+        "person_title": "Founder",
+        "source_url": "https://nooish.co/pages/fress-takes",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "york@nooish.co",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "New York",
+        "person_title": "Owner",
+        "source_url": "https://nooish.co/pages/fress-takes",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_pages": [
+      {
+        "url": "https://nooish.co",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://nooish.co/pages/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://nooish.co/pages/press",
+        "page_type": "press",
+        "source_type": "archived",
+        "snapshot_date": "2025-04-18"
+      },
+      {
+        "url": "https://nooish.co/collections/all",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://nooish.co/",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://nooish.co/pages/purchase-wholesale",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://nooish.co/blogs/news",
+        "page_type": "press",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://nooish.co/pages/store-locator",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://nooish.co/pages/fress-takes",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.nooish.co/customer_authentication/redirect?locale=en&region_country=US",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.nooish.co/customer_authentication/redirect?locale=en\u00aeion_country=US",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://nooish.co/search",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://nooish.co/cart",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://nooish.co/collections/product",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://nooish.co/products/instant-matzo-ball-soup-4-pack",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://nooish.co/products/instant-matzo-ball-soup-4-pack?variant=49133114687766",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://nooish.co/products/instant-matzo-ball-soup-4-pack?variant=49133114720534",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://nooish.co/products/instant-matzo-ball-soup-4-pack#reviews",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://nooish.co/pages/data-sharing-opt-out",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://nooish.co/policies/privacy-policy",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://nooish.co/policies/terms-of-service",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://nooish.co/policies/refund-policy",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [
+      {
+        "page_url": "https://nooish.co/pages/contact",
+        "action": "/contact#ContactForm",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://nooish.co/pages/press",
+        "action": "",
+        "method": "GET",
+        "fields": [
+          "email",
+          "message"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://nooish.co/pages/fress-takes",
+        "action": "/contact#contact_form",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      }
+    ],
+    "company_summary": "A New-ish take on Jewish Comfort Food",
+    "source_urls": [
+      "https://nooish.co",
+      "https://nooish.co/pages/contact",
+      "https://nooish.co/pages/press",
+      "https://nooish.co/collections/all",
+      "https://nooish.co/",
+      "https://nooish.co/pages/purchase-wholesale",
+      "https://nooish.co/blogs/news",
+      "https://nooish.co/pages/store-locator",
+      "https://nooish.co/pages/fress-takes",
+      "https://nooish.co/search",
+      "https://nooish.co/cart",
+      "https://nooish.co/collections/product",
+      "https://nooish.co/products/instant-matzo-ball-soup-4-pack",
+      "https://nooish.co/products/instant-matzo-ball-soup-4-pack?variant=49133114687766",
+      "https://nooish.co/products/instant-matzo-ball-soup-4-pack?variant=49133114720534",
+      "https://nooish.co/products/instant-matzo-ball-soup-4-pack#reviews",
+      "https://nooish.co/pages/data-sharing-opt-out",
+      "https://nooish.co/policies/privacy-policy",
+      "https://nooish.co/policies/terms-of-service",
+      "https://nooish.co/policies/refund-policy"
+    ],
+    "reason": "no_named_contacts",
+    "pages_fetched": 48,
+    "keenable_credits_used": 0,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "photomind.me",
+    "company_name": "Koedal, Inc.",
+    "website": "http://photomind.me",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "identity_domain_mismatch",
+    "pages_fetched": 1
+  },
+  {
+    "company_domain": "pinyinput.net",
+    "company_name": "Imral Software Pty Ltd",
+    "website": "https://www.pinyinput.net/ios/",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "identity_domain_mismatch",
+    "pages_fetched": 1
+  },
+  {
+    "company_domain": "portwally.github.io",
+    "company_name": "Walter Tengler",
+    "website": "https://portwally.github.io/Sobrium/",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "identity_domain_mismatch",
+    "pages_fetched": 1
+  },
+  {
+    "company_domain": "robbinsware.github.io",
+    "company_name": "John Robbins",
+    "website": "https://robbinsware.github.io/",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://robbinsware.github.io/",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://robbinsware.github.io/project-dutyday1.html",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://robbinsware.github.io/project-sandfall.html",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://robbinsware.github.io/crewmember-john.html",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://robbinsware.github.io/crewmember-dj.html",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://robbinsware.github.io/crewmember-jose.html",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Born out of a realized need for software to improve the efficiency, safety and speed of mission planning, Robbinsware\n\t\t\t\t\t\tis software that has been developed by aircrew for aircrew.",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 37,
+    "keenable_credits_used": 6,
+    "keenable_pages_checked": 3
+  },
+  {
+    "company_domain": "sammyharry.github.io",
+    "company_name": "Jeremy Barry",
+    "website": "https://sammyharry.github.io/fiftyplates/",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "identity_domain_mismatch",
+    "pages_fetched": 1
+  },
+  {
+    "company_domain": "scryware.co",
+    "company_name": "SCRYWARE",
+    "website": "https://scryware.co",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [
+      {
+        "address": "hello@scryware.io",
+        "confidence": "highest",
+        "source_url": "https://scryware.co",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "llo. The inbox is open. General and pilot inquiries hello@scryware.io Support and app feedback support@scryware.io"
+      },
+      {
+        "address": "support@scryware.io",
+        "confidence": "highest",
+        "source_url": "https://scryware.co",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "uiries hello@scryware.io Support and app feedback support@scryware.io \u00a9 2026 Scryware. All rights reserved. Produ"
+      }
+    ],
+    "role_emails": [
+      "hello@scryware.io",
+      "support@scryware.io"
+    ],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://scryware.co",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://scryware.co/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://scryware.co/support",
+        "page_type": "support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://scryware.co/about",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://scryware.co/team",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://scryware.co/contact-us",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://scryware.co/contactus",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://scryware.co/about-us",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://scryware.co/our-team",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://scryware.co/meet-the-team",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://scryware.co/leadership",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://scryware.co/founders",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://scryware.co/people",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://scryware.co/staff",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://scryware.co/press",
+        "page_type": "press",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://scryware.co/media",
+        "page_type": "press",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://scryware.co/help",
+        "page_type": "support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://scryware.co/company",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://scryware.co/who-we-are",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://scryware.co/our-story",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://scryware.co/our-mission",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://scryware.co/get-in-touch",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://scryware.co/reach-us",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://scryware.co/enquiries",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://scryware.co/impressum",
+        "page_type": "press",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://scryware.co/pages/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://scryware.co/pages/contact-us",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://scryware.co/support/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://scryware.co/company.html",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://scryware.co/index.html",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://scryware.co/product.html",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://scryware.co/apps.html",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://scryware.co/glances.html",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://scryware.co/games.html",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://scryware.co/testers.html",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://scryware.co/privacy.html",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://scryware.co/app-focusup.html",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://scryware.co/app-cashglance.html",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://scryware.co/app-homeglance.html",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://scryware.co/app-legalglance.html",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://scryware.co/app-brain.html",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://scryware.co/app-wallpaper-watcher.html",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://scryware.co/app-doomsday-tycoon.html",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://scryware.co/app-umbra-field.html",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://scryware.co/product.html#pilot",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Scryware is an independent software studio. Eight privacy-first Android apps, a fleet monitoring platform, and a growing line of games.",
+    "source_urls": [
+      "https://scryware.co",
+      "https://scryware.co/contact",
+      "https://scryware.co/support",
+      "https://scryware.co/about",
+      "https://scryware.co/team",
+      "https://scryware.co/contact-us",
+      "https://scryware.co/contactus",
+      "https://scryware.co/about-us",
+      "https://scryware.co/our-team",
+      "https://scryware.co/meet-the-team",
+      "https://scryware.co/leadership",
+      "https://scryware.co/founders",
+      "https://scryware.co/people",
+      "https://scryware.co/staff",
+      "https://scryware.co/press",
+      "https://scryware.co/media",
+      "https://scryware.co/help",
+      "https://scryware.co/company",
+      "https://scryware.co/who-we-are",
+      "https://scryware.co/our-story",
+      "https://scryware.co/our-mission",
+      "https://scryware.co/get-in-touch",
+      "https://scryware.co/reach-us",
+      "https://scryware.co/enquiries",
+      "https://scryware.co/impressum",
+      "https://scryware.co/pages/contact",
+      "https://scryware.co/pages/contact-us",
+      "https://scryware.co/support/contact",
+      "https://scryware.co/company.html",
+      "https://scryware.co/index.html",
+      "https://scryware.co/product.html",
+      "https://scryware.co/apps.html",
+      "https://scryware.co/glances.html",
+      "https://scryware.co/games.html",
+      "https://scryware.co/testers.html",
+      "https://scryware.co/privacy.html",
+      "https://scryware.co/app-focusup.html",
+      "https://scryware.co/app-cashglance.html",
+      "https://scryware.co/app-homeglance.html",
+      "https://scryware.co/app-legalglance.html",
+      "https://scryware.co/app-brain.html",
+      "https://scryware.co/app-wallpaper-watcher.html",
+      "https://scryware.co/app-doomsday-tycoon.html",
+      "https://scryware.co/app-umbra-field.html",
+      "https://scryware.co/product.html#pilot"
+    ],
+    "reason": "no_named_contacts",
+    "pages_fetched": 45,
+    "keenable_credits_used": 0,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "stenographer.ca",
+    "company_name": "13998959 Canada Inc.",
+    "website": "https://stenographer.ca/",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "identity_domain_mismatch",
+    "pages_fetched": 1
+  },
+  {
+    "company_domain": "storyfolk.ca",
+    "company_name": "Paige Cody",
+    "website": "https://www.storyfolk.ca/storyfolk-novel-planner-app",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "identity_domain_mismatch",
+    "pages_fetched": 1
+  },
+  {
+    "company_domain": "tajimaru1209.github.io",
+    "company_name": "Hiroaki Tajima",
+    "website": "https://tajimaru1209.github.io/iamb-site/",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [
+      {
+        "address": "h.tajima@tajimaru1209.github.io",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Hiroaki Tajima",
+        "person_title": null,
+        "source_url": "https://tajimaru1209.github.io/iamb-site/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "hiroaki.tajima@tajimaru1209.github.io",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Hiroaki Tajima",
+        "person_title": null,
+        "source_url": "https://tajimaru1209.github.io/iamb-site/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "hiroaki@tajimaru1209.github.io",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Hiroaki Tajima",
+        "person_title": null,
+        "source_url": "https://tajimaru1209.github.io/iamb-site/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "hiroaki_tajima@tajimaru1209.github.io",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Hiroaki Tajima",
+        "person_title": null,
+        "source_url": "https://tajimaru1209.github.io/iamb-site/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "hiroakit@tajimaru1209.github.io",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Hiroaki Tajima",
+        "person_title": null,
+        "source_url": "https://tajimaru1209.github.io/iamb-site/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "tajima@tajimaru1209.github.io",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Hiroaki Tajima",
+        "person_title": null,
+        "source_url": "https://tajimaru1209.github.io/iamb-site/",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_pages": [
+      {
+        "url": "https://tajimaru1209.github.io/iamb-site/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://tajimaru1209.github.io/",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Iamb is a rhyming dictionary that also marks the stress and meter of your poems and lyrics. Works offline, no account, no ads.",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 30,
+    "keenable_credits_used": 6,
+    "keenable_pages_checked": 3
+  },
+  {
+    "company_domain": "takaori-o.github.io",
+    "company_name": "Kaori Takahashi",
+    "website": "https://takaori-o.github.io/",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 29,
+    "keenable_credits_used": 4,
+    "keenable_pages_checked": 1
+  }
+]
