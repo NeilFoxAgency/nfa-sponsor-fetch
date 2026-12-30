@@ -1,0 +1,2062 @@
+[
+  {
+    "company_domain": "agentpass.com",
+    "company_name": "AGENTPASS",
+    "website": "https://agentpass.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [
+      {
+        "address": "alex@no-agentpass-domain.example",
+        "confidence": "high",
+        "source_url": "https://agentpass.com/spec",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "{ \"request\" : { \"user\" : { \"email\" : \"alex@no-agentpass-domain.example\" } }, \"response\" : { \"trusted_federated"
+      }
+    ],
+    "role_emails": [
+      "alex@no-agentpass-domain.example"
+    ],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://agentpass.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://agentpass.com/contact-us",
+        "page_type": "contact",
+        "source_type": "archived",
+        "snapshot_date": "2016-10-21"
+      },
+      {
+        "url": "https://agentpass.com/",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://agentpass.com/spec",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [
+      {
+        "page_url": "https://agentpass.com/contact-us",
+        "action": "/contact-us/#wpcf7-f385-p393-o1",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": true
+      }
+    ],
+    "company_summary": "An open protocol for agent authorization",
+    "source_urls": [
+      "https://agentpass.com/spec"
+    ],
+    "reason": "no_named_contacts",
+    "pages_fetched": 30,
+    "keenable_credits_used": 0,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "getagentgate.com",
+    "company_name": "AGENTGATE",
+    "website": "https://getagentgate.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://getagentgate.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://getagentgate.com/",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://getagentgate.com/directory",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://getagentgate.com/blog",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://getagentgate.com/get-started",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://getagentgate.com/blog/agentgate-vs-building-your-own",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://getagentgate.com/blog/what-is-an-ai-ready-website",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://getagentgate.com/blog/5-signs-your-website-is-invisible-to-ai-agents",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "The platform that turns any website into an AI-agent-compatible tool. One script tag. Instant WebMCP compliance. Get discovered by AI agents.",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 36,
+    "keenable_credits_used": 2,
+    "keenable_pages_checked": 3
+  },
+  {
+    "company_domain": "getallegromusic.com",
+    "company_name": "ALLEGRO MUSIC",
+    "website": "https://getallegromusic.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [
+      {
+        "address": "support@allegromusic.studio",
+        "confidence": "highest",
+        "source_url": "https://getallegromusic.com/compare/my-music-staff",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": ""
+      },
+      {
+        "address": "privacy@allegromusic.studio",
+        "confidence": "high",
+        "source_url": "https://getallegromusic.com",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "rds can be exported at any time from the app or by emailing privacy@allegromusic.studio. We are a solo founder building this with teachers, not a v"
+      }
+    ],
+    "role_emails": [
+      "privacy@allegromusic.studio",
+      "support@allegromusic.studio"
+    ],
+    "email_candidates": [
+      {
+        "address": "allegro@getallegromusic.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Who Allegro",
+        "person_title": "Owner",
+        "source_url": "https://getallegromusic.com/terms",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "connect@getallegromusic.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Stripe Connect",
+        "person_title": "Founder",
+        "source_url": "https://getallegromusic.com/tools",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "d.schroeder@getallegromusic.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "David Schroeder",
+        "person_title": "Founder",
+        "source_url": "https://getallegromusic.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "david.schroeder@getallegromusic.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "David Schroeder",
+        "person_title": "Founder",
+        "source_url": "https://getallegromusic.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "david@getallegromusic.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "David Schroeder",
+        "person_title": "Founder",
+        "source_url": "https://getallegromusic.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "david_schroeder@getallegromusic.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "David Schroeder",
+        "person_title": "Founder",
+        "source_url": "https://getallegromusic.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "davids@getallegromusic.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "David Schroeder",
+        "person_title": "Founder",
+        "source_url": "https://getallegromusic.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "s.connect@getallegromusic.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Stripe Connect",
+        "person_title": "Founder",
+        "source_url": "https://getallegromusic.com/tools",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "schroeder@getallegromusic.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "David Schroeder",
+        "person_title": "Founder",
+        "source_url": "https://getallegromusic.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "stripe.connect@getallegromusic.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Stripe Connect",
+        "person_title": "Founder",
+        "source_url": "https://getallegromusic.com/tools",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "stripe@getallegromusic.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Stripe Connect",
+        "person_title": "Founder",
+        "source_url": "https://getallegromusic.com/tools",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "stripe_connect@getallegromusic.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Stripe Connect",
+        "person_title": "Founder",
+        "source_url": "https://getallegromusic.com/tools",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "stripec@getallegromusic.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Stripe Connect",
+        "person_title": "Founder",
+        "source_url": "https://getallegromusic.com/tools",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "w.allegro@getallegromusic.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Who Allegro",
+        "person_title": "Owner",
+        "source_url": "https://getallegromusic.com/terms",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "who.allegro@getallegromusic.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Who Allegro",
+        "person_title": "Owner",
+        "source_url": "https://getallegromusic.com/terms",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "who@getallegromusic.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Who Allegro",
+        "person_title": "Owner",
+        "source_url": "https://getallegromusic.com/terms",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "who_allegro@getallegromusic.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Who Allegro",
+        "person_title": "Owner",
+        "source_url": "https://getallegromusic.com/terms",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "whoa@getallegromusic.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Who Allegro",
+        "person_title": "Owner",
+        "source_url": "https://getallegromusic.com/terms",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_pages": [
+      {
+        "url": "https://getallegromusic.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://getallegromusic.com/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://getallegromusic.com/about",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://getallegromusic.com/compare/my-music-staff",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://getallegromusic.com/#studio-loop",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://getallegromusic.com/#pricing",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://getallegromusic.com/compare",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://getallegromusic.com/blog",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://getallegromusic.com/tools",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://getallegromusic.com/sign-in",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://getallegromusic.com/sample-studio",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://getallegromusic.com/demo",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://getallegromusic.com/templates/parent-ready-encore",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://getallegromusic.com/templates/practice-assignment",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://getallegromusic.com/templates/make-up-lesson-policy",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://getallegromusic.com/templates/music-studio-billing-policy",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://getallegromusic.com/templates/new-student-welcome",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://getallegromusic.com/templates/parent-check-in",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://getallegromusic.com/templates/recital-prep-plan",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://getallegromusic.com/templates/student-practice-log",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://getallegromusic.com/templates/late-payment-reminder",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://getallegromusic.com/templates/lesson-cancellation-policy",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://getallegromusic.com/templates/practice-checklist",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://getallegromusic.com/templates/studio-policy-pack",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://getallegromusic.com/templates/parent-onboarding-email",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://getallegromusic.com/templates/music-lesson-pricing-guide",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://getallegromusic.com/templates/studio-registration-form",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://getallegromusic.com/templates/trial-lesson-follow-up",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://getallegromusic.com/templates/recital-program-template",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://getallegromusic.com/templates/year-end-progress-report",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://getallegromusic.com/templates/summer-lesson-schedule-letter",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://getallegromusic.com/compare/duet",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://getallegromusic.com/compare/music-teacher-s-helper",
+        "page_type": "support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://getallegromusic.com/compare/spreadsheets",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://getallegromusic.com/compare/lesson-notes-and-email",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://getallegromusic.com/compare/tonara",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://getallegromusic.com/compare/fons",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://getallegromusic.com/compare/opus1",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://getallegromusic.com/compare/studio-director",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://getallegromusic.com/privacy",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://getallegromusic.com/terms",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://getallegromusic.com/sign-in?plan=solo",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://getallegromusic.com/sign-in?plan=studio",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://getallegromusic.com/sign-in?plan=academy",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Allegro is the music studio workspace that keeps parents in the loop \u2014 lesson notes, practice plans, billing, and progress in one place for independent teachers.",
+    "source_urls": [
+      "https://getallegromusic.com",
+      "https://getallegromusic.com/contact",
+      "https://getallegromusic.com/about",
+      "https://getallegromusic.com/compare/my-music-staff",
+      "https://getallegromusic.com/#studio-loop",
+      "https://getallegromusic.com/#pricing",
+      "https://getallegromusic.com/compare",
+      "https://getallegromusic.com/blog",
+      "https://getallegromusic.com/sign-in",
+      "https://getallegromusic.com/sample-studio",
+      "https://getallegromusic.com/demo",
+      "https://getallegromusic.com/templates/parent-ready-encore",
+      "https://getallegromusic.com/templates/practice-assignment",
+      "https://getallegromusic.com/templates/make-up-lesson-policy",
+      "https://getallegromusic.com/templates/music-studio-billing-policy",
+      "https://getallegromusic.com/templates/new-student-welcome",
+      "https://getallegromusic.com/templates/parent-check-in",
+      "https://getallegromusic.com/templates/recital-prep-plan",
+      "https://getallegromusic.com/templates/student-practice-log",
+      "https://getallegromusic.com/templates/late-payment-reminder",
+      "https://getallegromusic.com/templates/lesson-cancellation-policy",
+      "https://getallegromusic.com/templates/practice-checklist",
+      "https://getallegromusic.com/templates/studio-policy-pack",
+      "https://getallegromusic.com/templates/parent-onboarding-email",
+      "https://getallegromusic.com/templates/music-lesson-pricing-guide",
+      "https://getallegromusic.com/templates/studio-registration-form",
+      "https://getallegromusic.com/templates/trial-lesson-follow-up",
+      "https://getallegromusic.com/templates/recital-program-template",
+      "https://getallegromusic.com/templates/year-end-progress-report",
+      "https://getallegromusic.com/templates/summer-lesson-schedule-letter",
+      "https://getallegromusic.com/compare/duet",
+      "https://getallegromusic.com/compare/music-teacher-s-helper",
+      "https://getallegromusic.com/compare/spreadsheets",
+      "https://getallegromusic.com/compare/lesson-notes-and-email",
+      "https://getallegromusic.com/compare/tonara",
+      "https://getallegromusic.com/compare/fons",
+      "https://getallegromusic.com/compare/opus1",
+      "https://getallegromusic.com/compare/studio-director",
+      "https://getallegromusic.com/privacy",
+      "https://getallegromusic.com/terms",
+      "https://getallegromusic.com/sign-in?plan=solo",
+      "https://getallegromusic.com/sign-in?plan=studio",
+      "https://getallegromusic.com/sign-in?plan=academy"
+    ],
+    "reason": "no_named_contacts",
+    "pages_fetched": 69,
+    "keenable_credits_used": 0,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "grampus.co",
+    "company_name": "GRAMPUS",
+    "website": "https://grampus.co",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [
+      {
+        "address": "hello@grampus.co",
+        "confidence": "highest",
+        "source_url": "https://grampus.co/Career/Hire",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "Fax 0507.1400.3997 E-mail hello@grampus.co TM & \u24d2 2014 - 2024 GRAMPUS\u00b0. All Rights Reserved"
+      }
+    ],
+    "role_emails": [
+      "hello@grampus.co"
+    ],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://grampus.co",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://grampus.co/contactus",
+        "page_type": "contact",
+        "source_type": "archived",
+        "snapshot_date": "2026-02-12"
+      },
+      {
+        "url": "https://grampus.co/company",
+        "page_type": "about",
+        "source_type": "archived",
+        "snapshot_date": "2026-05-15"
+      },
+      {
+        "url": "https://grampus.co/Company/",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://grampus.co/ContactUs",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://grampus.co/Company",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://grampus.co/",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://grampus.co/Game/CookingAdventure",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://grampus.co/Game/MyLittleChef",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://grampus.co/Game/NormaInMetaland",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://grampus.co/Game/BTSCooingOn",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://grampus.co/Studio/GameDiv",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://grampus.co/Studio/MetaDiv",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://grampus.co/Career/Hire",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://grampus.co/Career/InsideGrampus",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://grampus.co/en/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://grampus.co/ja/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "\uc6b0\ub9ac\ub294 \ucd5c\uace0\uc758 \ud488\uc9c8\ub85c, \uae30\uc5b5\uc5d0 \ub0a8\uc744 \uac8c\uc784\uacfc \uba54\ud0c0\uc11c\ube44\uc2a4\ub97c \uc138\uc0c1\uc5d0 \uc81c\uacf5\ud569\ub2c8\ub2e4.",
+    "source_urls": [
+      "https://grampus.co",
+      "https://grampus.co/contactus",
+      "https://grampus.co/company",
+      "https://grampus.co/Company/",
+      "https://grampus.co/ContactUs",
+      "https://grampus.co/Company",
+      "https://grampus.co/",
+      "https://grampus.co/Game/CookingAdventure",
+      "https://grampus.co/Game/MyLittleChef",
+      "https://grampus.co/Game/NormaInMetaland",
+      "https://grampus.co/Game/BTSCooingOn",
+      "https://grampus.co/Studio/GameDiv",
+      "https://grampus.co/Studio/MetaDiv",
+      "https://grampus.co/Career/Hire",
+      "https://grampus.co/Career/InsideGrampus",
+      "https://grampus.co/en/",
+      "https://grampus.co/ja/"
+    ],
+    "reason": "no_named_contacts",
+    "pages_fetched": 42,
+    "keenable_credits_used": 0,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "happyglobalservice.com",
+    "company_name": "HAPPY GLOBAL SERVICE",
+    "website": "https://happyglobalservice.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [
+      {
+        "address": "support@happyglobalservice.com",
+        "confidence": "highest",
+        "source_url": "https://happyglobalservice.com",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "Why Us Industries Global Coverage Contact Connect Email us Support@happyglobalservice.com Call us +1 669 871 3588 Send an inquiry \u2192 \u00a9 2026 Happy Glo"
+      }
+    ],
+    "role_emails": [
+      "support@happyglobalservice.com"
+    ],
+    "email_candidates": [
+      {
+        "address": "assessment@happyglobalservice.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Succession Readiness Assessment",
+        "person_title": "Ceo",
+        "source_url": "https://happyglobalservice.com/board-services",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "benchmark@happyglobalservice.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Executive Compensation Benchmark",
+        "person_title": "Cpo",
+        "source_url": "https://happyglobalservice.com/insights",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "board@happyglobalservice.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "The Board",
+        "person_title": "Ceo",
+        "source_url": "https://happyglobalservice.com/insights",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "c.market@happyglobalservice.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "China Market",
+        "person_title": "Ceo",
+        "source_url": "https://happyglobalservice.com/for-candidates",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "c.scientist@happyglobalservice.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Chief Data Scientist",
+        "person_title": "Cpo",
+        "source_url": "https://happyglobalservice.com/insights",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "chief.scientist@happyglobalservice.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Chief Data Scientist",
+        "person_title": "Cpo",
+        "source_url": "https://happyglobalservice.com/insights",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "chief@happyglobalservice.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Chief Data Scientist",
+        "person_title": "Cpo",
+        "source_url": "https://happyglobalservice.com/insights",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "chief_scientist@happyglobalservice.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Chief Data Scientist",
+        "person_title": "Cpo",
+        "source_url": "https://happyglobalservice.com/insights",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "chiefs@happyglobalservice.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Chief Data Scientist",
+        "person_title": "Cpo",
+        "source_url": "https://happyglobalservice.com/insights",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "china.market@happyglobalservice.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "China Market",
+        "person_title": "Ceo",
+        "source_url": "https://happyglobalservice.com/for-candidates",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "china@happyglobalservice.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "China Market",
+        "person_title": "Ceo",
+        "source_url": "https://happyglobalservice.com/for-candidates",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "china_market@happyglobalservice.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "China Market",
+        "person_title": "Ceo",
+        "source_url": "https://happyglobalservice.com/for-candidates",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "chinam@happyglobalservice.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "China Market",
+        "person_title": "Ceo",
+        "source_url": "https://happyglobalservice.com/for-candidates",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "d.protects@happyglobalservice.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Discretion That Protects",
+        "person_title": "Ceo",
+        "source_url": "https://happyglobalservice.com/methodology",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "discretion.protects@happyglobalservice.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Discretion That Protects",
+        "person_title": "Ceo",
+        "source_url": "https://happyglobalservice.com/methodology",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "discretion@happyglobalservice.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Discretion That Protects",
+        "person_title": "Ceo",
+        "source_url": "https://happyglobalservice.com/methodology",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "discretion_protects@happyglobalservice.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Discretion That Protects",
+        "person_title": "Ceo",
+        "source_url": "https://happyglobalservice.com/methodology",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "discretionp@happyglobalservice.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Discretion That Protects",
+        "person_title": "Ceo",
+        "source_url": "https://happyglobalservice.com/methodology",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "e.benchmark@happyglobalservice.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Executive Compensation Benchmark",
+        "person_title": "Cpo",
+        "source_url": "https://happyglobalservice.com/insights",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "executive.benchmark@happyglobalservice.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Executive Compensation Benchmark",
+        "person_title": "Cpo",
+        "source_url": "https://happyglobalservice.com/insights",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "executive@happyglobalservice.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Executive Compensation Benchmark",
+        "person_title": "Cpo",
+        "source_url": "https://happyglobalservice.com/insights",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "executive_benchmark@happyglobalservice.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Executive Compensation Benchmark",
+        "person_title": "Cpo",
+        "source_url": "https://happyglobalservice.com/insights",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "executiveb@happyglobalservice.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Executive Compensation Benchmark",
+        "person_title": "Cpo",
+        "source_url": "https://happyglobalservice.com/insights",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "market@happyglobalservice.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "China Market",
+        "person_title": "Ceo",
+        "source_url": "https://happyglobalservice.com/for-candidates",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "n.york@happyglobalservice.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "New York",
+        "person_title": "Ceo",
+        "source_url": "https://happyglobalservice.com/track-record",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "new.york@happyglobalservice.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "New York",
+        "person_title": "Ceo",
+        "source_url": "https://happyglobalservice.com/track-record",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "new@happyglobalservice.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "New York",
+        "person_title": "Ceo",
+        "source_url": "https://happyglobalservice.com/track-record",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "new_york@happyglobalservice.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "New York",
+        "person_title": "Ceo",
+        "source_url": "https://happyglobalservice.com/track-record",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "newy@happyglobalservice.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "New York",
+        "person_title": "Ceo",
+        "source_url": "https://happyglobalservice.com/track-record",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "planning@happyglobalservice.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Succession Planning",
+        "person_title": "Ceo",
+        "source_url": "https://happyglobalservice.com/board-services",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "protects@happyglobalservice.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Discretion That Protects",
+        "person_title": "Ceo",
+        "source_url": "https://happyglobalservice.com/methodology",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "s.assessment@happyglobalservice.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Succession Readiness Assessment",
+        "person_title": "Ceo",
+        "source_url": "https://happyglobalservice.com/board-services",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "s.planning@happyglobalservice.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Succession Planning",
+        "person_title": "Ceo",
+        "source_url": "https://happyglobalservice.com/board-services",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "scientist@happyglobalservice.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Chief Data Scientist",
+        "person_title": "Cpo",
+        "source_url": "https://happyglobalservice.com/insights",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "succession.assessment@happyglobalservice.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Succession Readiness Assessment",
+        "person_title": "Ceo",
+        "source_url": "https://happyglobalservice.com/board-services",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "succession.planning@happyglobalservice.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Succession Planning",
+        "person_title": "Ceo",
+        "source_url": "https://happyglobalservice.com/board-services",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "succession@happyglobalservice.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Succession Planning",
+        "person_title": "Ceo",
+        "source_url": "https://happyglobalservice.com/board-services",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "succession_assessment@happyglobalservice.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Succession Readiness Assessment",
+        "person_title": "Ceo",
+        "source_url": "https://happyglobalservice.com/board-services",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "succession_planning@happyglobalservice.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Succession Planning",
+        "person_title": "Ceo",
+        "source_url": "https://happyglobalservice.com/board-services",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "successiona@happyglobalservice.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Succession Readiness Assessment",
+        "person_title": "Ceo",
+        "source_url": "https://happyglobalservice.com/board-services",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "successionp@happyglobalservice.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Succession Planning",
+        "person_title": "Ceo",
+        "source_url": "https://happyglobalservice.com/board-services",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "t.board@happyglobalservice.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "The Board",
+        "person_title": "Ceo",
+        "source_url": "https://happyglobalservice.com/insights",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "the.board@happyglobalservice.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "The Board",
+        "person_title": "Ceo",
+        "source_url": "https://happyglobalservice.com/insights",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "the@happyglobalservice.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "The Board",
+        "person_title": "Ceo",
+        "source_url": "https://happyglobalservice.com/insights",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "the_board@happyglobalservice.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "The Board",
+        "person_title": "Ceo",
+        "source_url": "https://happyglobalservice.com/insights",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "theb@happyglobalservice.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "The Board",
+        "person_title": "Ceo",
+        "source_url": "https://happyglobalservice.com/insights",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "york@happyglobalservice.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "New York",
+        "person_title": "Ceo",
+        "source_url": "https://happyglobalservice.com/track-record",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_pages": [
+      {
+        "url": "https://happyglobalservice.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://happyglobalservice.com/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://happyglobalservice.com/team",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://happyglobalservice.com/",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://happyglobalservice.com/services/executive-search",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://happyglobalservice.com/services/professional-recruitment",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://happyglobalservice.com/services/talent-advisory",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://happyglobalservice.com/industries",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://happyglobalservice.com/why-us",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://happyglobalservice.com/global-coverage",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://happyglobalservice.com/track-record",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://happyglobalservice.com/methodology",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://happyglobalservice.com/board-services",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://happyglobalservice.com/for-candidates",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://happyglobalservice.com/insights",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://happyglobalservice.com/services",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://happyglobalservice.com/privacy-policy",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://happyglobalservice.com/terms-of-service",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [
+      {
+        "page_url": "https://happyglobalservice.com/contact",
+        "action": "",
+        "method": "GET",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://happyglobalservice.com/for-candidates",
+        "action": "",
+        "method": "GET",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      }
+    ],
+    "company_summary": "Executive search, professional recruitment, and talent advisory for companies expanding globally. We connect your leadership and specialist talent across U.S., China, and key international markets.",
+    "source_urls": [
+      "https://happyglobalservice.com",
+      "https://happyglobalservice.com/contact",
+      "https://happyglobalservice.com/team",
+      "https://happyglobalservice.com/",
+      "https://happyglobalservice.com/services/executive-search",
+      "https://happyglobalservice.com/services/professional-recruitment",
+      "https://happyglobalservice.com/services/talent-advisory",
+      "https://happyglobalservice.com/industries",
+      "https://happyglobalservice.com/why-us",
+      "https://happyglobalservice.com/global-coverage",
+      "https://happyglobalservice.com/track-record",
+      "https://happyglobalservice.com/methodology",
+      "https://happyglobalservice.com/board-services",
+      "https://happyglobalservice.com/for-candidates",
+      "https://happyglobalservice.com/insights",
+      "https://happyglobalservice.com/services",
+      "https://happyglobalservice.com/privacy-policy",
+      "https://happyglobalservice.com/terms-of-service"
+    ],
+    "reason": "no_named_contacts",
+    "pages_fetched": 43,
+    "keenable_credits_used": 0,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "lovingheartpublishing.com",
+    "company_name": "LOVING HEART PUBLISHING",
+    "website": "https://lovingheartpublishing.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://lovingheartpublishing.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://lovingheartpublishing.com/",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Discover Loving Heart Publishing - spreading love through words. Sign up for our newsletter and stay updated. Contact us for more information.",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 30,
+    "keenable_credits_used": 4,
+    "keenable_pages_checked": 1
+  },
+  {
+    "company_domain": "makeboard.com",
+    "company_name": "MAKEBOARD",
+    "website": "https://makeboard.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://makeboard.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://makeboard.com/legal/terms",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://makeboard.com/legal/privacy",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Docs, sheets, slides, design, projects and planning \u2014 rebuilt around AI and natural language. It feels like the apps you already use. Only simpler. And far more capable.",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 31,
+    "keenable_credits_used": 2,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "mybotbuddy.co",
+    "company_name": "MY BOT BUDDY",
+    "website": "https://mybotbuddy.co",
+    "status": "error",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "robots_disallowed",
+    "pages_fetched": 0
+  },
+  {
+    "company_domain": "neonalps.com",
+    "company_name": "NEON ALPS",
+    "website": "https://neonalps.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [
+      {
+        "address": "support@neonalps.com",
+        "confidence": "high",
+        "source_url": "https://neonalps.com/privacy",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "s you exchange with us, and replies are sent by e-mail from support@neonalps.com. Support messages may be translated with Google Cloud Tra"
+      }
+    ],
+    "role_emails": [
+      "support@neonalps.com"
+    ],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://neonalps.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://neonalps.com/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://neonalps.com/support",
+        "page_type": "support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://neonalps.com/press",
+        "page_type": "press",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://neonalps.com/press/",
+        "page_type": "press",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://neonalps.com/support/",
+        "page_type": "support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://neonalps.com/contact/",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://neonalps.com/",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://neonalps.com/games/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://neonalps.com/studio/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://neonalps.com/craft/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://neonalps.com/games/puzzlebee/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://neonalps.com/games/shatterbox/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://neonalps.com/games/grand-mischief/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://neonalps.com/games/rustlers/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://neonalps.com/games/the-folded-hall/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://neonalps.com/games/bolt-bay/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://neonalps.com/games/shelfie/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://neonalps.com/games/blossom-belt/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://neonalps.com/games/bingo-bloom/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://neonalps.com/games/pebble-and-plunder/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://neonalps.com/games/sketchy-rides/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://neonalps.com/games/wanna-race/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://neonalps.com/privacy",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [
+      {
+        "page_url": "https://neonalps.com/contact",
+        "action": "/api/contact",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": true
+      },
+      {
+        "page_url": "https://neonalps.com/contact/",
+        "action": "/api/contact",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": true
+      }
+    ],
+    "company_summary": "Neon Alps is an independent Las Vegas game studio making puzzle, physics, board, and story games for mobile and PC.",
+    "source_urls": [
+      "https://neonalps.com/privacy"
+    ],
+    "reason": "no_named_contacts",
+    "pages_fetched": 48,
+    "keenable_credits_used": 0,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "shopeducatedgirl.com",
+    "company_name": "EDUCATED GIRL",
+    "website": "https://shopeducatedgirl.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://shopeducatedgirl.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://shopeducatedgirl.com/",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "We use cookies to analyze website traffic and optimize your website experience. By accepting our use of cookies, your data will be aggregated with all other user data.",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 30,
+    "keenable_credits_used": 3,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "tenttempsolutions.com",
+    "company_name": "TENT TEMP SOLUTIONS",
+    "website": "https://tenttempsolutions.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://tenttempsolutions.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://tenttempsolutions.com/",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Tent Temp Solutions offers expert event staffing and temporary staffing solutions tailored to your needs. Get in touch for reliable service.",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 30,
+    "keenable_credits_used": 3,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "tipafter.com",
+    "company_name": "TIPAFTER",
+    "website": "https://tipafter.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [
+      {
+        "address": "hello@tipafter.com",
+        "confidence": "highest",
+        "source_url": "https://tipafter.com",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "2026 Tip After LLC, a Virginia limited liability company \u00b7 hello@tipafter.com Tip After\u2122 \u00b7 patent pending TipAfter is in a local pilot. T"
+      }
+    ],
+    "role_emails": [
+      "hello@tipafter.com"
+    ],
+    "email_candidates": [
+      {
+        "address": "s.virginia@tipafter.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Southwest Virginia",
+        "person_title": "Owner",
+        "source_url": "https://tipafter.com/privacy",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "southwest.virginia@tipafter.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Southwest Virginia",
+        "person_title": "Owner",
+        "source_url": "https://tipafter.com/privacy",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "southwest@tipafter.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Southwest Virginia",
+        "person_title": "Owner",
+        "source_url": "https://tipafter.com/privacy",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "southwest_virginia@tipafter.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Southwest Virginia",
+        "person_title": "Owner",
+        "source_url": "https://tipafter.com/privacy",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "southwestv@tipafter.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Southwest Virginia",
+        "person_title": "Owner",
+        "source_url": "https://tipafter.com/privacy",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "virginia@tipafter.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Southwest Virginia",
+        "person_title": "Owner",
+        "source_url": "https://tipafter.com/privacy",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_pages": [
+      {
+        "url": "https://tipafter.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://tipafter.com/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://tipafter.com/support",
+        "page_type": "support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://tipafter.com/about",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://tipafter.com/",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://tipafter.com/how-it-works",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://tipafter.com/pricing",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://tipafter.com/for-restaurants",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://tipafter.com/compare",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://tipafter.com/faq",
+        "page_type": "support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://tipafter.com/restaurants/join",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://tipafter.com/demo",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://tipafter.com/eat",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://tipafter.com/waitlist",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://tipafter.com/pricing#money-flow",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://tipafter.com/for-restaurants/compare",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://tipafter.com/drivers",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://tipafter.com/refunds",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://tipafter.com/terms",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://tipafter.com/privacy",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://tipafter.com/accessibility",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Better service. Better food. Better tips. TipAfter is pickup and dine-in ordering by Tip After LLC. Tip only after you get your food, and 100% of tips go to staff. Restaurants pay a flat 8% of menu items, card fees included. Optional delivery uses the restaurant's own drivers.",
+    "source_urls": [
+      "https://tipafter.com",
+      "https://tipafter.com/contact",
+      "https://tipafter.com/support",
+      "https://tipafter.com/about",
+      "https://tipafter.com/",
+      "https://tipafter.com/how-it-works",
+      "https://tipafter.com/pricing",
+      "https://tipafter.com/for-restaurants",
+      "https://tipafter.com/compare",
+      "https://tipafter.com/faq",
+      "https://tipafter.com/restaurants/join",
+      "https://tipafter.com/demo",
+      "https://tipafter.com/eat",
+      "https://tipafter.com/waitlist",
+      "https://tipafter.com/pricing#money-flow",
+      "https://tipafter.com/for-restaurants/compare",
+      "https://tipafter.com/drivers",
+      "https://tipafter.com/refunds",
+      "https://tipafter.com/terms",
+      "https://tipafter.com/privacy",
+      "https://tipafter.com/accessibility"
+    ],
+    "reason": "no_named_contacts",
+    "pages_fetched": 45,
+    "keenable_credits_used": 0,
+    "keenable_pages_checked": 0
+  }
+]
