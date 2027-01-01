@@ -1,0 +1,4939 @@
+[
+  {
+    "company_domain": "cake.com",
+    "company_name": "CAKE",
+    "website": "https://cake.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [
+      {
+        "address": "affiliate@cake.com",
+        "confidence": "medium",
+        "source_url": "https://cake.com/affiliate",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": ""
+      },
+      {
+        "address": "marketplace@cake.com",
+        "confidence": "medium",
+        "source_url": "https://cake.com/privacy",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": ""
+      },
+      {
+        "address": "partnership@cake.com",
+        "confidence": "medium",
+        "source_url": "https://cake.com/partnership",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": ""
+      },
+      {
+        "address": "pr@cake.com",
+        "confidence": "medium",
+        "source_url": "https://cake.com/press",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": ""
+      },
+      {
+        "address": "support@cake.com",
+        "confidence": "medium",
+        "source_url": "https://cake.com",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": ""
+      }
+    ],
+    "role_emails": [
+      "affiliate@cake.com",
+      "marketplace@cake.com",
+      "partnership@cake.com",
+      "pr@cake.com",
+      "support@cake.com"
+    ],
+    "email_candidates": [
+      {
+        "address": "alchemy@cake.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Kreativ Alchemy",
+        "person_title": "Co-Founder",
+        "source_url": "https://cake.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "ballew@cake.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Tina Ballew",
+        "person_title": "Co-Founder",
+        "source_url": "https://cake.com/project-delivery",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "bayley@cake.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Maria Bayley",
+        "person_title": "Marketing Manager",
+        "source_url": "https://cake.com/marketing",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "cargo@cake.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Klever Cargo",
+        "person_title": "Head Of Marketing",
+        "source_url": "https://cake.com/project-delivery",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "content@cake.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "User Content",
+        "person_title": "Owner",
+        "source_url": "https://cake.com/terms",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "d.mandich@cake.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Darko Mandich",
+        "person_title": "Ceo",
+        "source_url": "https://cake.com/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "darko.mandich@cake.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Darko Mandich",
+        "person_title": "Ceo",
+        "source_url": "https://cake.com/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "darko@cake.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Darko Mandich",
+        "person_title": "Ceo",
+        "source_url": "https://cake.com/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "darko_mandich@cake.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Darko Mandich",
+        "person_title": "Ceo",
+        "source_url": "https://cake.com/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "darkom@cake.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Darko Mandich",
+        "person_title": "Ceo",
+        "source_url": "https://cake.com/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "data@cake.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "User Data",
+        "person_title": "Owner",
+        "source_url": "https://cake.com/terms",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "e.industries@cake.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Eden Industries",
+        "person_title": "Founder",
+        "source_url": "https://cake.com/it",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "eden.industries@cake.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Eden Industries",
+        "person_title": "Founder",
+        "source_url": "https://cake.com/it",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "eden@cake.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Eden Industries",
+        "person_title": "Founder",
+        "source_url": "https://cake.com/it",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "eden_industries@cake.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Eden Industries",
+        "person_title": "Founder",
+        "source_url": "https://cake.com/it",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "edeni@cake.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Eden Industries",
+        "person_title": "Founder",
+        "source_url": "https://cake.com/it",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "evolution@cake.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Nerd Evolution",
+        "person_title": "Co-Founder",
+        "source_url": "https://cake.com/team-alignment",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "gadea@cake.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "William Gadea",
+        "person_title": "Founder",
+        "source_url": "https://cake.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "games@cake.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Whiteboard Games",
+        "person_title": "Ceo",
+        "source_url": "https://cake.com/it",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "industries@cake.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Eden Industries",
+        "person_title": "Founder",
+        "source_url": "https://cake.com/it",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "j.tutt@cake.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Jesse Tutt",
+        "person_title": "Founder",
+        "source_url": "https://cake.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "jesse.tutt@cake.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Jesse Tutt",
+        "person_title": "Founder",
+        "source_url": "https://cake.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "jesse@cake.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Jesse Tutt",
+        "person_title": "Founder",
+        "source_url": "https://cake.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "jesse_tutt@cake.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Jesse Tutt",
+        "person_title": "Founder",
+        "source_url": "https://cake.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "jesset@cake.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Jesse Tutt",
+        "person_title": "Founder",
+        "source_url": "https://cake.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "k.alchemy@cake.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Kreativ Alchemy",
+        "person_title": "Co-Founder",
+        "source_url": "https://cake.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "k.cargo@cake.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Klever Cargo",
+        "person_title": "Head Of Marketing",
+        "source_url": "https://cake.com/project-delivery",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "k.ltd@cake.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Keen Ltd",
+        "person_title": "Business Development",
+        "source_url": "https://cake.com/team-alignment",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "keen.ltd@cake.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Keen Ltd",
+        "person_title": "Business Development",
+        "source_url": "https://cake.com/team-alignment",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "keen@cake.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Keen Ltd",
+        "person_title": "Business Development",
+        "source_url": "https://cake.com/team-alignment",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "keen_ltd@cake.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Keen Ltd",
+        "person_title": "Business Development",
+        "source_url": "https://cake.com/team-alignment",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "keenl@cake.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Keen Ltd",
+        "person_title": "Business Development",
+        "source_url": "https://cake.com/team-alignment",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "klever.cargo@cake.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Klever Cargo",
+        "person_title": "Head Of Marketing",
+        "source_url": "https://cake.com/project-delivery",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "klever@cake.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Klever Cargo",
+        "person_title": "Head Of Marketing",
+        "source_url": "https://cake.com/project-delivery",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "klever_cargo@cake.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Klever Cargo",
+        "person_title": "Head Of Marketing",
+        "source_url": "https://cake.com/project-delivery",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "kleverc@cake.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Klever Cargo",
+        "person_title": "Head Of Marketing",
+        "source_url": "https://cake.com/project-delivery",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "kreativ.alchemy@cake.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Kreativ Alchemy",
+        "person_title": "Co-Founder",
+        "source_url": "https://cake.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "kreativ@cake.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Kreativ Alchemy",
+        "person_title": "Co-Founder",
+        "source_url": "https://cake.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "kreativ_alchemy@cake.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Kreativ Alchemy",
+        "person_title": "Co-Founder",
+        "source_url": "https://cake.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "kreativa@cake.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Kreativ Alchemy",
+        "person_title": "Co-Founder",
+        "source_url": "https://cake.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "launch@cake.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Together We Launch",
+        "person_title": "Founder",
+        "source_url": "https://cake.com/operational-visibility",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "ltd@cake.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Keen Ltd",
+        "person_title": "Business Development",
+        "source_url": "https://cake.com/team-alignment",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "m.bayley@cake.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Maria Bayley",
+        "person_title": "Marketing Manager",
+        "source_url": "https://cake.com/marketing",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "mandich@cake.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Darko Mandich",
+        "person_title": "Ceo",
+        "source_url": "https://cake.com/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "maria.bayley@cake.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Maria Bayley",
+        "person_title": "Marketing Manager",
+        "source_url": "https://cake.com/marketing",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "maria@cake.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Maria Bayley",
+        "person_title": "Marketing Manager",
+        "source_url": "https://cake.com/marketing",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "maria_bayley@cake.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Maria Bayley",
+        "person_title": "Marketing Manager",
+        "source_url": "https://cake.com/marketing",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "mariab@cake.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Maria Bayley",
+        "person_title": "Marketing Manager",
+        "source_url": "https://cake.com/marketing",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "media@cake.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Vera Jean Media",
+        "person_title": "Ceo",
+        "source_url": "https://cake.com/workflow-management",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "milic@cake.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Vladimir Milic",
+        "person_title": "Ceo",
+        "source_url": "https://cake.com/marketing",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "n.evolution@cake.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Nerd Evolution",
+        "person_title": "Co-Founder",
+        "source_url": "https://cake.com/team-alignment",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "n.zammit@cake.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Neil Zammit",
+        "person_title": "Co-Founder",
+        "source_url": "https://cake.com/team-alignment",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "neil.zammit@cake.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Neil Zammit",
+        "person_title": "Co-Founder",
+        "source_url": "https://cake.com/team-alignment",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "neil@cake.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Neil Zammit",
+        "person_title": "Co-Founder",
+        "source_url": "https://cake.com/team-alignment",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "neil_zammit@cake.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Neil Zammit",
+        "person_title": "Co-Founder",
+        "source_url": "https://cake.com/team-alignment",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "neilz@cake.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Neil Zammit",
+        "person_title": "Co-Founder",
+        "source_url": "https://cake.com/team-alignment",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "nerd.evolution@cake.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Nerd Evolution",
+        "person_title": "Co-Founder",
+        "source_url": "https://cake.com/team-alignment",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "nerd@cake.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Nerd Evolution",
+        "person_title": "Co-Founder",
+        "source_url": "https://cake.com/team-alignment",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "nerd_evolution@cake.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Nerd Evolution",
+        "person_title": "Co-Founder",
+        "source_url": "https://cake.com/team-alignment",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "nerde@cake.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Nerd Evolution",
+        "person_title": "Co-Founder",
+        "source_url": "https://cake.com/team-alignment",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "p.rights@cake.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Proprietary Rights",
+        "person_title": "Owner",
+        "source_url": "https://cake.com/terms",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "proprietary.rights@cake.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Proprietary Rights",
+        "person_title": "Owner",
+        "source_url": "https://cake.com/terms",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "proprietary@cake.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Proprietary Rights",
+        "person_title": "Owner",
+        "source_url": "https://cake.com/terms",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "proprietary_rights@cake.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Proprietary Rights",
+        "person_title": "Owner",
+        "source_url": "https://cake.com/terms",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "proprietaryr@cake.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Proprietary Rights",
+        "person_title": "Owner",
+        "source_url": "https://cake.com/terms",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "rights@cake.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Proprietary Rights",
+        "person_title": "Owner",
+        "source_url": "https://cake.com/terms",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "t.ballew@cake.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Tina Ballew",
+        "person_title": "Co-Founder",
+        "source_url": "https://cake.com/project-delivery",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "t.launch@cake.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Together We Launch",
+        "person_title": "Founder",
+        "source_url": "https://cake.com/operational-visibility",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "tina.ballew@cake.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Tina Ballew",
+        "person_title": "Co-Founder",
+        "source_url": "https://cake.com/project-delivery",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "tina@cake.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Tina Ballew",
+        "person_title": "Co-Founder",
+        "source_url": "https://cake.com/project-delivery",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "tina_ballew@cake.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Tina Ballew",
+        "person_title": "Co-Founder",
+        "source_url": "https://cake.com/project-delivery",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "tinab@cake.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Tina Ballew",
+        "person_title": "Co-Founder",
+        "source_url": "https://cake.com/project-delivery",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "together.launch@cake.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Together We Launch",
+        "person_title": "Founder",
+        "source_url": "https://cake.com/operational-visibility",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "together@cake.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Together We Launch",
+        "person_title": "Founder",
+        "source_url": "https://cake.com/operational-visibility",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "together_launch@cake.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Together We Launch",
+        "person_title": "Founder",
+        "source_url": "https://cake.com/operational-visibility",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "togetherl@cake.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Together We Launch",
+        "person_title": "Founder",
+        "source_url": "https://cake.com/operational-visibility",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "tutt@cake.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Jesse Tutt",
+        "person_title": "Founder",
+        "source_url": "https://cake.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "u.content@cake.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "User Content",
+        "person_title": "Owner",
+        "source_url": "https://cake.com/terms",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "u.data@cake.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "User Data",
+        "person_title": "Owner",
+        "source_url": "https://cake.com/terms",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "user.content@cake.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "User Content",
+        "person_title": "Owner",
+        "source_url": "https://cake.com/terms",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "user.data@cake.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "User Data",
+        "person_title": "Owner",
+        "source_url": "https://cake.com/terms",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "user@cake.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "User Content",
+        "person_title": "Owner",
+        "source_url": "https://cake.com/terms",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "user_content@cake.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "User Content",
+        "person_title": "Owner",
+        "source_url": "https://cake.com/terms",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "user_data@cake.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "User Data",
+        "person_title": "Owner",
+        "source_url": "https://cake.com/terms",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "userc@cake.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "User Content",
+        "person_title": "Owner",
+        "source_url": "https://cake.com/terms",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "userd@cake.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "User Data",
+        "person_title": "Owner",
+        "source_url": "https://cake.com/terms",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "v.media@cake.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Vera Jean Media",
+        "person_title": "Ceo",
+        "source_url": "https://cake.com/workflow-management",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "v.milic@cake.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Vladimir Milic",
+        "person_title": "Ceo",
+        "source_url": "https://cake.com/marketing",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "vera.media@cake.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Vera Jean Media",
+        "person_title": "Ceo",
+        "source_url": "https://cake.com/workflow-management",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "vera@cake.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Vera Jean Media",
+        "person_title": "Ceo",
+        "source_url": "https://cake.com/workflow-management",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "vera_media@cake.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Vera Jean Media",
+        "person_title": "Ceo",
+        "source_url": "https://cake.com/workflow-management",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "veram@cake.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Vera Jean Media",
+        "person_title": "Ceo",
+        "source_url": "https://cake.com/workflow-management",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "vladimir.milic@cake.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Vladimir Milic",
+        "person_title": "Ceo",
+        "source_url": "https://cake.com/marketing",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "vladimir@cake.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Vladimir Milic",
+        "person_title": "Ceo",
+        "source_url": "https://cake.com/marketing",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "vladimir_milic@cake.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Vladimir Milic",
+        "person_title": "Ceo",
+        "source_url": "https://cake.com/marketing",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "vladimirm@cake.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Vladimir Milic",
+        "person_title": "Ceo",
+        "source_url": "https://cake.com/marketing",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "w.gadea@cake.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "William Gadea",
+        "person_title": "Founder",
+        "source_url": "https://cake.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "w.games@cake.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Whiteboard Games",
+        "person_title": "Ceo",
+        "source_url": "https://cake.com/it",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "whiteboard.games@cake.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Whiteboard Games",
+        "person_title": "Ceo",
+        "source_url": "https://cake.com/it",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "whiteboard@cake.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Whiteboard Games",
+        "person_title": "Ceo",
+        "source_url": "https://cake.com/it",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "whiteboard_games@cake.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Whiteboard Games",
+        "person_title": "Ceo",
+        "source_url": "https://cake.com/it",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "whiteboardg@cake.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Whiteboard Games",
+        "person_title": "Ceo",
+        "source_url": "https://cake.com/it",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "william.gadea@cake.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "William Gadea",
+        "person_title": "Founder",
+        "source_url": "https://cake.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "william@cake.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "William Gadea",
+        "person_title": "Founder",
+        "source_url": "https://cake.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "william_gadea@cake.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "William Gadea",
+        "person_title": "Founder",
+        "source_url": "https://cake.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "williamg@cake.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "William Gadea",
+        "person_title": "Founder",
+        "source_url": "https://cake.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "zammit@cake.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Neil Zammit",
+        "person_title": "Co-Founder",
+        "source_url": "https://cake.com/team-alignment",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_pages": [
+      {
+        "url": "https://cake.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://cake.com/about",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://cake.com/press",
+        "page_type": "press",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://cake.com/help",
+        "page_type": "support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://cake.com/team-alignment",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://cake.com/workflow-management",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://cake.com/help/contact/",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://cake.com/help/contact/sales/",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://cake.com/",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://cake.com/products#clockify",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://cake.com/products#pumble",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://cake.com/products#plaky",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://cake.com/bundle",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://cake.com/project-delivery",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://cake.com/operational-visibility",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://cake.com/marketing",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://cake.com/it",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://cake.com/sales",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://cake.com/construction",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://cake.com/small-medium-business",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://cake.com/enterprise",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://cake.com/careers",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://cake.com/customers",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://cake.com/updates/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://cake.com/roadmap",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://cake.com/tutorials",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://cake.com/help/",
+        "page_type": "support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://cake.com/blog/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://cake.com/pricing",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://cake.com/try",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://cake.com/cdn-cgi/l/email-protection#6b181e1b1b04191f2b080a000e45080406",
+        "page_type": "other",
+        "source_type": "archived",
+        "snapshot_date": "2025-07-20"
+      },
+      {
+        "url": "https://cake.com/suite",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://cake.com/affiliate",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://cake.com/partnership",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://cake.com/feedback",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://cake.com/security",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://cake.com/cookies",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://cake.com/terms",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://cake.com/privacy",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [
+      {
+        "page_url": "https://cake.com/help/contact/sales/",
+        "action": "/help/contact/sales/#wpcf7-f16-o1",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": true
+      }
+    ],
+    "company_summary": "Organize your business with a set of productivity tools from CAKE.com. Get started with Plaky, Pumble, and Clockify.",
+    "source_urls": [
+      "https://cake.com",
+      "https://cake.com/about",
+      "https://cake.com/press",
+      "https://cake.com/help",
+      "https://cake.com/team-alignment",
+      "https://cake.com/workflow-management",
+      "https://cake.com/help/contact/",
+      "https://cake.com/help/contact/sales/",
+      "https://cake.com/",
+      "https://cake.com/products#clockify",
+      "https://cake.com/products#pumble",
+      "https://cake.com/products#plaky",
+      "https://cake.com/bundle",
+      "https://cake.com/project-delivery",
+      "https://cake.com/operational-visibility",
+      "https://cake.com/marketing",
+      "https://cake.com/it",
+      "https://cake.com/sales",
+      "https://cake.com/construction",
+      "https://cake.com/small-medium-business",
+      "https://cake.com/enterprise",
+      "https://cake.com/careers",
+      "https://cake.com/customers",
+      "https://cake.com/updates/",
+      "https://cake.com/roadmap",
+      "https://cake.com/tutorials",
+      "https://cake.com/help/",
+      "https://cake.com/blog/",
+      "https://cake.com/pricing",
+      "https://cake.com/try",
+      "https://cake.com/suite",
+      "https://cake.com/affiliate",
+      "https://cake.com/partnership",
+      "https://cake.com/feedback",
+      "https://cake.com/security",
+      "https://cake.com/cookies",
+      "https://cake.com/terms",
+      "https://cake.com/privacy"
+    ],
+    "reason": "no_named_contacts",
+    "pages_fetched": 63,
+    "keenable_credits_used": 0,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "camilaspressed.com",
+    "company_name": "CAMILA'S PRESSED",
+    "website": "https://camilaspressed.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://camilaspressed.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://camilaspressed.com/pages/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://camilaspressed.com/",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://camilaspressed.com/collections/all",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://camilaspressed.com/customer_authentication/redirect?locale=en\u00aeion_country=US",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://camilaspressed.com/products/30-x-detox-boost-weekly-delivery-%F0%9F%8C%BF?variant=48221896343797",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://camilaspressed.com/products/30-x-blood-flow-boost-weekly-delivery-%E2%9D%A4%EF%B8%8F?variant=48221896081653",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://camilaspressed.com/products/30-x-vitamin-c-boost-weekly-delivery-%F0%9F%8D%8A?variant=48221895753973",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://camilaspressed.com/products/30-x-green-detox-juice-weekly-delivery%F0%9F%8C%BF?variant=48221918429429",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://camilaspressed.com/products/30-x-vitamin-c-juice-weekly-delivery-%F0%9F%8D%8A?variant=48221917905141",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://camilaspressed.com/products/30-x-blood-flow-boost-weekly-delivery-%E2%9D%A4%EF%B8%8F-1?variant=48221917380853",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://camilaspressed.com/products/blood-flow-juice-12-oz?variant=48221909057781",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://camilaspressed.com/products/green-detox-juice-12-oz?variant=48221909385461",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://camilaspressed.com/products/vitamin-c-juice-12-oz?variant=48221909745909",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://camilaspressed.com/products/%E2%9D%A4%EF%B8%8F-blood-flow-boost-shot?variant=48216872222965",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://camilaspressed.com/products/detox-boost-shot-%F0%9F%8C%BF?variant=48216870027509",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://camilaspressed.com/products/%F0%9F%8D%8A-vitamin-c-boost-shot?variant=48216866226421",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://camilaspressed.com/search",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://camilaspressed.com/pages/data-sharing-opt-out",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://camilaspressed.com/policies/privacy-policy",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://camilaspressed.com/products/30-x-blood-flow-boost-weekly-delivery-%E2%9D%A4%EF%B8%8F",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://camilaspressed.com/products/30-x-blood-flow-boost-weekly-delivery-%E2%9D%A4%EF%B8%8F-1",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://camilaspressed.com/products/30-x-detox-boost-weekly-delivery-%F0%9F%8C%BF",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://camilaspressed.com/products/30-x-green-detox-juice-weekly-delivery%F0%9F%8C%BF",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [
+      {
+        "page_url": "https://camilaspressed.com/pages/contact",
+        "action": "/contact#ContactForm-ARUgxeUdZaHN5Vld6Z__contact_form_jWxXkm",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      }
+    ],
+    "company_summary": "Fresh cold-pressed wellness shots made with real fruits and vegetables. Weekly delivery in Los Angeles. Vitamin C, Detox & Blood Flow Boost blends.",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 52,
+    "keenable_credits_used": 5,
+    "keenable_pages_checked": 3
+  },
+  {
+    "company_domain": "charlottean.com",
+    "company_name": "CHARLOTTEAN",
+    "website": "https://charlottean.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://charlottean.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://charlottean.com/default.asp?header",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://charlottean.com/tos.asp",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://charlottean.com/privacy.asp",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Uncover the authentic Charlotte with \"Charlottean,\" your source for Queen City life! From Uptown happenings and Dilworth dining to Southend buzz and Plaza Midwood culture, we bring you hyper-local news, must-attend events, and vibrant community stories. Whether you're a lifelong resident or new to t",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 32,
+    "keenable_credits_used": 4,
+    "keenable_pages_checked": 2
+  },
+  {
+    "company_domain": "dangerouslypositive.com",
+    "company_name": "DANGEROUSLY POSITIVE",
+    "website": "https://dangerouslypositive.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [
+      {
+        "address": "contact@dangerouslypositive.com",
+        "confidence": "high",
+        "source_url": "https://dangerouslypositive.com/pages/contact",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "Contact Contact us at contact@dangerouslypositive.com Or find us on Instagram: @dangerouslypositive"
+      }
+    ],
+    "role_emails": [
+      "contact@dangerouslypositive.com"
+    ],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://dangerouslypositive.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://dangerouslypositive.com/pages/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://dangerouslypositive.com/pages/about-dangerously-positive",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://dangerouslypositive.com/policies/contact-information",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://dangerouslypositive.com/",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://dangerouslypositive.com/collections/all",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://dangerouslypositive.com/products/be-the-reason-someone-smiles-hoodie",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://dangerouslypositive.com/products/be-the-reason-someone-smiles-today-shirt",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://dangerouslypositive.com/products/dangerously-positive-front-logo-only-shirt",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://dangerouslypositive.com/products/dangerously-positive-snapback",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://dangerouslypositive.com/products/good-vibes-change-the-world-t-shirt",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://dangerouslypositive.com/products/heather-microfleece-full-zip-jacket",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://dangerouslypositive.com/products/positive-vibes-good-times-shirt",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://dangerouslypositive.com/products/small-acts-big-impact-shirt",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://dangerouslypositive.com/policies/privacy-policy",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://dangerouslypositive.com/policies/terms-of-service",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://dangerouslypositive.com/policies/shipping-policy",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://dangerouslypositive.com/policies/refund-policy",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://dangerouslypositive.com/customer_authentication/redirect?locale=en\u00aeion_country=US",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [
+      {
+        "page_url": "https://dangerouslypositive.com/pages/contact",
+        "action": "/contact#ContactForm-AS0p3ZDFTSklGMUNId__contact_form_UwiCkQ",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      }
+    ],
+    "company_summary": "Shop Dangerously Positive graphic apparel featuring positive slogans. Wear your optimism and bring good energy wherever you go.",
+    "source_urls": [
+      "https://dangerouslypositive.com/pages/contact",
+      "https://dangerouslypositive.com/policies/contact-information",
+      "https://dangerouslypositive.com/policies/privacy-policy",
+      "https://dangerouslypositive.com/policies/terms-of-service",
+      "https://dangerouslypositive.com/policies/shipping-policy",
+      "https://dangerouslypositive.com/policies/refund-policy"
+    ],
+    "reason": "no_named_contacts",
+    "pages_fetched": 45,
+    "keenable_credits_used": 0,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "datingvegetables.com",
+    "company_name": "DATING VEGETABLES",
+    "website": "https://datingvegetables.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://datingvegetables.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://datingvegetables.com/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://datingvegetables.com/about",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://datingvegetables.com/",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://datingvegetables.com/journal",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://datingvegetables.com/shop",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://datingvegetables.com/cart",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://datingvegetables.com/shop/p/marrakesh-flirt",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://datingvegetables.com/shop/p/slow-toyoko-burn",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://datingvegetables.com/shop/p/swiss-kiss",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [
+      {
+        "page_url": "https://datingvegetables.com",
+        "action": "",
+        "method": "GET",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://datingvegetables.com/contact",
+        "action": "",
+        "method": "GET",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      }
+    ],
+    "company_summary": "Beet \u00b7 Pistachio \u00b7 Cardamon Calmly sweet. Surprisingly spiced .",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 37,
+    "keenable_credits_used": 6,
+    "keenable_pages_checked": 3
+  },
+  {
+    "company_domain": "dewglide.com",
+    "company_name": "DEWGLIDE",
+    "website": "https://dewglide.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [
+      {
+        "address": "hello@dewglide.com",
+        "confidence": "highest",
+        "source_url": "https://dewglide.com",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "a call \u2192 Free 30-minute call \u00b7 No commitment Dew Glide hello@dewglide.com LinkedIn YouTube Privacy Cookie settings \u00a9 2026 DewGlide"
+      }
+    ],
+    "role_emails": [
+      "hello@dewglide.com"
+    ],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://dewglide.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://dewglide.com/privacy",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "AI automation for owner-run businesses. We find what's worth automating together, then I build it in your accounts and hand it over. Start with a free 30-minute call.",
+    "source_urls": [
+      "https://dewglide.com",
+      "https://dewglide.com/privacy"
+    ],
+    "reason": "no_named_contacts",
+    "pages_fetched": 29,
+    "keenable_credits_used": 0,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "drifttherapy.com",
+    "company_name": "DRIFTTHERAPY",
+    "website": "https://drifttherapy.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://drifttherapy.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://drifttherapy.com/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://drifttherapy.com/support",
+        "page_type": "support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://drifttherapy.com/about",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://drifttherapy.com/team",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://drifttherapy.com/contact-us",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://drifttherapy.com/contactus",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://drifttherapy.com/about-us",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://drifttherapy.com/our-team",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://drifttherapy.com/meet-the-team",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://drifttherapy.com/leadership",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://drifttherapy.com/founders",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://drifttherapy.com/people",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://drifttherapy.com/staff",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://drifttherapy.com/press",
+        "page_type": "press",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://drifttherapy.com/media",
+        "page_type": "press",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://drifttherapy.com/help",
+        "page_type": "support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://drifttherapy.com/company",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://drifttherapy.com/who-we-are",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://drifttherapy.com/our-story",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://drifttherapy.com/our-mission",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://drifttherapy.com/get-in-touch",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://drifttherapy.com/reach-us",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://drifttherapy.com/enquiries",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://drifttherapy.com/impressum",
+        "page_type": "press",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://drifttherapy.com/pages/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://drifttherapy.com/pages/contact-us",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://drifttherapy.com/support/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://drifttherapy.com/pages/about-us",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://drifttherapy.com/policies/contact-information",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://drifttherapy.com/collections/all-products",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://drifttherapy.com/collections/t-shirts",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://drifttherapy.com/collections/hoodies-and-sweatshirts",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://drifttherapy.com/collections/hats-and-headwear",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://drifttherapy.com/collections/embroidery",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://drifttherapy.com/collections/laser-engraving-wood",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://drifttherapy.com/collections/laser-engraved-leather",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://drifttherapy.com/collections/laser-engraved-acrylic",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://drifttherapy.com/collections/laser-engraved-glass",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://drifttherapy.com/collections/laser-engraved-slate-stone",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://drifttherapy.com/collections/laser-engraved-metal",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://drifttherapy.com/collections/cutting-boards",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://drifttherapy.com/collections/custom-cnc-wood-signs",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://drifttherapy.com/collections/wall-art",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://drifttherapy.com/collections/wood-furniture",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://drifttherapy.com/collections/inlays-resin-work",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://drifttherapy.com/collections/drinkware",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://drifttherapy.com/collections/office-gifts",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://drifttherapy.com/collections/event-giveaways",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://drifttherapy.com/collections/keychains",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Drift Therapy is a brand founded to encourage the adrenaline-fueled motorsport of drifting as a contributor to better mental health. If you can tandem with that, you are already a part of the culture we seek to grow. We hope to see you at the track enjoying our products, but most importantly, enjoyi",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 52,
+    "keenable_credits_used": 3,
+    "keenable_pages_checked": 1
+  },
+  {
+    "company_domain": "dumost.com",
+    "company_name": "DU-MOST",
+    "website": "https://dumost.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://dumost.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://dumost.com/pages/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [
+      {
+        "page_url": "https://dumost.com/pages/contact",
+        "action": "/contact#contact_form_page",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      }
+    ],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 30,
+    "keenable_credits_used": 4,
+    "keenable_pages_checked": 1
+  },
+  {
+    "company_domain": "endglo.com",
+    "company_name": "ENDGLO",
+    "website": "https://endglo.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [
+      {
+        "address": "support@endglo.com",
+        "confidence": "highest",
+        "source_url": "https://endglo.com",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "this page. Want to know when it is ready? Write to support@endglo.com and we will email you when the first run is set. Shops:"
+      }
+    ],
+    "role_emails": [
+      "support@endglo.com"
+    ],
+    "email_candidates": [
+      {
+        "address": "b.cody@endglo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Brent Cody",
+        "person_title": "Founder",
+        "source_url": "https://endglo.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "brent.cody@endglo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Brent Cody",
+        "person_title": "Founder",
+        "source_url": "https://endglo.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "brent@endglo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Brent Cody",
+        "person_title": "Founder",
+        "source_url": "https://endglo.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "brent_cody@endglo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Brent Cody",
+        "person_title": "Founder",
+        "source_url": "https://endglo.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "brentc@endglo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Brent Cody",
+        "person_title": "Founder",
+        "source_url": "https://endglo.com",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "cody@endglo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Brent Cody",
+        "person_title": "Founder",
+        "source_url": "https://endglo.com",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_pages": [
+      {
+        "url": "https://endglo.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://endglo.com/order/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://endglo.com/dealers/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://endglo.com/policies/#warranty",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://endglo.com/sizes/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://endglo.com/sizes/#sizes-h",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://endglo.com/reorder/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://endglo.com/where-to-buy/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://endglo.com/policies/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [
+      {
+        "page_url": "https://endglo.com/order/",
+        "action": "",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      }
+    ],
+    "company_summary": "EndGlo fiber-optic arrow collars. A bright point at the front of your arrow. No batteries. Made for the traditional bowhunter.",
+    "source_urls": [
+      "https://endglo.com",
+      "https://endglo.com/order/",
+      "https://endglo.com/dealers/",
+      "https://endglo.com/policies/#warranty",
+      "https://endglo.com/sizes/",
+      "https://endglo.com/sizes/#sizes-h",
+      "https://endglo.com/reorder/",
+      "https://endglo.com/where-to-buy/",
+      "https://endglo.com/policies/"
+    ],
+    "reason": "no_named_contacts",
+    "pages_fetched": 36,
+    "keenable_credits_used": 0,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "fero.com",
+    "company_name": "FERO",
+    "website": "https://fero.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [
+      {
+        "address": "forms@feropaymentscience.com",
+        "confidence": "highest",
+        "source_url": "https://fero.com/terms-of-service/",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "ST Amsterdam, the Netherlands. To contact us, please email forms@feropaymentscience.com. There are other terms that may apply to you These terms of"
+      },
+      {
+        "address": "forms@fero.com",
+        "confidence": "high",
+        "source_url": "https://fero.com/privacy-policy/",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "available with Us, You may email Our Grievance Officer at forms@fero.com . We will address Your concerns in accordance with applicab"
+      }
+    ],
+    "role_emails": [
+      "forms@fero.com",
+      "forms@feropaymentscience.com"
+    ],
+    "email_candidates": [
+      {
+        "address": "adopter@fero.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Thoughtful Early Adopter",
+        "person_title": "Founder",
+        "source_url": "https://fero.com/success-stories/leadertec/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "australia@fero.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Fitness Australia",
+        "person_title": "Owner",
+        "source_url": "https://fero.com/success-stories/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "beer@fero.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "My Dear Beer",
+        "person_title": "Ceo",
+        "source_url": "https://fero.com/success-stories/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "bishton@fero.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Elliot Bishton",
+        "person_title": "Founder",
+        "source_url": "https://fero.com/success-stories/engravers-guild/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "bream@fero.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Luke Bream",
+        "person_title": "Ceo",
+        "source_url": "https://fero.com/success-stories/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "brewing@fero.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Crafty Brewing",
+        "person_title": "Business Development",
+        "source_url": "https://fero.com/success-stories/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "c.brewing@fero.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Crafty Brewing",
+        "person_title": "Business Development",
+        "source_url": "https://fero.com/success-stories/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "c.intelligence@fero.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Checkout Intelligence",
+        "person_title": "Founder",
+        "source_url": "https://fero.com/success-stories/engravers-guild/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "c.savage@fero.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Craig Savage",
+        "person_title": "Co-Founder",
+        "source_url": "https://fero.com/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "c.stein@fero.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Chris Stein",
+        "person_title": "Co-Founder",
+        "source_url": "https://fero.com/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "c.stoy@fero.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Christian Stoy",
+        "person_title": "Co-Founder",
+        "source_url": "https://fero.com/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "challenges@fero.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "The Challenges",
+        "person_title": "Founder",
+        "source_url": "https://fero.com/success-stories/leadertec/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "checkout.intelligence@fero.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Checkout Intelligence",
+        "person_title": "Founder",
+        "source_url": "https://fero.com/success-stories/engravers-guild/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "checkout@fero.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Checkout Intelligence",
+        "person_title": "Founder",
+        "source_url": "https://fero.com/success-stories/engravers-guild/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "checkout_intelligence@fero.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Checkout Intelligence",
+        "person_title": "Founder",
+        "source_url": "https://fero.com/success-stories/engravers-guild/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "checkouti@fero.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Checkout Intelligence",
+        "person_title": "Founder",
+        "source_url": "https://fero.com/success-stories/engravers-guild/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "chris.stein@fero.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Chris Stein",
+        "person_title": "Co-Founder",
+        "source_url": "https://fero.com/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "chris@fero.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Chris Stein",
+        "person_title": "Co-Founder",
+        "source_url": "https://fero.com/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "chris_stein@fero.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Chris Stein",
+        "person_title": "Co-Founder",
+        "source_url": "https://fero.com/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "chriss@fero.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Chris Stein",
+        "person_title": "Co-Founder",
+        "source_url": "https://fero.com/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "christian.stoy@fero.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Christian Stoy",
+        "person_title": "Co-Founder",
+        "source_url": "https://fero.com/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "christian@fero.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Christian Stoy",
+        "person_title": "Co-Founder",
+        "source_url": "https://fero.com/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "christian_stoy@fero.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Christian Stoy",
+        "person_title": "Co-Founder",
+        "source_url": "https://fero.com/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "christians@fero.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Christian Stoy",
+        "person_title": "Co-Founder",
+        "source_url": "https://fero.com/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "crafty.brewing@fero.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Crafty Brewing",
+        "person_title": "Business Development",
+        "source_url": "https://fero.com/success-stories/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "crafty@fero.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Crafty Brewing",
+        "person_title": "Business Development",
+        "source_url": "https://fero.com/success-stories/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "crafty_brewing@fero.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Crafty Brewing",
+        "person_title": "Business Development",
+        "source_url": "https://fero.com/success-stories/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "craftyb@fero.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Crafty Brewing",
+        "person_title": "Business Development",
+        "source_url": "https://fero.com/success-stories/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "craig.savage@fero.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Craig Savage",
+        "person_title": "Co-Founder",
+        "source_url": "https://fero.com/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "craig@fero.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Craig Savage",
+        "person_title": "Co-Founder",
+        "source_url": "https://fero.com/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "craig_savage@fero.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Craig Savage",
+        "person_title": "Co-Founder",
+        "source_url": "https://fero.com/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "craigs@fero.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Craig Savage",
+        "person_title": "Co-Founder",
+        "source_url": "https://fero.com/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "d.long@fero.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "David Long",
+        "person_title": "Founder",
+        "source_url": "https://fero.com/success-stories/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "david.long@fero.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "David Long",
+        "person_title": "Founder",
+        "source_url": "https://fero.com/success-stories/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "david@fero.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "David Long",
+        "person_title": "Founder",
+        "source_url": "https://fero.com/success-stories/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "david_long@fero.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "David Long",
+        "person_title": "Founder",
+        "source_url": "https://fero.com/success-stories/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "davidl@fero.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "David Long",
+        "person_title": "Founder",
+        "source_url": "https://fero.com/success-stories/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "e.bishton@fero.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Elliot Bishton",
+        "person_title": "Founder",
+        "source_url": "https://fero.com/success-stories/engravers-guild/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "e.guild@fero.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Engravers Guild",
+        "person_title": "Founder",
+        "source_url": "https://fero.com/success-stories/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "elliot.bishton@fero.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Elliot Bishton",
+        "person_title": "Founder",
+        "source_url": "https://fero.com/success-stories/engravers-guild/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "elliot@fero.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Elliot Bishton",
+        "person_title": "Founder",
+        "source_url": "https://fero.com/success-stories/engravers-guild/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "elliot_bishton@fero.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Elliot Bishton",
+        "person_title": "Founder",
+        "source_url": "https://fero.com/success-stories/engravers-guild/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "elliotb@fero.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Elliot Bishton",
+        "person_title": "Founder",
+        "source_url": "https://fero.com/success-stories/engravers-guild/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "emporium@fero.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Victus Emporium",
+        "person_title": "Founder",
+        "source_url": "https://fero.com/success-stories/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "engravers.guild@fero.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Engravers Guild",
+        "person_title": "Founder",
+        "source_url": "https://fero.com/success-stories/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "engravers@fero.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Engravers Guild",
+        "person_title": "Founder",
+        "source_url": "https://fero.com/success-stories/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "engravers_guild@fero.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Engravers Guild",
+        "person_title": "Founder",
+        "source_url": "https://fero.com/success-stories/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "engraversg@fero.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Engravers Guild",
+        "person_title": "Founder",
+        "source_url": "https://fero.com/success-stories/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "f.australia@fero.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Fitness Australia",
+        "person_title": "Owner",
+        "source_url": "https://fero.com/success-stories/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "fitness.australia@fero.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Fitness Australia",
+        "person_title": "Owner",
+        "source_url": "https://fero.com/success-stories/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "fitness@fero.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Fitness Australia",
+        "person_title": "Owner",
+        "source_url": "https://fero.com/success-stories/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "fitness_australia@fero.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Fitness Australia",
+        "person_title": "Owner",
+        "source_url": "https://fero.com/success-stories/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "fitnessa@fero.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Fitness Australia",
+        "person_title": "Owner",
+        "source_url": "https://fero.com/success-stories/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "g.hess@fero.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "George Hess",
+        "person_title": "Founder",
+        "source_url": "https://fero.com/success-stories/victus-emporium/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "george.hess@fero.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "George Hess",
+        "person_title": "Founder",
+        "source_url": "https://fero.com/success-stories/victus-emporium/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "george@fero.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "George Hess",
+        "person_title": "Founder",
+        "source_url": "https://fero.com/success-stories/victus-emporium/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "george_hess@fero.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "George Hess",
+        "person_title": "Founder",
+        "source_url": "https://fero.com/success-stories/victus-emporium/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "georgeh@fero.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "George Hess",
+        "person_title": "Founder",
+        "source_url": "https://fero.com/success-stories/victus-emporium/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "guild@fero.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Engravers Guild",
+        "person_title": "Founder",
+        "source_url": "https://fero.com/success-stories/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "haigh@fero.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Peter Haigh",
+        "person_title": "Founder",
+        "source_url": "https://fero.com/success-stories/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "hess@fero.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "George Hess",
+        "person_title": "Founder",
+        "source_url": "https://fero.com/success-stories/victus-emporium/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "honey@fero.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Jazz Honey",
+        "person_title": "Ceo",
+        "source_url": "https://fero.com/success-stories/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "hunt@fero.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Lucy Hunt",
+        "person_title": "Head Of Marketing",
+        "source_url": "https://fero.com/success-stories/round-wood/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "intelligence@fero.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Checkout Intelligence",
+        "person_title": "Founder",
+        "source_url": "https://fero.com/success-stories/engravers-guild/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "j.honey@fero.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Jazz Honey",
+        "person_title": "Ceo",
+        "source_url": "https://fero.com/success-stories/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "jazz.honey@fero.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Jazz Honey",
+        "person_title": "Ceo",
+        "source_url": "https://fero.com/success-stories/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "jazz@fero.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Jazz Honey",
+        "person_title": "Ceo",
+        "source_url": "https://fero.com/success-stories/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "jazz_honey@fero.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Jazz Honey",
+        "person_title": "Ceo",
+        "source_url": "https://fero.com/success-stories/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "jazzh@fero.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Jazz Honey",
+        "person_title": "Ceo",
+        "source_url": "https://fero.com/success-stories/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "koffie@fero.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Op Kop Koffie",
+        "person_title": "Co-Founder",
+        "source_url": "https://fero.com/success-stories/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "l.bream@fero.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Luke Bream",
+        "person_title": "Ceo",
+        "source_url": "https://fero.com/success-stories/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "l.hunt@fero.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Lucy Hunt",
+        "person_title": "Head Of Marketing",
+        "source_url": "https://fero.com/success-stories/round-wood/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "long@fero.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "David Long",
+        "person_title": "Founder",
+        "source_url": "https://fero.com/success-stories/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "lucas@fero.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Sam Lucas",
+        "person_title": "Owner",
+        "source_url": "https://fero.com/success-stories/sams-fitness-australia/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "lucy.hunt@fero.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Lucy Hunt",
+        "person_title": "Head Of Marketing",
+        "source_url": "https://fero.com/success-stories/round-wood/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "lucy@fero.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Lucy Hunt",
+        "person_title": "Head Of Marketing",
+        "source_url": "https://fero.com/success-stories/round-wood/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "lucy_hunt@fero.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Lucy Hunt",
+        "person_title": "Head Of Marketing",
+        "source_url": "https://fero.com/success-stories/round-wood/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "lucyh@fero.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Lucy Hunt",
+        "person_title": "Head Of Marketing",
+        "source_url": "https://fero.com/success-stories/round-wood/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "luke.bream@fero.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Luke Bream",
+        "person_title": "Ceo",
+        "source_url": "https://fero.com/success-stories/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "luke@fero.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Luke Bream",
+        "person_title": "Ceo",
+        "source_url": "https://fero.com/success-stories/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "luke_bream@fero.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Luke Bream",
+        "person_title": "Ceo",
+        "source_url": "https://fero.com/success-stories/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "lukeb@fero.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Luke Bream",
+        "person_title": "Ceo",
+        "source_url": "https://fero.com/success-stories/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "m.beer@fero.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "My Dear Beer",
+        "person_title": "Ceo",
+        "source_url": "https://fero.com/success-stories/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "my.beer@fero.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "My Dear Beer",
+        "person_title": "Ceo",
+        "source_url": "https://fero.com/success-stories/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "my@fero.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "My Dear Beer",
+        "person_title": "Ceo",
+        "source_url": "https://fero.com/success-stories/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "my_beer@fero.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "My Dear Beer",
+        "person_title": "Ceo",
+        "source_url": "https://fero.com/success-stories/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "myb@fero.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "My Dear Beer",
+        "person_title": "Ceo",
+        "source_url": "https://fero.com/success-stories/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "o.koffie@fero.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Op Kop Koffie",
+        "person_title": "Co-Founder",
+        "source_url": "https://fero.com/success-stories/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "op.koffie@fero.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Op Kop Koffie",
+        "person_title": "Co-Founder",
+        "source_url": "https://fero.com/success-stories/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "op@fero.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Op Kop Koffie",
+        "person_title": "Co-Founder",
+        "source_url": "https://fero.com/success-stories/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "op_koffie@fero.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Op Kop Koffie",
+        "person_title": "Co-Founder",
+        "source_url": "https://fero.com/success-stories/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "opk@fero.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Op Kop Koffie",
+        "person_title": "Co-Founder",
+        "source_url": "https://fero.com/success-stories/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "p.haigh@fero.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Peter Haigh",
+        "person_title": "Founder",
+        "source_url": "https://fero.com/success-stories/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "p.ryazanov@fero.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Paul Ryazanov",
+        "person_title": "Ceo",
+        "source_url": "https://fero.com/success-stories/cco/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "paul.ryazanov@fero.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Paul Ryazanov",
+        "person_title": "Ceo",
+        "source_url": "https://fero.com/success-stories/cco/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "paul@fero.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Paul Ryazanov",
+        "person_title": "Ceo",
+        "source_url": "https://fero.com/success-stories/cco/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "paul_ryazanov@fero.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Paul Ryazanov",
+        "person_title": "Ceo",
+        "source_url": "https://fero.com/success-stories/cco/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "paulr@fero.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Paul Ryazanov",
+        "person_title": "Ceo",
+        "source_url": "https://fero.com/success-stories/cco/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "peter.haigh@fero.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Peter Haigh",
+        "person_title": "Founder",
+        "source_url": "https://fero.com/success-stories/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "peter@fero.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Peter Haigh",
+        "person_title": "Founder",
+        "source_url": "https://fero.com/success-stories/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "peter_haigh@fero.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Peter Haigh",
+        "person_title": "Founder",
+        "source_url": "https://fero.com/success-stories/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "peterh@fero.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Peter Haigh",
+        "person_title": "Founder",
+        "source_url": "https://fero.com/success-stories/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "r.wood@fero.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Round Wood",
+        "person_title": "Head Of Marketing",
+        "source_url": "https://fero.com/success-stories/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "r.woolliss@fero.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Rick Woolliss",
+        "person_title": "Business Development",
+        "source_url": "https://fero.com/success-stories/crafty-brewing/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "rick.woolliss@fero.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Rick Woolliss",
+        "person_title": "Business Development",
+        "source_url": "https://fero.com/success-stories/crafty-brewing/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "rick@fero.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Rick Woolliss",
+        "person_title": "Business Development",
+        "source_url": "https://fero.com/success-stories/crafty-brewing/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "rick_woolliss@fero.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Rick Woolliss",
+        "person_title": "Business Development",
+        "source_url": "https://fero.com/success-stories/crafty-brewing/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "rickw@fero.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Rick Woolliss",
+        "person_title": "Business Development",
+        "source_url": "https://fero.com/success-stories/crafty-brewing/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "round.wood@fero.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Round Wood",
+        "person_title": "Head Of Marketing",
+        "source_url": "https://fero.com/success-stories/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "round@fero.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Round Wood",
+        "person_title": "Head Of Marketing",
+        "source_url": "https://fero.com/success-stories/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "round_wood@fero.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Round Wood",
+        "person_title": "Head Of Marketing",
+        "source_url": "https://fero.com/success-stories/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "roundw@fero.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Round Wood",
+        "person_title": "Head Of Marketing",
+        "source_url": "https://fero.com/success-stories/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "ryazanov@fero.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Paul Ryazanov",
+        "person_title": "Ceo",
+        "source_url": "https://fero.com/success-stories/cco/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "s.lucas@fero.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Sam Lucas",
+        "person_title": "Owner",
+        "source_url": "https://fero.com/success-stories/sams-fitness-australia/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "s.sriramappa@fero.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Somashekhar Sriramappa",
+        "person_title": "Co-Founder",
+        "source_url": "https://fero.com/success-stories/op-kop-koffie/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "s.tea@fero.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Senza Tea",
+        "person_title": "Founder",
+        "source_url": "https://fero.com/success-stories/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "sam.lucas@fero.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Sam Lucas",
+        "person_title": "Owner",
+        "source_url": "https://fero.com/success-stories/sams-fitness-australia/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "sam@fero.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Sam Lucas",
+        "person_title": "Owner",
+        "source_url": "https://fero.com/success-stories/sams-fitness-australia/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "sam_lucas@fero.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Sam Lucas",
+        "person_title": "Owner",
+        "source_url": "https://fero.com/success-stories/sams-fitness-australia/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "saml@fero.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Sam Lucas",
+        "person_title": "Owner",
+        "source_url": "https://fero.com/success-stories/sams-fitness-australia/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "savage@fero.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Craig Savage",
+        "person_title": "Co-Founder",
+        "source_url": "https://fero.com/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "senza.tea@fero.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Senza Tea",
+        "person_title": "Founder",
+        "source_url": "https://fero.com/success-stories/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "senza@fero.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Senza Tea",
+        "person_title": "Founder",
+        "source_url": "https://fero.com/success-stories/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "senza_tea@fero.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Senza Tea",
+        "person_title": "Founder",
+        "source_url": "https://fero.com/success-stories/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "senzat@fero.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Senza Tea",
+        "person_title": "Founder",
+        "source_url": "https://fero.com/success-stories/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "somashekhar.sriramappa@fero.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Somashekhar Sriramappa",
+        "person_title": "Co-Founder",
+        "source_url": "https://fero.com/success-stories/op-kop-koffie/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "somashekhar@fero.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Somashekhar Sriramappa",
+        "person_title": "Co-Founder",
+        "source_url": "https://fero.com/success-stories/op-kop-koffie/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "somashekhar_sriramappa@fero.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Somashekhar Sriramappa",
+        "person_title": "Co-Founder",
+        "source_url": "https://fero.com/success-stories/op-kop-koffie/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "somashekhars@fero.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Somashekhar Sriramappa",
+        "person_title": "Co-Founder",
+        "source_url": "https://fero.com/success-stories/op-kop-koffie/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "spice@fero.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Ujamaa Spice",
+        "person_title": "Founder",
+        "source_url": "https://fero.com/success-stories/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "sriramappa@fero.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Somashekhar Sriramappa",
+        "person_title": "Co-Founder",
+        "source_url": "https://fero.com/success-stories/op-kop-koffie/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "stein@fero.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Chris Stein",
+        "person_title": "Co-Founder",
+        "source_url": "https://fero.com/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "stoy@fero.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Christian Stoy",
+        "person_title": "Co-Founder",
+        "source_url": "https://fero.com/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "t.adopter@fero.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Thoughtful Early Adopter",
+        "person_title": "Founder",
+        "source_url": "https://fero.com/success-stories/leadertec/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "t.challenges@fero.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "The Challenges",
+        "person_title": "Founder",
+        "source_url": "https://fero.com/success-stories/leadertec/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "tea@fero.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Senza Tea",
+        "person_title": "Founder",
+        "source_url": "https://fero.com/success-stories/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "the.challenges@fero.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "The Challenges",
+        "person_title": "Founder",
+        "source_url": "https://fero.com/success-stories/leadertec/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "the@fero.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "The Challenges",
+        "person_title": "Founder",
+        "source_url": "https://fero.com/success-stories/leadertec/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "the_challenges@fero.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "The Challenges",
+        "person_title": "Founder",
+        "source_url": "https://fero.com/success-stories/leadertec/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "thec@fero.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "The Challenges",
+        "person_title": "Founder",
+        "source_url": "https://fero.com/success-stories/leadertec/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "thoughtful.adopter@fero.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Thoughtful Early Adopter",
+        "person_title": "Founder",
+        "source_url": "https://fero.com/success-stories/leadertec/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "thoughtful@fero.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Thoughtful Early Adopter",
+        "person_title": "Founder",
+        "source_url": "https://fero.com/success-stories/leadertec/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "thoughtful_adopter@fero.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Thoughtful Early Adopter",
+        "person_title": "Founder",
+        "source_url": "https://fero.com/success-stories/leadertec/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "thoughtfula@fero.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Thoughtful Early Adopter",
+        "person_title": "Founder",
+        "source_url": "https://fero.com/success-stories/leadertec/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "u.spice@fero.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Ujamaa Spice",
+        "person_title": "Founder",
+        "source_url": "https://fero.com/success-stories/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "ujamaa.spice@fero.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Ujamaa Spice",
+        "person_title": "Founder",
+        "source_url": "https://fero.com/success-stories/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "ujamaa@fero.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Ujamaa Spice",
+        "person_title": "Founder",
+        "source_url": "https://fero.com/success-stories/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "ujamaa_spice@fero.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Ujamaa Spice",
+        "person_title": "Founder",
+        "source_url": "https://fero.com/success-stories/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "ujamaas@fero.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Ujamaa Spice",
+        "person_title": "Founder",
+        "source_url": "https://fero.com/success-stories/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "v.emporium@fero.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Victus Emporium",
+        "person_title": "Founder",
+        "source_url": "https://fero.com/success-stories/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "victus.emporium@fero.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Victus Emporium",
+        "person_title": "Founder",
+        "source_url": "https://fero.com/success-stories/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "victus@fero.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Victus Emporium",
+        "person_title": "Founder",
+        "source_url": "https://fero.com/success-stories/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "victus_emporium@fero.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Victus Emporium",
+        "person_title": "Founder",
+        "source_url": "https://fero.com/success-stories/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "victuse@fero.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Victus Emporium",
+        "person_title": "Founder",
+        "source_url": "https://fero.com/success-stories/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "w.david@fero.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "When David",
+        "person_title": "Founder",
+        "source_url": "https://fero.com/success-stories/babouche-golf/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "when.david@fero.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "When David",
+        "person_title": "Founder",
+        "source_url": "https://fero.com/success-stories/babouche-golf/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "when@fero.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "When David",
+        "person_title": "Founder",
+        "source_url": "https://fero.com/success-stories/babouche-golf/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "when_david@fero.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "When David",
+        "person_title": "Founder",
+        "source_url": "https://fero.com/success-stories/babouche-golf/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "whend@fero.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "When David",
+        "person_title": "Founder",
+        "source_url": "https://fero.com/success-stories/babouche-golf/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "wood@fero.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Round Wood",
+        "person_title": "Head Of Marketing",
+        "source_url": "https://fero.com/success-stories/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "woolliss@fero.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Rick Woolliss",
+        "person_title": "Business Development",
+        "source_url": "https://fero.com/success-stories/crafty-brewing/",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_pages": [
+      {
+        "url": "https://fero.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://fero.com/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://fero.com/about",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://fero.com/contact-us",
+        "page_type": "contact",
+        "source_type": "archived",
+        "snapshot_date": "2024-10-14"
+      },
+      {
+        "url": "https://fero.com/about-us",
+        "page_type": "about",
+        "source_type": "archived",
+        "snapshot_date": "2024-11-12"
+      },
+      {
+        "url": "https://fero.com/help",
+        "page_type": "support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://fero.com/pages/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://fero.com/support/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://fero.com/about/",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://fero.com/success-stories/fire-pit-company/",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://fero.com/agency-partners/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://fero.com/talk-to-a-fero-specialist/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://fero.com/",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://fero.com/fero-smart-checkout/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://fero.com/woocommerce-checkout-plugin/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://fero.com/magento-2-checkout-extension/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://fero.com/onboarding/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://fero.com/frequently-asked-questions/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://fero.com/industries/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://fero.com/industries/fashion-checkout/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://fero.com/industries/beauty-wellness-checkout/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://fero.com/industries/food-drink-checkout/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://fero.com/industries/home-garden-checkout/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://fero.com/industries/sports-outdoors-checkout/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://fero.com/industries/b2b-checkout/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://fero.com/success-stories/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://fero.com/insights/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://fero.com/pricing/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://fero.com/go/store-fit-check/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://fero.com/checkout-intelligence/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://fero.com/success-stories/crafty-brewing/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://fero.com/success-stories/sams-fitness-australia/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://fero.com/success-stories/babouche-golf/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://fero.com/success-stories/engravers-guild/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://fero.com/success-stories/lash-perfect/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://fero.com/success-stories/op-kop-koffie/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://fero.com/success-stories/victus-emporium/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://fero.com/success-stories/bedstar/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://fero.com/success-stories/round-wood/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://fero.com/success-stories/cco/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://fero.com/success-stories/itbay/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://fero.com/success-stories/leadertec/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://fero.com/success-stories/shewee/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://fero.com/success-stories/valentte/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://fero.com/success-stories/rudi-and-bear/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://fero.com/privacy-policy/",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://fero.com/terms-of-service/",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://fero.com/cookies-policy/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [
+      {
+        "page_url": "https://fero.com/contact",
+        "action": "/contact/",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://fero.com/contact-us",
+        "action": "",
+        "method": "GET",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://fero.com/pages/contact",
+        "action": "/contact/",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://fero.com/support/contact",
+        "action": "/contact/",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://fero.com/talk-to-a-fero-specialist/",
+        "action": "/talk-to-a-fero-specialist/",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message"
+        ],
+        "captcha_protected": false
+      }
+    ],
+    "company_summary": "FERO tailors checkout messages, cross-sells based on basket contents, delivery choices and payment options to each shopper. Test it on your store.",
+    "source_urls": [
+      "https://fero.com/contact-us",
+      "https://fero.com/privacy-policy/",
+      "https://fero.com/terms-of-service/"
+    ],
+    "reason": "no_named_contacts",
+    "pages_fetched": 68,
+    "keenable_credits_used": 0,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "forevertruth.com",
+    "company_name": "FOREVER TRUTH",
+    "website": "https://forevertruth.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [
+      {
+        "address": "christy@forevertruth.com",
+        "confidence": "highest",
+        "source_url": "https://forevertruth.com/pages/contact-us",
+        "source_type": "archived",
+        "snapshot_date": "2023-10-02",
+        "context_snippet": ""
+      },
+      {
+        "address": "support@forevertruth.com",
+        "confidence": "highest",
+        "source_url": "https://forevertruth.com/pages/contact-us",
+        "source_type": "archived",
+        "snapshot_date": "2023-10-02",
+        "context_snippet": ") For wholesale, click here . support@forevertruth.com My Account Welcom"
+      }
+    ],
+    "role_emails": [
+      "christy@forevertruth.com",
+      "support@forevertruth.com"
+    ],
+    "email_candidates": [
+      {
+        "address": "f.truth@forevertruth.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Forever Truth",
+        "person_title": "Owner",
+        "source_url": "https://forevertruth.com/pages/about-2-0",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "forever.truth@forevertruth.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Forever Truth",
+        "person_title": "Owner",
+        "source_url": "https://forevertruth.com/pages/about-2-0",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "forever@forevertruth.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Forever Truth",
+        "person_title": "Owner",
+        "source_url": "https://forevertruth.com/pages/about-2-0",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "forever_truth@forevertruth.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Forever Truth",
+        "person_title": "Owner",
+        "source_url": "https://forevertruth.com/pages/about-2-0",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "forevert@forevertruth.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Forever Truth",
+        "person_title": "Owner",
+        "source_url": "https://forevertruth.com/pages/about-2-0",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "truth@forevertruth.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Forever Truth",
+        "person_title": "Owner",
+        "source_url": "https://forevertruth.com/pages/about-2-0",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_pages": [
+      {
+        "url": "https://forevertruth.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://forevertruth.com/pages/contact-us",
+        "page_type": "contact",
+        "source_type": "archived",
+        "snapshot_date": "2023-10-02"
+      },
+      {
+        "url": "https://forevertruth.com/pages/about-2-0",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://forevertruth.com/pages/contact-us-2-0",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://forevertruth.com/collections/womens",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://forevertruth.com/collections/womens-necklaces",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://forevertruth.com/collections/womens-bracelet",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://forevertruth.com/collections/womens-rings",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://forevertruth.com/collections/anklet",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://forevertruth.com/collections/mens-1",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://forevertruth.com/collections/mens-necklaces",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://forevertruth.com/collections/mens-bracelets",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://forevertruth.com/collections/mens-rings",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://forevertruth.com/blogs/blog",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://forevertruth.com/account",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://forevertruth.com/search",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://forevertruth.com/",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://forevertruth.com/cart",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://forevertruth.com/collections/all",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://forevertruth.com/collections/womens/products/true-love-waits-ring",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://forevertruth.com/collections/womens/products/trust-in-the-lord-diamond-cz-ring",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://forevertruth.com/collections/womens/products/bangles-for-i-know-the-plans-bracelet-in-stainless",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://forevertruth.com/collections/womens/products/stainless-put-on-the-full-armor-ring",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://forevertruth.com/collections/womens/products/blessed-is-she-bangle-bracelet",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://forevertruth.com/collections/womens/products/bangles-trust-in-the-lord-bracelet-in-stainless",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://forevertruth.com/collections/womens/products/small-side-cross-necklace",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://forevertruth.com/collections/womens/products/silver-trust-in-the-lord-ring",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://forevertruth.com/collections/mens-1/products/signet-cross-ring",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://forevertruth.com/collections/mens-1/products/cross-necklace",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://forevertruth.com/collections/mens-1/products/beaded-cross-bracelet",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://forevertruth.com/collections/mens-1/products/be-still-and-know-cross-necklace",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://forevertruth.com/collections/mens-1/products/stainless-i-can-do-etched-cross-necklace",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://forevertruth.com/collections/mens-1/products/a-faithful-man-ring",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://forevertruth.com/collections/mens-1/products/jesus-ring",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://forevertruth.com/collections/mens-1/products/woven-cross-bracelet",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://forevertruth.com/collections/loved-collection",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://forevertruth.com/collections/bestsellers",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://forevertruth.com/collections/bracelets",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://forevertruth.com/collections/necklaces",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://forevertruth.com/collections/rings",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://forevertruth.com/products/for-such-a-time-as-this-bangle-bracelet",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://forevertruth.com/products/you-are-beautiful-bangle-bracelet",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://forevertruth.com/policies/shipping-policy",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://forevertruth.com/policies/refund-policy",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://forevertruth.com/pages/find-your-ring-size",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://forevertruth.com/policies/terms-of-service",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://forevertruth.com/policies/privacy-policy",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [
+      {
+        "page_url": "https://forevertruth.com/pages/contact-us",
+        "action": "/contact#contact_form",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://forevertruth.com/pages/contact-us-2-0",
+        "action": "/contact#contact-template--16374077128867__form",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": true
+      }
+    ],
+    "company_summary": "Bible verse rings, necklaces and bracelets for men and women. Each jewelry piece has a scripture engraved onto it. This is an elegant way for anyone to always display and hold on to the Forever Truth.",
+    "source_urls": [
+      "https://forevertruth.com/pages/contact-us"
+    ],
+    "reason": "no_named_contacts",
+    "pages_fetched": 73,
+    "keenable_credits_used": 0,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "getarcis.com",
+    "company_name": "ARCIS",
+    "website": "https://getarcis.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [
+      {
+        "address": "founder@getarcis.com",
+        "confidence": "highest",
+        "source_url": "https://getarcis.com",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "alk \u2014 investors, partners, or a simple question \u2014 write to founder@getarcis.com ."
+      }
+    ],
+    "role_emails": [
+      "founder@getarcis.com"
+    ],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://getarcis.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://getarcis.com/fr/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Arcis is a project in the making. Infostealers lift credentials straight from employees\u2019 machines and put them into circulation.",
+    "source_urls": [
+      "https://getarcis.com",
+      "https://getarcis.com/fr/"
+    ],
+    "reason": "no_named_contacts",
+    "pages_fetched": 29,
+    "keenable_credits_used": 0,
+    "keenable_pages_checked": 0
+  }
+]
