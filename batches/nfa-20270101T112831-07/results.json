@@ -1,0 +1,3924 @@
+[
+  {
+    "company_domain": "dutyride.com",
+    "company_name": "DUTYRIDE",
+    "website": "https://dutyride.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [
+      {
+        "address": "hello@dutyride.com",
+        "confidence": "highest",
+        "source_url": "https://dutyride.com",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "ot be guaranteed. Examples on this site are illustrations. hello@dutyride.com Powered by Evenore Solutions"
+      },
+      {
+        "address": "support@dutyride.com",
+        "confidence": "highest",
+        "source_url": "https://dutyride.com",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": ""
+      }
+    ],
+    "role_emails": [
+      "hello@dutyride.com",
+      "support@dutyride.com"
+    ],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://dutyride.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://dutyride.com/support",
+        "page_type": "support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://dutyride.com/help",
+        "page_type": "support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://dutyride.com/support/",
+        "page_type": "support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://dutyride.com/cookies/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://dutyride.com/",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://dutyride.com/#how",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://dutyride.com/cost-sharing/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://dutyride.com/guides/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://dutyride.com/faq/",
+        "page_type": "support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://dutyride.com/help/",
+        "page_type": "support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://dutyride.com/#waitlist",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://dutyride.com/guides/shift-work-alarm/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://dutyride.com/guides/carpool-dallas-fort-worth/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://dutyride.com/guides/split-carpool-costs/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://dutyride.com/guides/carpool-insurance-tax/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://dutyride.com/guides/night-shift-drive-home/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://dutyride.com/guides/walk-to-your-car/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://dutyride.com/terms/",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://dutyride.com/privacy/",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://dutyride.com/app-privacy/",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://dutyride.com/app-terms/",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://dutyride.com/delete-account/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [
+      {
+        "page_url": "https://dutyride.com/support",
+        "action": "/api/support",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": true
+      },
+      {
+        "page_url": "https://dutyride.com/support/",
+        "action": "/api/support",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": true
+      }
+    ],
+    "company_summary": "Join the Dallas-area waitlist for DutyRide, an app in development for shift workers to plan roster-based alarms, share rides with coworkers and split trip costs.",
+    "source_urls": [
+      "https://dutyride.com",
+      "https://dutyride.com/support",
+      "https://dutyride.com/help",
+      "https://dutyride.com/support/",
+      "https://dutyride.com/cookies/",
+      "https://dutyride.com/",
+      "https://dutyride.com/#how",
+      "https://dutyride.com/cost-sharing/",
+      "https://dutyride.com/guides/",
+      "https://dutyride.com/faq/",
+      "https://dutyride.com/help/",
+      "https://dutyride.com/#waitlist",
+      "https://dutyride.com/guides/shift-work-alarm/",
+      "https://dutyride.com/guides/carpool-dallas-fort-worth/",
+      "https://dutyride.com/guides/split-carpool-costs/",
+      "https://dutyride.com/guides/carpool-insurance-tax/",
+      "https://dutyride.com/guides/night-shift-drive-home/",
+      "https://dutyride.com/guides/walk-to-your-car/",
+      "https://dutyride.com/terms/",
+      "https://dutyride.com/privacy/",
+      "https://dutyride.com/app-privacy/",
+      "https://dutyride.com/app-terms/",
+      "https://dutyride.com/delete-account/"
+    ],
+    "reason": "no_named_contacts",
+    "pages_fetched": 48,
+    "keenable_credits_used": 0,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "fetchpace.com",
+    "company_name": "FETCHPACE",
+    "website": "https://fetchpace.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [
+      {
+        "address": "info@fetchpace.com",
+        "confidence": "highest",
+        "source_url": "https://fetchpace.com/contact",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "Shipley ST, Springdale AR 72764 Phone +1 479-344-3667 Email info@fetchpace.com Hours Mon\u2013Fri, 8am\u20136pm CST Send us a message Fill out the f"
+      },
+      {
+        "address": "support@fetchpace.com",
+        "confidence": "high",
+        "source_url": "https://fetchpace.com/help",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "a Ticket Not urgent? Submit a ticket and we'll follow up at support@fetchpace.com. Submit a Ticket Common questions When will FetchPace be pu"
+      }
+    ],
+    "role_emails": [
+      "info@fetchpace.com",
+      "support@fetchpace.com"
+    ],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://fetchpace.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://fetchpace.com/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://fetchpace.com/support",
+        "page_type": "support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://fetchpace.com/about",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://fetchpace.com/team",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://fetchpace.com/contact-us",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://fetchpace.com/contactus",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://fetchpace.com/about-us",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://fetchpace.com/our-team",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://fetchpace.com/meet-the-team",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://fetchpace.com/leadership",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://fetchpace.com/founders",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://fetchpace.com/people",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://fetchpace.com/staff",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://fetchpace.com/press",
+        "page_type": "press",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://fetchpace.com/media",
+        "page_type": "press",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://fetchpace.com/help",
+        "page_type": "support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://fetchpace.com/company",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://fetchpace.com/who-we-are",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://fetchpace.com/our-story",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://fetchpace.com/our-mission",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://fetchpace.com/get-in-touch",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://fetchpace.com/reach-us",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://fetchpace.com/enquiries",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://fetchpace.com/impressum",
+        "page_type": "press",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://fetchpace.com/pages/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://fetchpace.com/pages/contact-us",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://fetchpace.com/support/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://fetchpace.com/",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://fetchpace.com/features",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://fetchpace.com/pricing",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://fetchpace.com/careers",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://fetchpace.com/docs",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://fetchpace.com/privacy",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [
+      {
+        "page_url": "https://fetchpace.com/contact",
+        "action": "",
+        "method": "GET",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://fetchpace.com/help",
+        "action": "",
+        "method": "GET",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://fetchpace.com/careers",
+        "action": "",
+        "method": "GET",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      }
+    ],
+    "company_summary": "FetchPace automates your dog daycare workflow, staffing, scheduling, client management, and payments. You just love the dogs \u2014 we handle everything else.",
+    "source_urls": [
+      "https://fetchpace.com/contact",
+      "https://fetchpace.com/about",
+      "https://fetchpace.com/help",
+      "https://fetchpace.com/careers",
+      "https://fetchpace.com/privacy"
+    ],
+    "reason": "no_named_contacts",
+    "pages_fetched": 34,
+    "keenable_credits_used": 0,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "fileandgo.com",
+    "company_name": "FILE AND GO",
+    "website": "https://fileandgo.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [
+      {
+        "address": "legal@fileandgo.com",
+        "confidence": "medium",
+        "source_url": "https://fileandgo.com/terms-of-service/",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": ""
+      },
+      {
+        "address": "orders@fileandgo.com",
+        "confidence": "medium",
+        "source_url": "https://fileandgo.com/for-homeowners",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": ""
+      },
+      {
+        "address": "support@fileandgo.com",
+        "confidence": "medium",
+        "source_url": "https://fileandgo.com/terms-of-service/",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": ""
+      }
+    ],
+    "role_emails": [
+      "legal@fileandgo.com",
+      "orders@fileandgo.com",
+      "support@fileandgo.com"
+    ],
+    "email_candidates": [
+      {
+        "address": "around@fileandgo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Common Mistakes Around",
+        "person_title": "Owner",
+        "source_url": "https://fileandgo.com/resource-hub/who-must-file/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "authorization@fileandgo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Getting Proper Authorization",
+        "person_title": "Owner",
+        "source_url": "https://fileandgo.com/resource-hub/contractors-guide/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "b.situations@fileandgo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Builder Situations",
+        "person_title": "Owner",
+        "source_url": "https://fileandgo.com/resource-hub/homeowners-guide/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "builder.situations@fileandgo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Builder Situations",
+        "person_title": "Owner",
+        "source_url": "https://fileandgo.com/resource-hub/homeowners-guide/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "builder@fileandgo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Builder Situations",
+        "person_title": "Owner",
+        "source_url": "https://fileandgo.com/resource-hub/homeowners-guide/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "builder_situations@fileandgo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Builder Situations",
+        "person_title": "Owner",
+        "source_url": "https://fileandgo.com/resource-hub/homeowners-guide/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "builders@fileandgo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Builder Situations",
+        "person_title": "Owner",
+        "source_url": "https://fileandgo.com/resource-hub/homeowners-guide/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "c.around@fileandgo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Common Mistakes Around",
+        "person_title": "Owner",
+        "source_url": "https://fileandgo.com/resource-hub/who-must-file/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "c.law@fileandgo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Construction Lien Law",
+        "person_title": "Owner",
+        "source_url": "https://fileandgo.com/resource-hub/what-is-an-noc/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "c.out@fileandgo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Closing Out",
+        "person_title": "Owner",
+        "source_url": "https://fileandgo.com/resource-hub/deadlines/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "c.projects@fileandgo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Commercial Property Projects",
+        "person_title": "Owner",
+        "source_url": "https://fileandgo.com/resource-hub/who-must-file/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "closing.out@fileandgo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Closing Out",
+        "person_title": "Owner",
+        "source_url": "https://fileandgo.com/resource-hub/deadlines/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "closing@fileandgo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Closing Out",
+        "person_title": "Owner",
+        "source_url": "https://fileandgo.com/resource-hub/deadlines/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "closing_out@fileandgo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Closing Out",
+        "person_title": "Owner",
+        "source_url": "https://fileandgo.com/resource-hub/deadlines/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "closingo@fileandgo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Closing Out",
+        "person_title": "Owner",
+        "source_url": "https://fileandgo.com/resource-hub/deadlines/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "commercial.projects@fileandgo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Commercial Property Projects",
+        "person_title": "Owner",
+        "source_url": "https://fileandgo.com/resource-hub/who-must-file/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "commercial@fileandgo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Commercial Property Projects",
+        "person_title": "Owner",
+        "source_url": "https://fileandgo.com/resource-hub/who-must-file/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "commercial_projects@fileandgo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Commercial Property Projects",
+        "person_title": "Owner",
+        "source_url": "https://fileandgo.com/resource-hub/who-must-file/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "commercialp@fileandgo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Commercial Property Projects",
+        "person_title": "Owner",
+        "source_url": "https://fileandgo.com/resource-hub/who-must-file/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "common.around@fileandgo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Common Mistakes Around",
+        "person_title": "Owner",
+        "source_url": "https://fileandgo.com/resource-hub/who-must-file/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "common@fileandgo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Common Mistakes Around",
+        "person_title": "Owner",
+        "source_url": "https://fileandgo.com/resource-hub/who-must-file/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "common_around@fileandgo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Common Mistakes Around",
+        "person_title": "Owner",
+        "source_url": "https://fileandgo.com/resource-hub/who-must-file/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "commona@fileandgo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Common Mistakes Around",
+        "person_title": "Owner",
+        "source_url": "https://fileandgo.com/resource-hub/who-must-file/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "connect@fileandgo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Notary Connect",
+        "person_title": "Owner",
+        "source_url": "https://fileandgo.com/resource-hub/broward-county/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "construction.law@fileandgo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Construction Lien Law",
+        "person_title": "Owner",
+        "source_url": "https://fileandgo.com/resource-hub/what-is-an-noc/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "construction@fileandgo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Construction Lien Law",
+        "person_title": "Owner",
+        "source_url": "https://fileandgo.com/resource-hub/what-is-an-noc/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "construction_law@fileandgo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Construction Lien Law",
+        "person_title": "Owner",
+        "source_url": "https://fileandgo.com/resource-hub/what-is-an-noc/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "constructionl@fileandgo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Construction Lien Law",
+        "person_title": "Owner",
+        "source_url": "https://fileandgo.com/resource-hub/what-is-an-noc/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "contractor@fileandgo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "The Contractor",
+        "person_title": "Owner",
+        "source_url": "https://fileandgo.com/resource-hub/who-must-file/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "differences@fileandgo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Key Differences",
+        "person_title": "Owner",
+        "source_url": "https://fileandgo.com/resource-hub",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "email@fileandgo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Project Property Email",
+        "person_title": "Owner",
+        "source_url": "https://fileandgo.com/map",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "explained@fileandgo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Key Differences Explained",
+        "person_title": "Owner",
+        "source_url": "https://fileandgo.com/resource-hub/noc-vs-nto/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "f.notice@fileandgo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Florida Notice",
+        "person_title": "Owner",
+        "source_url": "https://fileandgo.com/resource-hub/contractors-guide/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "f.questions@fileandgo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Frequently Asked Questions",
+        "person_title": "Owner",
+        "source_url": "https://fileandgo.com/resource-hub/who-must-file/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "f.statute@fileandgo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Florida Statute",
+        "person_title": "Owner",
+        "source_url": "https://fileandgo.com/resource-hub/what-is-an-noc/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "f.trail@fileandgo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Full Paper Trail",
+        "person_title": "Owner",
+        "source_url": "https://fileandgo.com/resource-hub/contractors-guide/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "file@fileandgo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Who Must File",
+        "person_title": "Owner",
+        "source_url": "https://fileandgo.com/resource-hub/who-must-file/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "florida.notice@fileandgo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Florida Notice",
+        "person_title": "Owner",
+        "source_url": "https://fileandgo.com/resource-hub/contractors-guide/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "florida.statute@fileandgo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Florida Statute",
+        "person_title": "Owner",
+        "source_url": "https://fileandgo.com/resource-hub/what-is-an-noc/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "florida@fileandgo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Florida Statute",
+        "person_title": "Owner",
+        "source_url": "https://fileandgo.com/resource-hub/what-is-an-noc/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "florida_notice@fileandgo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Florida Notice",
+        "person_title": "Owner",
+        "source_url": "https://fileandgo.com/resource-hub/contractors-guide/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "florida_statute@fileandgo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Florida Statute",
+        "person_title": "Owner",
+        "source_url": "https://fileandgo.com/resource-hub/what-is-an-noc/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "floridan@fileandgo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Florida Notice",
+        "person_title": "Owner",
+        "source_url": "https://fileandgo.com/resource-hub/contractors-guide/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "floridas@fileandgo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Florida Statute",
+        "person_title": "Owner",
+        "source_url": "https://fileandgo.com/resource-hub/what-is-an-noc/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "frequently.questions@fileandgo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Frequently Asked Questions",
+        "person_title": "Owner",
+        "source_url": "https://fileandgo.com/resource-hub/who-must-file/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "frequently@fileandgo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Frequently Asked Questions",
+        "person_title": "Owner",
+        "source_url": "https://fileandgo.com/resource-hub/who-must-file/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "frequently_questions@fileandgo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Frequently Asked Questions",
+        "person_title": "Owner",
+        "source_url": "https://fileandgo.com/resource-hub/who-must-file/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "frequentlyq@fileandgo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Frequently Asked Questions",
+        "person_title": "Owner",
+        "source_url": "https://fileandgo.com/resource-hub/who-must-file/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "full.trail@fileandgo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Full Paper Trail",
+        "person_title": "Owner",
+        "source_url": "https://fileandgo.com/resource-hub/contractors-guide/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "full@fileandgo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Full Paper Trail",
+        "person_title": "Owner",
+        "source_url": "https://fileandgo.com/resource-hub/contractors-guide/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "full_trail@fileandgo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Full Paper Trail",
+        "person_title": "Owner",
+        "source_url": "https://fileandgo.com/resource-hub/contractors-guide/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "fullt@fileandgo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Full Paper Trail",
+        "person_title": "Owner",
+        "source_url": "https://fileandgo.com/resource-hub/contractors-guide/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "g.authorization@fileandgo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Getting Proper Authorization",
+        "person_title": "Owner",
+        "source_url": "https://fileandgo.com/resource-hub/contractors-guide/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "getting.authorization@fileandgo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Getting Proper Authorization",
+        "person_title": "Owner",
+        "source_url": "https://fileandgo.com/resource-hub/contractors-guide/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "getting@fileandgo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Getting Proper Authorization",
+        "person_title": "Owner",
+        "source_url": "https://fileandgo.com/resource-hub/contractors-guide/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "getting_authorization@fileandgo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Getting Proper Authorization",
+        "person_title": "Owner",
+        "source_url": "https://fileandgo.com/resource-hub/contractors-guide/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "gettinga@fileandgo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Getting Proper Authorization",
+        "person_title": "Owner",
+        "source_url": "https://fileandgo.com/resource-hub/contractors-guide/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "h.without@fileandgo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Homeowner Renovating Without",
+        "person_title": "Owner",
+        "source_url": "https://fileandgo.com/resource-hub/consequences/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "homeowner.without@fileandgo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Homeowner Renovating Without",
+        "person_title": "Owner",
+        "source_url": "https://fileandgo.com/resource-hub/consequences/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "homeowner@fileandgo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Homeowner Renovating Without",
+        "person_title": "Owner",
+        "source_url": "https://fileandgo.com/resource-hub/consequences/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "homeowner_without@fileandgo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Homeowner Renovating Without",
+        "person_title": "Owner",
+        "source_url": "https://fileandgo.com/resource-hub/consequences/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "homeownerw@fileandgo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Homeowner Renovating Without",
+        "person_title": "Owner",
+        "source_url": "https://fileandgo.com/resource-hub/consequences/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "i.notices@fileandgo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Ignoring Notices",
+        "person_title": "Owner",
+        "source_url": "https://fileandgo.com/resource-hub/homeowners-guide/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "ignoring.notices@fileandgo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Ignoring Notices",
+        "person_title": "Owner",
+        "source_url": "https://fileandgo.com/resource-hub/homeowners-guide/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "ignoring@fileandgo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Ignoring Notices",
+        "person_title": "Owner",
+        "source_url": "https://fileandgo.com/resource-hub/homeowners-guide/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "ignoring_notices@fileandgo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Ignoring Notices",
+        "person_title": "Owner",
+        "source_url": "https://fileandgo.com/resource-hub/homeowners-guide/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "ignoringn@fileandgo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Ignoring Notices",
+        "person_title": "Owner",
+        "source_url": "https://fileandgo.com/resource-hub/homeowners-guide/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "is@fileandgo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Why Is",
+        "person_title": "Owner",
+        "source_url": "https://fileandgo.com/resource-hub/what-is-an-noc/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "k.differences@fileandgo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Key Differences",
+        "person_title": "Owner",
+        "source_url": "https://fileandgo.com/resource-hub",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "k.explained@fileandgo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Key Differences Explained",
+        "person_title": "Owner",
+        "source_url": "https://fileandgo.com/resource-hub/noc-vs-nto/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "k.takeaways@fileandgo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Key Takeaways",
+        "person_title": "Owner",
+        "source_url": "https://fileandgo.com/resource-hub/contractors-guide/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "key.differences@fileandgo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Key Differences",
+        "person_title": "Owner",
+        "source_url": "https://fileandgo.com/resource-hub",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "key.explained@fileandgo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Key Differences Explained",
+        "person_title": "Owner",
+        "source_url": "https://fileandgo.com/resource-hub/noc-vs-nto/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "key.takeaways@fileandgo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Key Takeaways",
+        "person_title": "Owner",
+        "source_url": "https://fileandgo.com/resource-hub/contractors-guide/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "key@fileandgo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Key Differences",
+        "person_title": "Owner",
+        "source_url": "https://fileandgo.com/resource-hub",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "key_differences@fileandgo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Key Differences",
+        "person_title": "Owner",
+        "source_url": "https://fileandgo.com/resource-hub",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "key_explained@fileandgo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Key Differences Explained",
+        "person_title": "Owner",
+        "source_url": "https://fileandgo.com/resource-hub/noc-vs-nto/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "key_takeaways@fileandgo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Key Takeaways",
+        "person_title": "Owner",
+        "source_url": "https://fileandgo.com/resource-hub/contractors-guide/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "keyd@fileandgo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Key Differences",
+        "person_title": "Owner",
+        "source_url": "https://fileandgo.com/resource-hub",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "keye@fileandgo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Key Differences Explained",
+        "person_title": "Owner",
+        "source_url": "https://fileandgo.com/resource-hub/noc-vs-nto/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "keyt@fileandgo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Key Takeaways",
+        "person_title": "Owner",
+        "source_url": "https://fileandgo.com/resource-hub/contractors-guide/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "law@fileandgo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Construction Lien Law",
+        "person_title": "Owner",
+        "source_url": "https://fileandgo.com/resource-hub/what-is-an-noc/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "m.florida@fileandgo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Most Florida",
+        "person_title": "Owner",
+        "source_url": "https://fileandgo.com/resource-hub/homeowners-guide/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "mistakes@fileandgo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "The Biggest Mistakes",
+        "person_title": "Owner",
+        "source_url": "https://fileandgo.com/resource-hub/consequences/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "most.florida@fileandgo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Most Florida",
+        "person_title": "Owner",
+        "source_url": "https://fileandgo.com/resource-hub/homeowners-guide/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "most@fileandgo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Most Florida",
+        "person_title": "Owner",
+        "source_url": "https://fileandgo.com/resource-hub/homeowners-guide/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "most_florida@fileandgo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Most Florida",
+        "person_title": "Owner",
+        "source_url": "https://fileandgo.com/resource-hub/homeowners-guide/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "mostf@fileandgo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Most Florida",
+        "person_title": "Owner",
+        "source_url": "https://fileandgo.com/resource-hub/homeowners-guide/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "n.connect@fileandgo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Notary Connect",
+        "person_title": "Owner",
+        "source_url": "https://fileandgo.com/resource-hub/broward-county/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "n.review@fileandgo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Needs Review",
+        "person_title": "Owner",
+        "source_url": "https://fileandgo.com/map",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "name@fileandgo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Property Name",
+        "person_title": "Owner",
+        "source_url": "https://fileandgo.com/signup2",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "needs.review@fileandgo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Needs Review",
+        "person_title": "Owner",
+        "source_url": "https://fileandgo.com/map",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "needs@fileandgo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Needs Review",
+        "person_title": "Owner",
+        "source_url": "https://fileandgo.com/map",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "needs_review@fileandgo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Needs Review",
+        "person_title": "Owner",
+        "source_url": "https://fileandgo.com/map",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "needsr@fileandgo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Needs Review",
+        "person_title": "Owner",
+        "source_url": "https://fileandgo.com/map",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "notarization@fileandgo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Remote Online Notarization",
+        "person_title": "Owner",
+        "source_url": "https://fileandgo.com/resource-hub/how-to-file/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "notary.connect@fileandgo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Notary Connect",
+        "person_title": "Owner",
+        "source_url": "https://fileandgo.com/resource-hub/broward-county/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "notary@fileandgo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Notary Connect",
+        "person_title": "Owner",
+        "source_url": "https://fileandgo.com/resource-hub/broward-county/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "notary_connect@fileandgo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Notary Connect",
+        "person_title": "Owner",
+        "source_url": "https://fileandgo.com/resource-hub/broward-county/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "notaryc@fileandgo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Notary Connect",
+        "person_title": "Owner",
+        "source_url": "https://fileandgo.com/resource-hub/broward-county/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "notice@fileandgo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "The Notice",
+        "person_title": "Owner",
+        "source_url": "https://fileandgo.com/resource-hub/noc-vs-nto/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "notices@fileandgo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Ignoring Notices",
+        "person_title": "Owner",
+        "source_url": "https://fileandgo.com/resource-hub/homeowners-guide/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "o.records@fileandgo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Official Records",
+        "person_title": "Owner",
+        "source_url": "https://fileandgo.com/resource-hub/orange-county/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "official.records@fileandgo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Official Records",
+        "person_title": "Owner",
+        "source_url": "https://fileandgo.com/resource-hub/orange-county/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "official@fileandgo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Official Records",
+        "person_title": "Owner",
+        "source_url": "https://fileandgo.com/resource-hub/orange-county/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "official_records@fileandgo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Official Records",
+        "person_title": "Owner",
+        "source_url": "https://fileandgo.com/resource-hub/orange-county/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "officialr@fileandgo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Official Records",
+        "person_title": "Owner",
+        "source_url": "https://fileandgo.com/resource-hub/orange-county/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "out@fileandgo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Closing Out",
+        "person_title": "Owner",
+        "source_url": "https://fileandgo.com/resource-hub/deadlines/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "p.email@fileandgo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Project Property Email",
+        "person_title": "Owner",
+        "source_url": "https://fileandgo.com/map",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "p.name@fileandgo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Property Name",
+        "person_title": "Owner",
+        "source_url": "https://fileandgo.com/signup2",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "pricing@fileandgo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "See Pricing",
+        "person_title": "Owner",
+        "source_url": "https://fileandgo.com/resource-hub/who-must-file/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "project.email@fileandgo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Project Property Email",
+        "person_title": "Owner",
+        "source_url": "https://fileandgo.com/map",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "project.name@fileandgo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Project Property Name",
+        "person_title": "Owner",
+        "source_url": "https://fileandgo.com/map",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "project@fileandgo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Project Property Name",
+        "person_title": "Owner",
+        "source_url": "https://fileandgo.com/map",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "project_email@fileandgo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Project Property Email",
+        "person_title": "Owner",
+        "source_url": "https://fileandgo.com/map",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "project_name@fileandgo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Project Property Name",
+        "person_title": "Owner",
+        "source_url": "https://fileandgo.com/map",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "projecte@fileandgo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Project Property Email",
+        "person_title": "Owner",
+        "source_url": "https://fileandgo.com/map",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "projectn@fileandgo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Project Property Name",
+        "person_title": "Owner",
+        "source_url": "https://fileandgo.com/map",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "projects@fileandgo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Commercial Property Projects",
+        "person_title": "Owner",
+        "source_url": "https://fileandgo.com/resource-hub/who-must-file/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "property.name@fileandgo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Property Name",
+        "person_title": "Owner",
+        "source_url": "https://fileandgo.com/signup2",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "property@fileandgo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "The Property",
+        "person_title": "Owner",
+        "source_url": "https://fileandgo.com/resource-hub/who-must-file/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "property_name@fileandgo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Property Name",
+        "person_title": "Owner",
+        "source_url": "https://fileandgo.com/signup2",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "propertyn@fileandgo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Property Name",
+        "person_title": "Owner",
+        "source_url": "https://fileandgo.com/signup2",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "questions@fileandgo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Frequently Asked Questions",
+        "person_title": "Owner",
+        "source_url": "https://fileandgo.com/resource-hub/who-must-file/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "r.notarization@fileandgo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Remote Online Notarization",
+        "person_title": "Owner",
+        "source_url": "https://fileandgo.com/resource-hub/how-to-file/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "records@fileandgo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Official Records",
+        "person_title": "Owner",
+        "source_url": "https://fileandgo.com/resource-hub/orange-county/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "remote.notarization@fileandgo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Remote Online Notarization",
+        "person_title": "Owner",
+        "source_url": "https://fileandgo.com/resource-hub/how-to-file/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "remote@fileandgo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Remote Online Notarization",
+        "person_title": "Owner",
+        "source_url": "https://fileandgo.com/resource-hub/how-to-file/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "remote_notarization@fileandgo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Remote Online Notarization",
+        "person_title": "Owner",
+        "source_url": "https://fileandgo.com/resource-hub/how-to-file/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "remoten@fileandgo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Remote Online Notarization",
+        "person_title": "Owner",
+        "source_url": "https://fileandgo.com/resource-hub/how-to-file/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "review@fileandgo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Needs Review",
+        "person_title": "Owner",
+        "source_url": "https://fileandgo.com/map",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "s.pricing@fileandgo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "See Pricing",
+        "person_title": "Owner",
+        "source_url": "https://fileandgo.com/resource-hub/who-must-file/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "see.pricing@fileandgo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "See Pricing",
+        "person_title": "Owner",
+        "source_url": "https://fileandgo.com/resource-hub/who-must-file/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "see@fileandgo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "See Pricing",
+        "person_title": "Owner",
+        "source_url": "https://fileandgo.com/resource-hub/who-must-file/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "see_pricing@fileandgo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "See Pricing",
+        "person_title": "Owner",
+        "source_url": "https://fileandgo.com/resource-hub/who-must-file/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "seep@fileandgo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "See Pricing",
+        "person_title": "Owner",
+        "source_url": "https://fileandgo.com/resource-hub/who-must-file/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "situations@fileandgo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Builder Situations",
+        "person_title": "Owner",
+        "source_url": "https://fileandgo.com/resource-hub/homeowners-guide/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "statute@fileandgo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Florida Statute",
+        "person_title": "Owner",
+        "source_url": "https://fileandgo.com/resource-hub/what-is-an-noc/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "t.contractor@fileandgo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "The Contractor",
+        "person_title": "Owner",
+        "source_url": "https://fileandgo.com/resource-hub/who-must-file/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "t.mistakes@fileandgo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "The Biggest Mistakes",
+        "person_title": "Owner",
+        "source_url": "https://fileandgo.com/resource-hub/consequences/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "t.notice@fileandgo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "The Notice",
+        "person_title": "Owner",
+        "source_url": "https://fileandgo.com/resource-hub/noc-vs-nto/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "t.property@fileandgo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "The Property",
+        "person_title": "Owner",
+        "source_url": "https://fileandgo.com/resource-hub/who-must-file/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "takeaways@fileandgo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Key Takeaways",
+        "person_title": "Owner",
+        "source_url": "https://fileandgo.com/resource-hub/contractors-guide/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "the.contractor@fileandgo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "The Contractor",
+        "person_title": "Owner",
+        "source_url": "https://fileandgo.com/resource-hub/who-must-file/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "the.mistakes@fileandgo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "The Biggest Mistakes",
+        "person_title": "Owner",
+        "source_url": "https://fileandgo.com/resource-hub/consequences/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "the.notice@fileandgo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "The Notice",
+        "person_title": "Owner",
+        "source_url": "https://fileandgo.com/resource-hub/noc-vs-nto/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "the.property@fileandgo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "The Property",
+        "person_title": "Owner",
+        "source_url": "https://fileandgo.com/resource-hub/who-must-file/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "the@fileandgo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "The Property",
+        "person_title": "Owner",
+        "source_url": "https://fileandgo.com/resource-hub/who-must-file/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "the_contractor@fileandgo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "The Contractor",
+        "person_title": "Owner",
+        "source_url": "https://fileandgo.com/resource-hub/who-must-file/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "the_mistakes@fileandgo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "The Biggest Mistakes",
+        "person_title": "Owner",
+        "source_url": "https://fileandgo.com/resource-hub/consequences/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "the_notice@fileandgo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "The Notice",
+        "person_title": "Owner",
+        "source_url": "https://fileandgo.com/resource-hub/noc-vs-nto/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "the_property@fileandgo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "The Property",
+        "person_title": "Owner",
+        "source_url": "https://fileandgo.com/resource-hub/who-must-file/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "thec@fileandgo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "The Contractor",
+        "person_title": "Owner",
+        "source_url": "https://fileandgo.com/resource-hub/who-must-file/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "them@fileandgo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "The Biggest Mistakes",
+        "person_title": "Owner",
+        "source_url": "https://fileandgo.com/resource-hub/consequences/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "then@fileandgo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "The Notice",
+        "person_title": "Owner",
+        "source_url": "https://fileandgo.com/resource-hub/noc-vs-nto/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "thep@fileandgo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "The Property",
+        "person_title": "Owner",
+        "source_url": "https://fileandgo.com/resource-hub/who-must-file/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "trail@fileandgo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Full Paper Trail",
+        "person_title": "Owner",
+        "source_url": "https://fileandgo.com/resource-hub/contractors-guide/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "u.florida@fileandgo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Use Florida",
+        "person_title": "Owner",
+        "source_url": "https://fileandgo.com/resource-hub/how-to-file/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "use.florida@fileandgo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Use Florida",
+        "person_title": "Owner",
+        "source_url": "https://fileandgo.com/resource-hub/how-to-file/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "use@fileandgo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Use Florida",
+        "person_title": "Owner",
+        "source_url": "https://fileandgo.com/resource-hub/how-to-file/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "use_florida@fileandgo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Use Florida",
+        "person_title": "Owner",
+        "source_url": "https://fileandgo.com/resource-hub/how-to-file/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "usef@fileandgo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Use Florida",
+        "person_title": "Owner",
+        "source_url": "https://fileandgo.com/resource-hub/how-to-file/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "w.file@fileandgo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Who Must File",
+        "person_title": "Owner",
+        "source_url": "https://fileandgo.com/resource-hub/who-must-file/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "w.is@fileandgo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Why Is",
+        "person_title": "Owner",
+        "source_url": "https://fileandgo.com/resource-hub/what-is-an-noc/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "who.file@fileandgo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Who Must File",
+        "person_title": "Owner",
+        "source_url": "https://fileandgo.com/resource-hub/who-must-file/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "who@fileandgo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Who Must File",
+        "person_title": "Owner",
+        "source_url": "https://fileandgo.com/resource-hub/who-must-file/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "who_file@fileandgo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Who Must File",
+        "person_title": "Owner",
+        "source_url": "https://fileandgo.com/resource-hub/who-must-file/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "whof@fileandgo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Who Must File",
+        "person_title": "Owner",
+        "source_url": "https://fileandgo.com/resource-hub/who-must-file/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "why.is@fileandgo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Why Is",
+        "person_title": "Owner",
+        "source_url": "https://fileandgo.com/resource-hub/what-is-an-noc/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "why@fileandgo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Why Is",
+        "person_title": "Owner",
+        "source_url": "https://fileandgo.com/resource-hub/what-is-an-noc/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "why_is@fileandgo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Why Is",
+        "person_title": "Owner",
+        "source_url": "https://fileandgo.com/resource-hub/what-is-an-noc/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "whyi@fileandgo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Why Is",
+        "person_title": "Owner",
+        "source_url": "https://fileandgo.com/resource-hub/what-is-an-noc/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "without@fileandgo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Homeowner Renovating Without",
+        "person_title": "Owner",
+        "source_url": "https://fileandgo.com/resource-hub/consequences/",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_pages": [
+      {
+        "url": "https://fileandgo.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://fileandgo.com/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://fileandgo.com/about",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://fileandgo.com/contact-us",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://fileandgo.com/pages/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://fileandgo.com/pages/contact-us",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://fileandgo.com/support/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://fileandgo.com/#contact",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://fileandgo.com/pdf-compressor/",
+        "page_type": "press",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://fileandgo.com/notary-connect-info/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://fileandgo.com/pricing",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://fileandgo.com/resource-hub",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://fileandgo.com/resource-hub/what-is-an-noc/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://fileandgo.com/resource-hub/who-must-file/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://fileandgo.com/resource-hub/how-to-file/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://fileandgo.com/resource-hub/deadlines/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://fileandgo.com/resource-hub/consequences/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://fileandgo.com/resource-hub/noc-vs-nto/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://fileandgo.com/resource-hub/contractors-guide/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://fileandgo.com/resource-hub/homeowners-guide/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://fileandgo.com/resource-hub/amend-terminate/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://fileandgo.com/resource-hub/forms-templates/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://fileandgo.com/resource-hub/broward-county/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://fileandgo.com/resource-hub/miami-dade-county/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://fileandgo.com/resource-hub/orange-county/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://fileandgo.com/sign-in/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://fileandgo.com/signup2",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://fileandgo.com/order-status",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://fileandgo.com/map",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://fileandgo.com/map?submit_type=upload",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://fileandgo.com/ecertification/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://fileandgo.com/for-construction-professionals",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://fileandgo.com/for-homeowners",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://fileandgo.com/sign-up",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://fileandgo.com/plans",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://fileandgo.com/",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://fileandgo.com/my-account",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://fileandgo.com/terms-of-service/",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [
+      {
+        "page_url": "https://fileandgo.com",
+        "action": "",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": true
+      },
+      {
+        "page_url": "https://fileandgo.com/#contact",
+        "action": "",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": true
+      },
+      {
+        "page_url": "https://fileandgo.com/",
+        "action": "",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": true
+      }
+    ],
+    "company_summary": "Streamline Notice Of Commencement filings with FileAndGo's paperless solution. Digital NOC creation, e-signatures, recordability reviews, and direct e-recording to county clerks.",
+    "source_urls": [
+      "https://fileandgo.com/for-homeowners",
+      "https://fileandgo.com/terms-of-service/"
+    ],
+    "reason": "no_named_contacts",
+    "pages_fetched": 59,
+    "keenable_credits_used": 0,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "glowequestrian.com",
+    "company_name": "GLOW EQUESTRIAN",
+    "website": "https://glowequestrian.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [
+      {
+        "address": "support@glowequestrian.com",
+        "confidence": "highest",
+        "source_url": "https://glowequestrian.com/pages/glow-guide",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "protocol \u2014 whether you have one horse or ten. Support@GlowEquestrian.com (855) 799-GLOW Ready to Get Starte"
+      }
+    ],
+    "role_emails": [
+      "support@glowequestrian.com"
+    ],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://glowequestrian.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://glowequestrian.com/pages/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://glowequestrian.com/policies/contact-information",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://glowequestrian.com/",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://glowequestrian.com/pages/glow-guide",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://glowequestrian.com/blogs/the-glow-journal",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://glowequestrian.com/cart",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://glowequestrian.com/products/glow%E2%84%A2-mane-tail-conditioner-1",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://glowequestrian.com/products/glow-hoof-butter",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://glowequestrian.com/products/glow-cleanse%E2%84%A2-mane-tail-shampoo-1",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://glowequestrian.com/products/glow-system",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://glowequestrian.com/collections/shop",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://glowequestrian.com/pages/whats-on-your-horse",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://glowequestrian.com/blogs/the-glow-journal/best-sulfate-free-hair-treatment-horses",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://glowequestrian.com/blogs/the-glow-journal/best-silicone-free-hair-treatment-horses",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://glowequestrian.com/blogs/the-glow-journal/why-silicone-free-hair-products-horses",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://glowequestrian.com/blogs/the-glow-journal/silicone-free-hair-care-benefits-horses",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://glowequestrian.com/blogs/the-glow-journal/does-mane-and-tail-really-work-for-horses",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://glowequestrian.com/blogs/the-glow-journal/mane-and-tail-repair-and-strengthening-shampoo",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://glowequestrian.com/policies/privacy-policy",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://glowequestrian.com/policies/shipping-policy",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://glowequestrian.com/policies/refund-policy",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://glowequestrian.com/policies/terms-of-service",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [
+      {
+        "page_url": "https://glowequestrian.com/pages/contact",
+        "action": "/contact#ContactForm",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      }
+    ],
+    "company_summary": "Glow Equestrian",
+    "source_urls": [
+      "https://glowequestrian.com/policies/contact-information",
+      "https://glowequestrian.com/pages/glow-guide",
+      "https://glowequestrian.com/policies/privacy-policy",
+      "https://glowequestrian.com/policies/shipping-policy",
+      "https://glowequestrian.com/policies/refund-policy",
+      "https://glowequestrian.com/policies/terms-of-service"
+    ],
+    "reason": "no_named_contacts",
+    "pages_fetched": 49,
+    "keenable_credits_used": 0,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "mynoid.com",
+    "company_name": "MYNOID",
+    "website": "https://mynoid.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [
+      {
+        "address": "abuse@mynoid.com",
+        "confidence": "high",
+        "source_url": "https://mynoid.com/terms/",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": ""
+      },
+      {
+        "address": "legal@mynoid.com",
+        "confidence": "high",
+        "source_url": "https://mynoid.com/terms/",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": ""
+      },
+      {
+        "address": "press@mynoid.com",
+        "confidence": "high",
+        "source_url": "https://mynoid.com/press",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": ""
+      },
+      {
+        "address": "privacy@mynoid.com",
+        "confidence": "high",
+        "source_url": "https://mynoid.com/privacy/",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": ""
+      },
+      {
+        "address": "security@mynoid.com",
+        "confidence": "high",
+        "source_url": "https://mynoid.com/privacy/",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": ""
+      },
+      {
+        "address": "support@mynoid.com",
+        "confidence": "high",
+        "source_url": "https://mynoid.com",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": ""
+      },
+      {
+        "address": "support@mynoid.com?subject=mynoid%20benchmark%20submission",
+        "confidence": "medium",
+        "source_url": "https://mynoid.com/benchmarks/",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": ""
+      }
+    ],
+    "role_emails": [
+      "abuse@mynoid.com",
+      "legal@mynoid.com",
+      "press@mynoid.com",
+      "privacy@mynoid.com",
+      "security@mynoid.com",
+      "support@mynoid.com",
+      "support@mynoid.com?subject=mynoid%20benchmark%20submission"
+    ],
+    "email_candidates": [
+      {
+        "address": "onboarding@mynoid.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Partner Onboarding",
+        "person_title": "Owner",
+        "source_url": "https://mynoid.com/use-cases/private-documents/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "p.onboarding@mynoid.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Partner Onboarding",
+        "person_title": "Owner",
+        "source_url": "https://mynoid.com/use-cases/private-documents/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "partner.onboarding@mynoid.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Partner Onboarding",
+        "person_title": "Owner",
+        "source_url": "https://mynoid.com/use-cases/private-documents/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "partner@mynoid.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Partner Onboarding",
+        "person_title": "Owner",
+        "source_url": "https://mynoid.com/use-cases/private-documents/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "partner_onboarding@mynoid.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Partner Onboarding",
+        "person_title": "Owner",
+        "source_url": "https://mynoid.com/use-cases/private-documents/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "partnero@mynoid.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Partner Onboarding",
+        "person_title": "Owner",
+        "source_url": "https://mynoid.com/use-cases/private-documents/",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_pages": [
+      {
+        "url": "https://mynoid.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mynoid.com/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mynoid.com/support",
+        "page_type": "support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mynoid.com/about",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mynoid.com/press",
+        "page_type": "press",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mynoid.com/support/",
+        "page_type": "support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mynoid.com/contact/",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mynoid.com/docs/about/whats-new/",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mynoid.com/about/",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mynoid.com/press/",
+        "page_type": "press",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mynoid.com/",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mynoid.com/pricing/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mynoid.com/docs/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mynoid.com/blog/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mynoid.com/download/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mynoid.com/features/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mynoid.com/use-cases/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mynoid.com/models/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mynoid.com/benchmarks/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mynoid.com/try/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mynoid.com/features/#forgetting",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mynoid.com/docs/privacy/network-history/",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mynoid.com/features/#ask",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mynoid.com/features/#models",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mynoid.com/features/#remember",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mynoid.com/features/#today",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mynoid.com/features/#documents",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mynoid.com/features/#assistants",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mynoid.com/features/#voice",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mynoid.com/features/#receipt",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mynoid.com/features/#devices",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mynoid.com/features/#data",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mynoid.com/features/#languages",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mynoid.com/use-cases/private-documents/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mynoid.com/use-cases/medical-and-healthcare/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mynoid.com/use-cases/legal-and-compliance/",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mynoid.com/use-cases/travel-and-offline/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mynoid.com/use-cases/family-and-home-sharing/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mynoid.com/use-cases/research-and-memory/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mynoid.com/docs/models/choose-a-model/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mynoid.com/devices/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mynoid.com/privacy/",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mynoid.com/release-log/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mynoid.com/guide/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mynoid.com/features/all/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mynoid.com/ambassadors/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mynoid.com/terms/",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mynoid.com/refund/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [
+      {
+        "page_url": "https://mynoid.com/contact",
+        "action": "/api/contact",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": true
+      },
+      {
+        "page_url": "https://mynoid.com/support",
+        "action": "/api/support",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message"
+        ],
+        "captcha_protected": true
+      },
+      {
+        "page_url": "https://mynoid.com/support/",
+        "action": "/api/support",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message"
+        ],
+        "captcha_protected": true
+      },
+      {
+        "page_url": "https://mynoid.com/contact/",
+        "action": "/api/contact",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": true
+      },
+      {
+        "page_url": "https://mynoid.com/ambassadors/",
+        "action": "/api/ambassadors",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": true
+      },
+      {
+        "page_url": "https://mynoid.com/refund/",
+        "action": "/api/refund-request",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message"
+        ],
+        "captcha_protected": true
+      }
+    ],
+    "company_summary": "Bring AI Home. Run It on Your Own Device. Private local AI with on-device models, voice, and memory, built for every device you own.",
+    "source_urls": [
+      "https://mynoid.com",
+      "https://mynoid.com/contact",
+      "https://mynoid.com/support",
+      "https://mynoid.com/about",
+      "https://mynoid.com/press",
+      "https://mynoid.com/support/",
+      "https://mynoid.com/contact/",
+      "https://mynoid.com/docs/about/whats-new/",
+      "https://mynoid.com/about/",
+      "https://mynoid.com/press/",
+      "https://mynoid.com/",
+      "https://mynoid.com/pricing/",
+      "https://mynoid.com/docs/",
+      "https://mynoid.com/blog/",
+      "https://mynoid.com/download/",
+      "https://mynoid.com/features/",
+      "https://mynoid.com/use-cases/",
+      "https://mynoid.com/models/",
+      "https://mynoid.com/benchmarks/",
+      "https://mynoid.com/try/",
+      "https://mynoid.com/features/#forgetting",
+      "https://mynoid.com/docs/privacy/network-history/",
+      "https://mynoid.com/features/#ask",
+      "https://mynoid.com/features/#models",
+      "https://mynoid.com/features/#remember",
+      "https://mynoid.com/features/#today",
+      "https://mynoid.com/features/#documents",
+      "https://mynoid.com/features/#assistants",
+      "https://mynoid.com/features/#voice",
+      "https://mynoid.com/features/#receipt",
+      "https://mynoid.com/features/#devices",
+      "https://mynoid.com/features/#data",
+      "https://mynoid.com/features/#languages",
+      "https://mynoid.com/use-cases/private-documents/",
+      "https://mynoid.com/use-cases/medical-and-healthcare/",
+      "https://mynoid.com/use-cases/legal-and-compliance/",
+      "https://mynoid.com/use-cases/travel-and-offline/",
+      "https://mynoid.com/use-cases/family-and-home-sharing/",
+      "https://mynoid.com/use-cases/research-and-memory/",
+      "https://mynoid.com/docs/models/choose-a-model/",
+      "https://mynoid.com/devices/",
+      "https://mynoid.com/privacy/",
+      "https://mynoid.com/release-log/",
+      "https://mynoid.com/guide/",
+      "https://mynoid.com/features/all/",
+      "https://mynoid.com/ambassadors/",
+      "https://mynoid.com/terms/",
+      "https://mynoid.com/refund/"
+    ],
+    "reason": "no_named_contacts",
+    "pages_fetched": 74,
+    "keenable_credits_used": 0,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "nextseasonadventures.com",
+    "company_name": "NEXT SEASON ADVENTURES",
+    "website": "https://nextseasonadventures.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://nextseasonadventures.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://nextseasonadventures.com/guestbook/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://nextseasonadventures.com/our-road-to-here/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://nextseasonadventures.com/merch/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://nextseasonadventures.com/where-the-road-has-taken-us/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://nextseasonadventures.com/videos/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://nextseasonadventures.com/downloads/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Next Season Adventures \u2014 46 National Parks, 40 states camped in, and more adventures ahead.",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 35,
+    "keenable_credits_used": 3,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "preemhealth.com",
+    "company_name": "PREEM HEALTH",
+    "website": "https://preemhealth.com",
+    "status": "error",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "render_error",
+    "pages_fetched": 2
+  },
+  {
+    "company_domain": "stare.com",
+    "company_name": "STARE",
+    "website": "https://stare.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [
+      {
+        "address": "confess@stare.com",
+        "confidence": "high",
+        "source_url": "https://stare.com/art/confess/go/confess.html",
+        "source_type": "keenable",
+        "snapshot_date": null,
+        "context_snippet": ""
+      },
+      {
+        "address": "dgr@stare.net",
+        "confidence": "high",
+        "source_url": "https://stare.com/adobe",
+        "source_type": "keenable",
+        "snapshot_date": null,
+        "context_snippet": ""
+      }
+    ],
+    "role_emails": [
+      "confess@stare.com",
+      "dgr@stare.net"
+    ],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://stare.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://stare.com/press",
+        "page_type": "press",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://stare.com/art/index.html",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://stare.com/film/index.html",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://stare.com/adobe",
+        "page_type": "other",
+        "source_type": "keenable",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://stare.com/pdf/2016pdf/ka-grant.pdf",
+        "page_type": "other",
+        "source_type": "keenable",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://stare.com/art/confess/go/confess.html",
+        "page_type": "other",
+        "source_type": "keenable",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "This site features alleged art by David Glenn Rinehart, and is a complete waste of time",
+    "source_urls": [
+      "https://stare.com/adobe",
+      "https://stare.com/pdf/2016pdf/ka-grant.pdf",
+      "https://stare.com/art/confess/go/confess.html"
+    ],
+    "reason": "no_named_contacts",
+    "pages_fetched": 35,
+    "keenable_credits_used": 5,
+    "keenable_pages_checked": 3
+  },
+  {
+    "company_domain": "stargraph.com",
+    "company_name": "STARGRAPH",
+    "website": "https://stargraph.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://stargraph.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Stargraph.com is for sale on Spaceship. Secure checkout and quick transfer. See all purchase options. No hidden fees.",
+    "source_urls": [],
+    "reason": "domain_time_budget",
+    "pages_fetched": 28,
+    "keenable_credits_used": 0,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "thecheekypup.com",
+    "company_name": "THE CHEEKY PUP",
+    "website": "https://thecheekypup.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [
+      {
+        "address": "reservations@thecheekypup.com",
+        "confidence": "highest",
+        "source_url": "https://thecheekypup.com/contact",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "arve \u200dPortugal Contact (+351) 289 358 205 (local call cost) reservations@thecheekypup.com Opening hours OPEN FOR LUNCH & DINNER Mon - Sun, 12:00pm -"
+      }
+    ],
+    "role_emails": [
+      "reservations@thecheekypup.com"
+    ],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://thecheekypup.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://thecheekypup.com/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://thecheekypup.com/about",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://thecheekypup.com/",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://thecheekypup.com/menus",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://thecheekypup.com/live-sports-bar-quinta-do-lago",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://thecheekypup.com/live-music-quinta-do-lago",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://thecheekypup.com/book-irish-pub-bar-algarve",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://thecheekypup.com/foodie-bar-voucher-algarve",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.thecheekypup.com/book-irish-pub-bar-algarve?roast=1#booking",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [
+      {
+        "page_url": "https://thecheekypup.com/live-sports-bar-quinta-do-lago",
+        "action": "",
+        "method": "GET",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": true
+      },
+      {
+        "page_url": "https://thecheekypup.com/live-music-quinta-do-lago",
+        "action": "",
+        "method": "GET",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": true
+      }
+    ],
+    "company_summary": "A irish gastropub in Quinta do Lago. Live Music bar, Live sports streams, delicious food and cool vibes.",
+    "source_urls": [
+      "https://thecheekypup.com",
+      "https://thecheekypup.com/contact",
+      "https://thecheekypup.com/about",
+      "https://thecheekypup.com/",
+      "https://thecheekypup.com/menus",
+      "https://thecheekypup.com/live-sports-bar-quinta-do-lago",
+      "https://thecheekypup.com/live-music-quinta-do-lago",
+      "https://thecheekypup.com/book-irish-pub-bar-algarve",
+      "https://thecheekypup.com/foodie-bar-voucher-algarve",
+      "https://www.thecheekypup.com/book-irish-pub-bar-algarve?roast=1#booking"
+    ],
+    "reason": "no_named_contacts",
+    "pages_fetched": 35,
+    "keenable_credits_used": 0,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "trunuzzle.com",
+    "company_name": "TRUNUZZLE",
+    "website": "https://trunuzzle.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [
+      {
+        "address": "info@trunuzzle.com",
+        "confidence": "high",
+        "source_url": "https://trunuzzle.com",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": ""
+      }
+    ],
+    "role_emails": [
+      "info@trunuzzle.com"
+    ],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://trunuzzle.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://mailto:info@trunuzzle.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [
+      {
+        "page_url": "https://trunuzzle.com",
+        "action": "",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://mailto:info@trunuzzle.com",
+        "action": "",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      }
+    ],
+    "company_summary": "Naturally derived, non-GMO calming chews for dogs. Made in USA in a cGMP certified facility.",
+    "source_urls": [
+      "https://trunuzzle.com",
+      "https://mailto:info@trunuzzle.com"
+    ],
+    "reason": "no_named_contacts",
+    "pages_fetched": 30,
+    "keenable_credits_used": 0,
+    "keenable_pages_checked": 0
+  },
+  {
+    "company_domain": "weesubby.com",
+    "company_name": "WEESUBBY",
+    "website": "https://weesubby.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://weesubby.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://weesubby.com/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://weesubby.com/support",
+        "page_type": "support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://weesubby.com/about",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://weesubby.com/team",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://weesubby.com/contact-us",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://weesubby.com/contactus",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://weesubby.com/about-us",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://weesubby.com/our-team",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://weesubby.com/meet-the-team",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://weesubby.com/leadership",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://weesubby.com/founders",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://weesubby.com/people",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://weesubby.com/staff",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://weesubby.com/press",
+        "page_type": "press",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://weesubby.com/media",
+        "page_type": "press",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://weesubby.com/help",
+        "page_type": "support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://weesubby.com/company",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://weesubby.com/who-we-are",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://weesubby.com/our-story",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://weesubby.com/our-mission",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://weesubby.com/get-in-touch",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://weesubby.com/reach-us",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://weesubby.com/enquiries",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://weesubby.com/impressum",
+        "page_type": "press",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://weesubby.com/pages/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://weesubby.com/pages/contact-us",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://weesubby.com/support/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://weesubby.com/post",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://weesubby.com/hire",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://weesubby.com/pricing",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://weesubby.com/hire/plumbers",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://weesubby.com/hire/electricians",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://weesubby.com/hire/roofers",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://weesubby.com/hire/general-contractors",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://weesubby.com/hire/painters",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://weesubby.com/hire/drywall-contractors",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://weesubby.com/hire/landscapers",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Post a construction or home service job free and get matched with verified, licensed, and insured local contractors \u2014 plumbers, electricians, roofers, and more. Every pro is vetted by our team.",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 40,
+    "keenable_credits_used": 2,
+    "keenable_pages_checked": 0
+  }
+]
